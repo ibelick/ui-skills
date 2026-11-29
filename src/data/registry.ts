@@ -11490,6 +11490,294 @@ const registrySource: RegistrySourceSkill[] = [
     description:
       "Make a product film of software: a website or app filmed on a real screen through a real lens, as moving shots joined by hard cuts, rendered frame by frame to MP4.",
   },
+  {
+    slug: "3d-feature-objects",
+    user: "MengTo",
+    repo: "Skills",
+    rawUrl:
+      "https://raw.githubusercontent.com/MengTo/Skills/main/agent-skills/3d/3d-feature-objects/SKILL.md",
+    githubUrl:
+      "https://github.com/MengTo/Skills/blob/main/agent-skills/3d/3d-feature-objects/SKILL.md",
+    name: "3d-feature-objects",
+    topics: ["3d","interaction","visual"],
+    description:
+      "Build a feature grid of small lit 3D objects that turn on hover and ease back into place.",
+  },
+  {
+    slug: "animate-procedural-birds",
+    user: "MengTo",
+    repo: "Skills",
+    rawUrl:
+      "https://raw.githubusercontent.com/MengTo/Skills/main/agent-skills/3d/animate-procedural-birds/SKILL.md",
+    githubUrl:
+      "https://github.com/MengTo/Skills/blob/main/agent-skills/3d/animate-procedural-birds/SKILL.md",
+    name: "animate-procedural-birds",
+    topics: ["3d","motion","threejs"],
+    description:
+      "Build a small Three.js bird with folding wings, independent head and tail motion, and grounded toes.",
+  },
+  {
+    slug: "build-retrofuturistic-3d-worlds",
+    user: "MengTo",
+    repo: "Skills",
+    rawUrl:
+      "https://raw.githubusercontent.com/MengTo/Skills/main/agent-skills/game-development/build-retrofuturistic-3d-worlds/SKILL.md",
+    githubUrl:
+      "https://github.com/MengTo/Skills/blob/main/agent-skills/game-development/build-retrofuturistic-3d-worlds/SKILL.md",
+    name: "build-retrofuturistic-3d-worlds",
+    topics: ["3d","visual","threejs"],
+    description:
+      "Build a retrofuturistic Three.js district from a road layout, period architecture, wet materials, and lighting.",
+  },
+  {
+    slug: "character-turnaround-sheet",
+    user: "MengTo",
+    repo: "Skills",
+    rawUrl:
+      "https://raw.githubusercontent.com/MengTo/Skills/main/agent-skills/game-development/character-turnaround-sheet/SKILL.md",
+    githubUrl:
+      "https://github.com/MengTo/Skills/blob/main/agent-skills/game-development/character-turnaround-sheet/SKILL.md",
+    files: ["references/brief-template.md", "references/checklist.md", "references/model-notes.md", "references/prompts.md"],
+    name: "character-turnaround-sheet",
+    topics: ["3d","visual"],
+    description:
+      "Design an original character and the turnaround views an image-to-3D model is built from.",
+  },
+  {
+    slug: "control-camera-lenses",
+    user: "MengTo",
+    repo: "Skills",
+    rawUrl:
+      "https://raw.githubusercontent.com/MengTo/Skills/main/agent-skills/3d/control-camera-lenses/SKILL.md",
+    githubUrl:
+      "https://github.com/MengTo/Skills/blob/main/agent-skills/3d/control-camera-lenses/SKILL.md",
+    name: "control-camera-lenses",
+    topics: ["3d","motion","threejs"],
+    description:
+      "Add focal length, subject tracking, and shallow focus to a Three.js camera.",
+  },
+  {
+    slug: "endless-riding-parallax",
+    user: "MengTo",
+    repo: "Skills",
+    rawUrl:
+      "https://raw.githubusercontent.com/MengTo/Skills/main/agent-skills/3d/endless-riding-parallax/SKILL.md",
+    githubUrl:
+      "https://github.com/MengTo/Skills/blob/main/agent-skills/3d/endless-riding-parallax/SKILL.md",
+    name: "endless-riding-parallax",
+    topics: ["3d","motion"],
+    description:
+      "Move nearby ground quickly while a distant landscape stays slow, for rides and endless runners.",
+  },
+  {
+    slug: "gradient-border-flashlight",
+    user: "MengTo",
+    repo: "Skills",
+    rawUrl:
+      "https://raw.githubusercontent.com/MengTo/Skills/main/agent-skills/web-design/gradient-border-flashlight/SKILL.md",
+    githubUrl:
+      "https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/gradient-border-flashlight/SKILL.md",
+    name: "gradient-border-flashlight",
+    topics: ["interaction","visual"],
+    description:
+      "Light card surfaces and the nearest stretch of each gradient border as the pointer moves.",
+  },
+  {
+    slug: "hover-particle-dissolve",
+    user: "MengTo",
+    repo: "Skills",
+    rawUrl:
+      "https://raw.githubusercontent.com/MengTo/Skills/main/agent-skills/3d/hover-particle-dissolve/SKILL.md",
+    githubUrl:
+      "https://github.com/MengTo/Skills/blob/main/agent-skills/3d/hover-particle-dissolve/SKILL.md",
+    name: "hover-particle-dissolve",
+    topics: ["3d","interaction","motion"],
+    description:
+      "Break a hovered 3D surface into grains around the pointer hit, then reassemble it.",
+  },
+  {
+    slug: "image-to-3d-character",
+    user: "MengTo",
+    repo: "Skills",
+    rawUrl:
+      "https://raw.githubusercontent.com/MengTo/Skills/main/agent-skills/game-development/image-to-3d-character/SKILL.md",
+    githubUrl:
+      "https://github.com/MengTo/Skills/blob/main/agent-skills/game-development/image-to-3d-character/SKILL.md",
+    name: "image-to-3d-character",
+    topics: ["3d","visual"],
+    description:
+      "Turn an approved character image into a textured, grounded, rigged character with an idle.",
+  },
+  {
+    slug: "image-to-rigged-character",
+    user: "MengTo",
+    repo: "Skills",
+    rawUrl:
+      "https://raw.githubusercontent.com/MengTo/Skills/main/agent-skills/game-development/image-to-rigged-character/SKILL.md",
+    githubUrl:
+      "https://github.com/MengTo/Skills/blob/main/agent-skills/game-development/image-to-rigged-character/SKILL.md",
+    files: ["references/comparison.md", "references/fixes.md", "references/tripo-studio.md"],
+    name: "image-to-rigged-character",
+    topics: ["3d","motion"],
+    description:
+      "Turn front and back character views into a textured rig that plays idle, walk, and run.",
+  },
+  {
+    slug: "interactive-topography",
+    user: "MengTo",
+    repo: "Skills",
+    rawUrl:
+      "https://raw.githubusercontent.com/MengTo/Skills/main/agent-skills/3d/interactive-topography/SKILL.md",
+    githubUrl:
+      "https://github.com/MengTo/Skills/blob/main/agent-skills/3d/interactive-topography/SKILL.md",
+    name: "interactive-topography",
+    topics: ["3d","interaction","visual"],
+    description:
+      "Draw elevation contours and a raised relief with year changes, hover highlights, and a seismic wave.",
+  },
+  {
+    slug: "light-a-threejs-workspace",
+    user: "MengTo",
+    repo: "Skills",
+    rawUrl:
+      "https://raw.githubusercontent.com/MengTo/Skills/main/agent-skills/3d/light-a-threejs-workspace/SKILL.md",
+    githubUrl:
+      "https://github.com/MengTo/Skills/blob/main/agent-skills/3d/light-a-threejs-workspace/SKILL.md",
+    name: "light-a-threejs-workspace",
+    topics: ["3d","visual","threejs"],
+    description:
+      "Build a procedural desk interior with furniture, blinds, and coupled daylight presets.",
+  },
+  {
+    slug: "model-procedural-3d-cars",
+    user: "MengTo",
+    repo: "Skills",
+    rawUrl:
+      "https://raw.githubusercontent.com/MengTo/Skills/main/agent-skills/game-development/model-procedural-3d-cars/SKILL.md",
+    githubUrl:
+      "https://github.com/MengTo/Skills/blob/main/agent-skills/game-development/model-procedural-3d-cars/SKILL.md",
+    name: "model-procedural-3d-cars",
+    topics: ["3d","visual","threejs"],
+    description:
+      "Model a playable car fleet in Three.js from front, side, and rear references on one measured chassis.",
+  },
+  {
+    slug: "model-threejs-control-icons",
+    user: "MengTo",
+    repo: "Skills",
+    rawUrl:
+      "https://raw.githubusercontent.com/MengTo/Skills/main/agent-skills/3d/model-threejs-control-icons/SKILL.md",
+    githubUrl:
+      "https://github.com/MengTo/Skills/blob/main/agent-skills/3d/model-threejs-control-icons/SKILL.md",
+    name: "model-threejs-control-icons",
+    topics: ["3d","visual"],
+    description:
+      "Model and light small Three.js objects for interface controls and a dense icon atlas.",
+  },
+  {
+    slug: "refract-liquid-glass",
+    user: "MengTo",
+    repo: "Skills",
+    rawUrl:
+      "https://raw.githubusercontent.com/MengTo/Skills/main/agent-skills/ui/refract-liquid-glass/SKILL.md",
+    githubUrl:
+      "https://github.com/MengTo/Skills/blob/main/agent-skills/ui/refract-liquid-glass/SKILL.md",
+    name: "refract-liquid-glass",
+    topics: ["visual","interaction"],
+    description:
+      "Build draggable liquid-glass panels that bend a live backdrop through a rounded glass lip.",
+  },
+  {
+    slug: "ride-particles-and-clouds",
+    user: "MengTo",
+    repo: "Skills",
+    rawUrl:
+      "https://raw.githubusercontent.com/MengTo/Skills/main/agent-skills/3d/ride-particles-and-clouds/SKILL.md",
+    githubUrl:
+      "https://github.com/MengTo/Skills/blob/main/agent-skills/3d/ride-particles-and-clouds/SKILL.md",
+    name: "ride-particles-and-clouds",
+    topics: ["3d","motion"],
+    description:
+      "Move through pollen, seeds, or rain under 3D clouds tied to the terrain and the light.",
+  },
+  {
+    slug: "scroll-fisheye-dolly-zoom",
+    user: "MengTo",
+    repo: "Skills",
+    rawUrl:
+      "https://raw.githubusercontent.com/MengTo/Skills/main/agent-skills/3d/scroll-fisheye-dolly-zoom/SKILL.md",
+    githubUrl:
+      "https://github.com/MengTo/Skills/blob/main/agent-skills/3d/scroll-fisheye-dolly-zoom/SKILL.md",
+    name: "scroll-fisheye-dolly-zoom",
+    topics: ["motion","3d"],
+    description:
+      "Widen a scroll or pinch camera from a normal lens into a mild fisheye while the subject stays framed.",
+  },
+  {
+    slug: "shade-glass-button-press",
+    user: "MengTo",
+    repo: "Skills",
+    rawUrl:
+      "https://raw.githubusercontent.com/MengTo/Skills/main/agent-skills/ui/shade-glass-button-press/SKILL.md",
+    githubUrl:
+      "https://github.com/MengTo/Skills/blob/main/agent-skills/ui/shade-glass-button-press/SKILL.md",
+    name: "shade-glass-button-press",
+    topics: ["interaction","motion","visual"],
+    description:
+      "Add a local press and a refractive release wave to a glass button.",
+  },
+  {
+    slug: "what-if",
+    user: "Teddarific",
+    repo: "skills",
+    rawUrl:
+      "https://raw.githubusercontent.com/Teddarific/skills/main/skills/what-if/SKILL.md",
+    githubUrl:
+      "https://github.com/Teddarific/skills/blob/main/skills/what-if/SKILL.md",
+    name: "what-if",
+    topics: ["video","interaction"],
+    description:
+      "Build short looping product-interaction films from the real product and check them from the encoded MP4.",
+  },
+  {
+    slug: "figma-weave-workflows",
+    user: "figma",
+    repo: "mcp-server-guide",
+    rawUrl:
+      "https://raw.githubusercontent.com/figma/mcp-server-guide/main/skills-figquery/figma-weave-workflows/SKILL.md",
+    githubUrl:
+      "https://github.com/figma/mcp-server-guide/blob/main/skills-figquery/figma-weave-workflows/SKILL.md",
+    name: "figma-weave-workflows",
+    topics: ["tooling","systems"],
+    description:
+      "Wire a Figma Weave workflow graph with the right nodes, handles, and connections before it is built.",
+  },
+  {
+    slug: "dxe-ui-motion-polish",
+    user: "kemiljk",
+    repo: "skills",
+    rawUrl:
+      "https://raw.githubusercontent.com/kemiljk/skills/main/skills/dxe-ui-motion-polish/SKILL.md",
+    githubUrl:
+      "https://github.com/kemiljk/skills/blob/main/skills/dxe-ui-motion-polish/SKILL.md",
+    name: "dxe-ui-motion-polish",
+    topics: ["motion","performance","craft"],
+    description:
+      "Fix motion that feels cheap or laggy: frequency, easing, duration, scale origins, and interruptible gestures.",
+  },
+  {
+    slug: "remotion-elements",
+    user: "remotion-dev",
+    repo: "skills",
+    rawUrl:
+      "https://raw.githubusercontent.com/remotion-dev/skills/main/skills/remotion-elements/SKILL.md",
+    githubUrl:
+      "https://github.com/remotion-dev/skills/blob/main/skills/remotion-elements/SKILL.md",
+    name: "remotion-elements",
+    topics: ["remotion","video"],
+    description:
+      "Install reusable Remotion elements such as titles, backgrounds, charts, and caption styles.",
+  },
 ];
 
 const buildInitialPathSlug = (entry: RegistrySourceSkill) => {
