@@ -75,6 +75,9 @@ export const defaultSkillContentLoader: SkillContentLoader = async (entry) => {
 // using the existing edge-cache and stale-content behavior.
 const prerenderSkillContent = new Map<string, string>();
 
+const isFirstPartySkill = (entry: RegistrySkill) =>
+  entry.user === "ibelick" && entry.repo === "skills";
+
 export async function prefetchPrerenderSkills(
   entries: readonly RegistrySkill[],
   loadContent: SkillContentLoader = defaultSkillContentLoader,
@@ -84,12 +87,25 @@ export async function prefetchPrerenderSkills(
   await mapPool(uniqueEntries, concurrency, async (entry) => {
     try {
       const content = await loadContent(entry);
+      if (!content.trim()) throw new Error("Empty skill body");
       prerenderSkillContent.set(entry.rawUrl, content);
-    } catch {
-      // Leave failures uncached so individual routes can retry and retain
-      // their existing error/fallback behavior.
+    } catch (cause) {
+      if (!isFirstPartySkill(entry)) return;
+      throw new Error(`Could not prerender ${entry.pathSlug} from ${entry.rawUrl}`, {
+        cause,
+      });
     }
   });
+}
+
+export function prefetchFirstPartySkills(): Promise<void> {
+  // These skills used to be bundled. Don't deploy incomplete pages or downloads
+  // when a build cannot fetch their new upstream source.
+  return prefetchPrerenderSkills(
+    registry.filter(isFirstPartySkill),
+    defaultSkillContentLoader,
+    4,
+  );
 }
 
 async function mapPool<T, R>(
