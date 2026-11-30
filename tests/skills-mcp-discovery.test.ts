@@ -59,6 +59,23 @@ describe("skills and MCP discovery", () => {
     }
   });
 
+  test("retries a required skill and fails prerender if its body stays unavailable", async () => {
+    const entry = { ...registry[0]!, rawUrl: "https://example.com/required" };
+    let attempts = 0;
+    await prefetchPrerenderSkills([entry], async () => {
+      if (++attempts === 1) throw new Error("temporary failure");
+      return "# Recovered";
+    }, 1, true);
+    assert.equal(attempts, 2);
+    assert.equal(await defaultSkillContentLoader(entry), "# Recovered");
+
+    const unavailable = { ...entry, rawUrl: "https://example.com/unavailable" };
+    await assert.rejects(
+      prefetchPrerenderSkills([unavailable], async () => "", 1, true),
+      /Could not prerender .* from https:\/\/example\.com\/unavailable/,
+    );
+  });
+
   test("discovery names are unique and RFC-safe for the full registry", () => {
     const names = registry.map((entry) => toDiscoveryName(entry.pathSlug));
     assert.equal(names.length, registry.length);
