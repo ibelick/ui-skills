@@ -24,10 +24,10 @@ describe("ui-skills cli", () => {
   test("builds install commands", () => {
     assert.equal(
       buildSkillsInstallCommand(
-        "https://github.com/ibelick/ui-skills",
+        "https://github.com/ibelick/skills",
         "ui-skills-root",
       ),
-      "npx skills add https://github.com/ibelick/ui-skills --skill ui-skills-root",
+      "npx skills add https://github.com/ibelick/skills --skill ui-skills-root",
     );
   });
 });

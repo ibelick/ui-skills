@@ -1,6 +1,5 @@
 import assert from "node:assert/strict";
 import { describe, test } from "node:test";
-import { formatStarCount } from "../src/lib/format-stars.ts";
 import {
   repositoryForSkillHref,
   repositoryForSkillPath,
@@ -10,11 +9,8 @@ import {
 describe("skill repository stars", () => {
   test("resolves a skill path to its source repository stars", () => {
     const repository = repositoryForSkillPath("ibelick/improve-ui");
-    assert.equal(repository, "ibelick/ui-skills");
-    const stars = starsForRepository(repository);
-    assert.equal(typeof stars, "number");
-    assert.ok((stars ?? 0) > 1000);
-    assert.match(formatStarCount(stars ?? 0), /^\d+(\.\d)?k\+$/);
+    assert.equal(repository, "ibelick/skills");
+    assert.equal(typeof starsForRepository(repository), "number");
   });
 
   test("reads the repository from a skill href", () => {

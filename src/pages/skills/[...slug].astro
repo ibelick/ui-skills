@@ -383,7 +383,7 @@ const installCommand = (() => {
   const registryEntry = skill ? getRegistryByPath(skill.pathSlug) : undefined;
   const repoUrl = registryEntry
     ? `https://github.com/${registryEntry.user}/${registryEntry.repo}`
-    : "https://github.com/ibelick/ui-skills";
+    : "https://github.com/ibelick/skills";
   const skillName = registryEntry?.name ?? skill?.slug ?? canonicalSkillPath;
 
   return buildSkillsInstallCommand(repoUrl, skillName);
