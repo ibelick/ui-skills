@@ -11778,6 +11778,59 @@ const registrySource: RegistrySourceSkill[] = [
     description:
       "Install reusable Remotion elements such as titles, backgrounds, charts, and caption styles.",
   },
+  {
+    slug: "session-reels",
+    user: "ibelick",
+    repo: "skills",
+    rawUrl:
+      "https://raw.githubusercontent.com/ibelick/skills/main/skills/session-reels/SKILL.md",
+    githubUrl:
+      "https://github.com/ibelick/skills/blob/main/skills/session-reels/SKILL.md",
+    name: "session-reels",
+    topics: ["video","visual"],
+    description:
+      "Turn past coding sessions into a swipeable feed of short visual reels, one session per reel, and export any reel as MP4.",
+  },
+  {
+    slug: "oil-motion-effect",
+    user: "oil-oil",
+    repo: "oil-ui",
+    rawUrl:
+      "https://raw.githubusercontent.com/oil-oil/oil-ui/main/skills/oil-motion-effect/SKILL.md",
+    githubUrl:
+      "https://github.com/oil-oil/oil-ui/blob/main/skills/oil-motion-effect/SKILL.md",
+    files: ["references/check.md", "references/coverage.md", "references/feel.md", "references/kit.md", "references/patterns-ai.md", "references/patterns-ambient.md", "references/patterns-card.md", "references/patterns-data.md", "references/patterns-delight.md", "references/patterns-entrance.md", "references/patterns-feedback.md", "references/patterns-form.md", "references/patterns-game.md", "references/patterns-gesture.md", "references/patterns-media.md", "references/patterns-navigation.md", "references/patterns-one-take.md", "references/patterns-page.md", "references/patterns-scroll-story.md", "references/patterns-scroll.md", "references/patterns-text.md", "references/patterns-transition.md", "references/patterns.md", "references/principles.md", "references/stacks.md"],
+    name: "oil-motion-effect",
+    topics: ["motion","interaction"],
+    description:
+      "Design and tune interface motion for press, toggles, overlays, page transitions, lists, and scroll, then check the feel frame by frame.",
+  },
+  {
+    slug: "package-my-work",
+    user: "raphaelsalaja",
+    repo: "skill",
+    rawUrl:
+      "https://raw.githubusercontent.com/raphaelsalaja/skill/main/skills/package-my-work/SKILL.md",
+    githubUrl:
+      "https://github.com/raphaelsalaja/skill/blob/main/skills/package-my-work/SKILL.md",
+    name: "package-my-work",
+    topics: ["video","interaction"],
+    description:
+      "Record one interaction on a running page as a short clip, framed on the component with a real cursor and one push-in.",
+  },
+  {
+    slug: "product-shot",
+    user: "raphaelsalaja",
+    repo: "skill",
+    rawUrl:
+      "https://raw.githubusercontent.com/raphaelsalaja/skill/main/skills/product-shot/SKILL.md",
+    githubUrl:
+      "https://github.com/raphaelsalaja/skill/blob/main/skills/product-shot/SKILL.md",
+    name: "product-shot",
+    topics: ["visual","video"],
+    description:
+      "Turn product screens into launch stills and clips, laid back in 3D with a sharp band through the feature.",
+  },
 ];
 
 const buildInitialPathSlug = (entry: RegistrySourceSkill) => {
