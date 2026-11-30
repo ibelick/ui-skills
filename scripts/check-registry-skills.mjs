@@ -13,12 +13,6 @@ const DIGESTS_PATH = join(ROOT, "src/data/agent-skills-digests.json");
 const CONCURRENCY = 12;
 const FETCH_TIMEOUT_MS = 8_000;
 
-const readLocalSkill = (slug) => {
-  const path = join(ROOT, "skills", slug, "SKILL.md");
-  if (!existsSync(path)) return null;
-  return readFileSync(path, "utf8");
-};
-
 const fetchRemote = async (rawUrl) => {
   const controller = new AbortController();
   const timeout = setTimeout(() => controller.abort(), FETCH_TIMEOUT_MS);
@@ -34,14 +28,6 @@ const fetchRemote = async (rawUrl) => {
   } finally {
     clearTimeout(timeout);
   }
-};
-
-const loadContent = async (entry) => {
-  if (entry.user.toLowerCase() === "ibelick" && entry.repo === "ui-skills") {
-    const local = readLocalSkill(entry.slug);
-    if (local) return local;
-  }
-  return fetchRemote(entry.rawUrl);
 };
 
 async function mapPool(items, concurrency, mapper) {
@@ -73,7 +59,7 @@ const readDigests = () => {
 
 const results = await mapPool(registry, CONCURRENCY, async (entry) => {
   try {
-    const content = await loadContent(entry);
+    const content = await fetchRemote(entry.rawUrl);
     if (!content.trim()) {
       return { entry, ok: false, error: "empty content" };
     }

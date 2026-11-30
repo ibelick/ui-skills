@@ -55,11 +55,11 @@ const registrySource: RegistrySourceSkill[] = [
   {
     slug: "ui-skills-root",
     user: "ibelick",
-    repo: "ui-skills",
+    repo: "skills",
     rawUrl:
-      "https://raw.githubusercontent.com/ibelick/ui-skills/main/skills/ui-skills-root/SKILL.md",
+      "https://raw.githubusercontent.com/ibelick/skills/main/skills/ui-skills-root/SKILL.md",
     githubUrl:
-      "https://github.com/ibelick/ui-skills/blob/main/skills/ui-skills-root/SKILL.md",
+      "https://github.com/ibelick/skills/blob/main/skills/ui-skills-root/SKILL.md",
     name: "ui-skills-root",
     topics: ["systems", "tooling", "architecture"],
     description:
@@ -68,11 +68,11 @@ const registrySource: RegistrySourceSkill[] = [
   {
     slug: "baseline-ui",
     user: "ibelick",
-    repo: "ui-skills",
+    repo: "skills",
     rawUrl:
-      "https://raw.githubusercontent.com/ibelick/ui-skills/main/skills/baseline-ui/SKILL.md",
+      "https://raw.githubusercontent.com/ibelick/skills/main/skills/baseline-ui/SKILL.md",
     githubUrl:
-      "https://github.com/ibelick/ui-skills/blob/main/skills/baseline-ui/SKILL.md",
+      "https://github.com/ibelick/skills/blob/main/skills/baseline-ui/SKILL.md",
     name: "baseline-ui",
     topics: ["systems", "visual", "craft"],
     description:
@@ -81,11 +81,11 @@ const registrySource: RegistrySourceSkill[] = [
   {
     slug: "create-design-md",
     user: "ibelick",
-    repo: "ui-skills",
+    repo: "skills",
     rawUrl:
-      "https://raw.githubusercontent.com/ibelick/ui-skills/main/skills/create-design-md/SKILL.md",
+      "https://raw.githubusercontent.com/ibelick/skills/main/skills/create-design-md/SKILL.md",
     githubUrl:
-      "https://github.com/ibelick/ui-skills/blob/main/skills/create-design-md/SKILL.md",
+      "https://github.com/ibelick/skills/blob/main/skills/create-design-md/SKILL.md",
     name: "create-design-md",
     topics: ["systems", "tooling", "visual"],
     description:
@@ -349,11 +349,11 @@ const registrySource: RegistrySourceSkill[] = [
   {
     slug: "fixing-accessibility",
     user: "ibelick",
-    repo: "ui-skills",
+    repo: "skills",
     rawUrl:
-      "https://raw.githubusercontent.com/ibelick/ui-skills/main/skills/fixing-accessibility/SKILL.md",
+      "https://raw.githubusercontent.com/ibelick/skills/main/skills/fixing-accessibility/SKILL.md",
     githubUrl:
-      "https://github.com/ibelick/ui-skills/blob/main/skills/fixing-accessibility/SKILL.md",
+      "https://github.com/ibelick/skills/blob/main/skills/fixing-accessibility/SKILL.md",
     name: "fixing-accessibility",
     topics: ["accessibility", "testing", "frontend"],
     description:
@@ -362,11 +362,11 @@ const registrySource: RegistrySourceSkill[] = [
   {
     slug: "fixing-metadata",
     user: "ibelick",
-    repo: "ui-skills",
+    repo: "skills",
     rawUrl:
-      "https://raw.githubusercontent.com/ibelick/ui-skills/main/skills/fixing-metadata/SKILL.md",
+      "https://raw.githubusercontent.com/ibelick/skills/main/skills/fixing-metadata/SKILL.md",
     githubUrl:
-      "https://github.com/ibelick/ui-skills/blob/main/skills/fixing-metadata/SKILL.md",
+      "https://github.com/ibelick/skills/blob/main/skills/fixing-metadata/SKILL.md",
     name: "fixing-metadata",
     topics: ["architecture", "frontend", "tooling"],
     description:
@@ -375,11 +375,11 @@ const registrySource: RegistrySourceSkill[] = [
   {
     slug: "fixing-motion-performance",
     user: "ibelick",
-    repo: "ui-skills",
+    repo: "skills",
     rawUrl:
-      "https://raw.githubusercontent.com/ibelick/ui-skills/main/skills/fixing-motion-performance/SKILL.md",
+      "https://raw.githubusercontent.com/ibelick/skills/main/skills/fixing-motion-performance/SKILL.md",
     githubUrl:
-      "https://github.com/ibelick/ui-skills/blob/main/skills/fixing-motion-performance/SKILL.md",
+      "https://github.com/ibelick/skills/blob/main/skills/fixing-motion-performance/SKILL.md",
     name: "fixing-motion-performance",
     topics: ["motion", "performance", "frontend"],
     description:
@@ -1241,11 +1241,11 @@ const registrySource: RegistrySourceSkill[] = [
   {
     slug: "improve-ui",
     user: "ibelick",
-    repo: "ui-skills",
+    repo: "skills",
     rawUrl:
-      "https://raw.githubusercontent.com/ibelick/ui-skills/main/skills/improve-ui/SKILL.md",
+      "https://raw.githubusercontent.com/ibelick/skills/main/skills/improve-ui/SKILL.md",
     githubUrl:
-      "https://github.com/ibelick/ui-skills/blob/main/skills/improve-ui/SKILL.md",
+      "https://github.com/ibelick/skills/blob/main/skills/improve-ui/SKILL.md",
     name: "improve-ui",
     topics: ["visual", "systems", "frontend"],
     description:
@@ -5358,11 +5358,11 @@ const registrySource: RegistrySourceSkill[] = [
   {
     slug: "component-canvas",
     user: "ibelick",
-    repo: "ui-skills",
+    repo: "skills",
     rawUrl:
-      "https://raw.githubusercontent.com/ibelick/ui-skills/main/skills/component-canvas/SKILL.md",
+      "https://raw.githubusercontent.com/ibelick/skills/main/skills/component-canvas/SKILL.md",
     githubUrl:
-      "https://github.com/ibelick/ui-skills/blob/main/skills/component-canvas/SKILL.md",
+      "https://github.com/ibelick/skills/blob/main/skills/component-canvas/SKILL.md",
     name: "component-canvas",
     topics: ["systems", "interaction", "frontend"],
     description:
@@ -5759,11 +5759,11 @@ const registrySource: RegistrySourceSkill[] = [
   {
     slug: "create-canvas",
     user: "ibelick",
-    repo: "ui-skills",
+    repo: "skills",
     rawUrl:
-      "https://raw.githubusercontent.com/ibelick/ui-skills/main/skills/create-canvas/SKILL.md",
+      "https://raw.githubusercontent.com/ibelick/skills/main/skills/create-canvas/SKILL.md",
     githubUrl:
-      "https://github.com/ibelick/ui-skills/blob/main/skills/create-canvas/SKILL.md",
+      "https://github.com/ibelick/skills/blob/main/skills/create-canvas/SKILL.md",
     name: "create-canvas",
     topics: ["systems", "interaction", "frontend"],
     description:
@@ -10952,11 +10952,11 @@ const registrySource: RegistrySourceSkill[] = [
   {
     slug: "device-frames",
     user: "ibelick",
-    repo: "ui-skills",
+    repo: "skills",
     rawUrl:
-      "https://raw.githubusercontent.com/ibelick/ui-skills/main/skills/device-frames/SKILL.md",
+      "https://raw.githubusercontent.com/ibelick/skills/main/skills/device-frames/SKILL.md",
     githubUrl:
-      "https://github.com/ibelick/ui-skills/blob/main/skills/device-frames/SKILL.md",
+      "https://github.com/ibelick/skills/blob/main/skills/device-frames/SKILL.md",
     name: "device-frames",
     topics: ["visual", "frontend", "video"],
     description:
@@ -11468,11 +11468,11 @@ const registrySource: RegistrySourceSkill[] = [
   {
     slug: "photographing-software",
     user: "ibelick",
-    repo: "ui-skills",
+    repo: "skills",
     rawUrl:
-      "https://raw.githubusercontent.com/ibelick/ui-skills/main/skills/photographing-software/SKILL.md",
+      "https://raw.githubusercontent.com/ibelick/skills/main/skills/photographing-software/SKILL.md",
     githubUrl:
-      "https://github.com/ibelick/ui-skills/blob/main/skills/photographing-software/SKILL.md",
+      "https://github.com/ibelick/skills/blob/main/skills/photographing-software/SKILL.md",
     name: "photographing-software",
     topics: ["visual", "frontend"],
     description:
@@ -11480,11 +11480,11 @@ const registrySource: RegistrySourceSkill[] = [
   },  {
     slug: "filming-software",
     user: "ibelick",
-    repo: "ui-skills",
+    repo: "skills",
     rawUrl:
-      "https://raw.githubusercontent.com/ibelick/ui-skills/main/skills/filming-software/SKILL.md",
+      "https://raw.githubusercontent.com/ibelick/skills/main/skills/filming-software/SKILL.md",
     githubUrl:
-      "https://github.com/ibelick/ui-skills/blob/main/skills/filming-software/SKILL.md",
+      "https://github.com/ibelick/skills/blob/main/skills/filming-software/SKILL.md",
     name: "filming-software",
     topics: ["video", "visual", "frontend"],
     description:

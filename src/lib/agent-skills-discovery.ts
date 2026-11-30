@@ -1,6 +1,3 @@
-import { existsSync, readdirSync, readFileSync } from "node:fs";
-import { join } from "node:path";
-
 import { registry, type RegistrySkill } from "../data/registry";
 import digestsManifest from "../data/agent-skills-digests.json";
 import { getRemoteSkill } from "./remote-skill";
@@ -19,50 +16,6 @@ export type DiscoveredSkill = {
 };
 
 export type SkillContentLoader = (entry: RegistrySkill) => Promise<string>;
-
-function loadSkillsFromFs(): Record<string, string> {
-  const root = join(process.cwd(), "skills");
-  const modules: Record<string, string> = {};
-  if (!existsSync(root)) return modules;
-
-  for (const entry of readdirSync(root, { withFileTypes: true })) {
-    if (!entry.isDirectory()) continue;
-    const path = join(root, entry.name, "SKILL.md");
-    if (!existsSync(path)) continue;
-    modules[`/skills/${entry.name}/SKILL.md`] = readFileSync(path, "utf8");
-  }
-  return modules;
-}
-
-function loadSkillModules(): Record<string, string> {
-  try {
-    return import.meta.glob("../../skills/*/SKILL.md", {
-      query: "?raw",
-      import: "default",
-      eager: true,
-    });
-  } catch {
-    // Node-based tests do not provide Vite's import.meta.glob helper.
-    return loadSkillsFromFs();
-  }
-}
-
-const localSkillModules = loadSkillModules();
-
-function slugFromModulePath(path: string): string | null {
-  const segments = path.replaceAll("\\", "/").split("/");
-  const skillsIndex = segments.lastIndexOf("skills");
-  return skillsIndex >= 0 && segments[skillsIndex + 2] === "SKILL.md"
-    ? (segments[skillsIndex + 1] ?? null)
-    : null;
-}
-
-const localSkillMarkdownBySlug = new Map(
-  Object.entries(localSkillModules).flatMap(([path, markdown]) => {
-    const slug = slugFromModulePath(path);
-    return slug ? ([[slug, markdown]] as const) : [];
-  }),
-);
 
 const precomputedDigests = new Map(
   Object.entries(
@@ -102,10 +55,6 @@ export function getRegistrySkillByDiscoveryName(
   );
 }
 
-export function readLocalSkillMarkdown(slug: string): string | null {
-  return localSkillMarkdownBySlug.get(slug) ?? null;
-}
-
 async function sha256Digest(content: string): Promise<string> {
   const bytes = new TextEncoder().encode(content);
   const hash = await crypto.subtle.digest("SHA-256", bytes);
@@ -115,15 +64,7 @@ async function sha256Digest(content: string): Promise<string> {
   return `sha256:${hex}`;
 }
 
-/**
- * Prefer locally bundled SKILL.md for this repo's skills; otherwise reuse the
- * same remote fetch/cache path as /skills/.../llms.txt and the CLI.
- */
 export const defaultSkillContentLoader: SkillContentLoader = async (entry) => {
-  if (entry.user.toLowerCase() === "ibelick" && entry.repo === "ui-skills") {
-    const local = readLocalSkillMarkdown(entry.slug);
-    if (local) return local;
-  }
   const prefetched = prerenderSkillContent.get(entry.rawUrl);
   if (prefetched !== undefined) return prefetched;
   const { content } = await getRemoteSkill(entry.rawUrl);
