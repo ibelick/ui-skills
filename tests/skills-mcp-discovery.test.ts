@@ -47,9 +47,12 @@ describe("skills and MCP discovery", () => {
       user: "prefetch-test",
       rawUrl: "https://example.com/prefetch-failure",
     };
-    await prefetchPrerenderSkills([entry], async () => {
-      throw new Error("temporary failure");
-    });
+    await assert.rejects(
+      prefetchPrerenderSkills([entry], async () => {
+        throw new Error("temporary failure");
+      }),
+      /Could not prerender .* from https:\/\/example\.com\/prefetch-failure/,
+    );
     const originalFetch = globalThis.fetch;
     globalThis.fetch = (async () => new Response("# recovered")) as typeof fetch;
     try {
@@ -59,20 +62,11 @@ describe("skills and MCP discovery", () => {
     }
   });
 
-  test("retries a required skill and fails prerender if its body stays unavailable", async () => {
-    const entry = { ...registry[0]!, rawUrl: "https://example.com/required" };
-    let attempts = 0;
-    await prefetchPrerenderSkills([entry], async () => {
-      if (++attempts === 1) throw new Error("temporary failure");
-      return "# Recovered";
-    }, 1, true);
-    assert.equal(attempts, 2);
-    assert.equal(await defaultSkillContentLoader(entry), "# Recovered");
-
-    const unavailable = { ...entry, rawUrl: "https://example.com/unavailable" };
+  test("rejects an empty skill body before prerender", async () => {
+    const entry = { ...registry[0]!, rawUrl: "https://example.com/empty-skill" };
     await assert.rejects(
-      prefetchPrerenderSkills([unavailable], async () => "", 1, true),
-      /Could not prerender .* from https:\/\/example\.com\/unavailable/,
+      prefetchPrerenderSkills([entry], async () => ""),
+      /Could not prerender .* from https:\/\/example\.com\/empty-skill/,
     );
   });
 

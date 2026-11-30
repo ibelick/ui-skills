@@ -79,26 +79,17 @@ export async function prefetchPrerenderSkills(
   entries: readonly RegistrySkill[],
   loadContent: SkillContentLoader = defaultSkillContentLoader,
   concurrency = 16,
-  required = false,
 ): Promise<void> {
   const uniqueEntries = [...new Map(entries.map((entry) => [entry.rawUrl, entry])).values()];
   await mapPool(uniqueEntries, concurrency, async (entry) => {
-    const attempts = required ? 3 : 1;
-    for (let attempt = 1; attempt <= attempts; attempt++) {
-      try {
-        const content = await loadContent(entry);
-        if (!content.trim()) throw new Error("Empty skill body");
-        prerenderSkillContent.set(entry.rawUrl, content);
-        return;
-      } catch (error) {
-        if (!required) return;
-        if (attempt === attempts) {
-          throw new Error(`Could not prerender ${entry.pathSlug} from ${entry.rawUrl}`, {
-            cause: error,
-          });
-        }
-        await new Promise((resolve) => setTimeout(resolve, 250 * attempt));
-      }
+    try {
+      const content = await loadContent(entry);
+      if (!content.trim()) throw new Error("Empty skill body");
+      prerenderSkillContent.set(entry.rawUrl, content);
+    } catch (cause) {
+      throw new Error(`Could not prerender ${entry.pathSlug} from ${entry.rawUrl}`, {
+        cause,
+      });
     }
   });
 }
@@ -110,7 +101,6 @@ export function prefetchFirstPartySkills(): Promise<void> {
     registry.filter((entry) => entry.user === "ibelick" && entry.repo === "skills"),
     defaultSkillContentLoader,
     4,
-    true,
   );
 }
 
