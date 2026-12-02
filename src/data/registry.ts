@@ -11831,6 +11831,176 @@ const registrySource: RegistrySourceSkill[] = [
     description:
       "Turn product screens into launch stills and clips, laid back in 3D with a sharp band through the feature.",
   },
+  {
+    slug: "animate-3d-construction",
+    user: "MengTo",
+    repo: "Skills",
+    rawUrl:
+      "https://raw.githubusercontent.com/MengTo/Skills/main/agent-skills/game-development/animate-3d-construction/SKILL.md",
+    githubUrl:
+      "https://github.com/MengTo/Skills/blob/main/agent-skills/game-development/animate-3d-construction/SKILL.md",
+    name: "animate-3d-construction",
+    topics: ["3d","motion"],
+    description:
+      "Animate a 3D structure assembling through scaffolding and staged reveals until it matches the playable model.",
+  },
+  {
+    slug: "animate-ink-landscapes",
+    user: "MengTo",
+    repo: "Skills",
+    rawUrl:
+      "https://raw.githubusercontent.com/MengTo/Skills/main/agent-skills/web-design/animate-ink-landscapes/SKILL.md",
+    githubUrl:
+      "https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/animate-ink-landscapes/SKILL.md",
+    name: "animate-ink-landscapes",
+    topics: ["motion","visual"],
+    description:
+      "Reveal a landscape drawing in irregular brush passes on scroll, then settle into the finished wash.",
+  },
+  {
+    slug: "design-glass-game-hud",
+    user: "MengTo",
+    repo: "Skills",
+    rawUrl:
+      "https://raw.githubusercontent.com/MengTo/Skills/main/agent-skills/game-development/design-glass-game-hud/SKILL.md",
+    githubUrl:
+      "https://github.com/MengTo/Skills/blob/main/agent-skills/game-development/design-glass-game-hud/SKILL.md",
+    name: "design-glass-game-hud",
+    topics: ["visual","interaction"],
+    description:
+      "Design glass toolbars, inspectors, and upgrade menus over moving 3D gameplay without hiding the action.",
+  },
+  {
+    slug: "design-neoclassical-pages",
+    user: "MengTo",
+    repo: "Skills",
+    rawUrl:
+      "https://raw.githubusercontent.com/MengTo/Skills/main/agent-skills/web-design/design-neoclassical-pages/SKILL.md",
+    githubUrl:
+      "https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/design-neoclassical-pages/SKILL.md",
+    name: "design-neoclassical-pages",
+    topics: ["visual","typography"],
+    description:
+      "Turn painted and engraved references into responsive pages with paper surfaces, editorial type, and working controls.",
+  },
+  {
+    slug: "reveal-ink-on-hover",
+    user: "MengTo",
+    repo: "Skills",
+    rawUrl:
+      "https://raw.githubusercontent.com/MengTo/Skills/main/agent-skills/web-design/reveal-ink-on-hover/SKILL.md",
+    githubUrl:
+      "https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/reveal-ink-on-hover/SKILL.md",
+    name: "reveal-ink-on-hover",
+    topics: ["interaction","visual"],
+    description:
+      "Reveal ink under the pointer on a painting or cutout, with a soft brush edge and a keyboard alternative.",
+  },
+  {
+    slug: "site-3d-game-structures",
+    user: "MengTo",
+    repo: "Skills",
+    rawUrl:
+      "https://raw.githubusercontent.com/MengTo/Skills/main/agent-skills/game-development/site-3d-game-structures/SKILL.md",
+    githubUrl:
+      "https://github.com/MengTo/Skills/blob/main/agent-skills/game-development/site-3d-game-structures/SKILL.md",
+    name: "site-3d-game-structures",
+    topics: ["3d","visual"],
+    description:
+      "Build placeable houses, walls, and bridges whose visual footprint matches the walkable space.",
+  },
+  {
+    slug: "texture-3d-game-landscapes",
+    user: "MengTo",
+    repo: "Skills",
+    rawUrl:
+      "https://raw.githubusercontent.com/MengTo/Skills/main/agent-skills/game-development/texture-3d-game-landscapes/SKILL.md",
+    githubUrl:
+      "https://github.com/MengTo/Skills/blob/main/agent-skills/game-development/texture-3d-game-landscapes/SKILL.md",
+    name: "texture-3d-game-landscapes",
+    topics: ["3d","visual"],
+    description:
+      "Texture navigable terrain with grounded transitions between meadow, gravel, rock, water, and snow.",
+  },
+  {
+    slug: "cool-particles",
+    user: "kelvinkn17",
+    repo: "skills",
+    rawUrl:
+      "https://raw.githubusercontent.com/kelvinkn17/skills/main/skills/cool-particles/SKILL.md",
+    githubUrl:
+      "https://github.com/kelvinkn17/skills/blob/main/skills/cool-particles/SKILL.md",
+    name: "cool-particles",
+    topics: ["3d","visual","motion"],
+    description:
+      "Draw objects, words, and small scenes as glowing 3D dot clouds in WebGL, with palettes, dot styles, and post effects.",
+  },
+  {
+    slug: "dxe-interface-copy",
+    user: "kemiljk",
+    repo: "skills",
+    rawUrl:
+      "https://raw.githubusercontent.com/kemiljk/skills/main/skills/dxe-interface-copy/SKILL.md",
+    githubUrl:
+      "https://github.com/kemiljk/skills/blob/main/skills/dxe-interface-copy/SKILL.md",
+    name: "dxe-interface-copy",
+    topics: ["craft","typography"],
+    description:
+      "Write the words inside an interface so each label, empty state, error, and confirmation says what happened and what to do.",
+  },
+  {
+    slug: "dxe-perceived-performance",
+    user: "kemiljk",
+    repo: "skills",
+    rawUrl:
+      "https://raw.githubusercontent.com/kemiljk/skills/main/skills/dxe-perceived-performance/SKILL.md",
+    githubUrl:
+      "https://github.com/kemiljk/skills/blob/main/skills/dxe-perceived-performance/SKILL.md",
+    name: "dxe-perceived-performance",
+    topics: ["performance","interaction"],
+    description:
+      "Make waits feel honest and short with immediate feedback, loading states, optimistic updates, and a clear failed path.",
+  },
+  {
+    slug: "dxe-visual-hierarchy",
+    user: "kemiljk",
+    repo: "skills",
+    rawUrl:
+      "https://raw.githubusercontent.com/kemiljk/skills/main/skills/dxe-visual-hierarchy/SKILL.md",
+    githubUrl:
+      "https://github.com/kemiljk/skills/blob/main/skills/dxe-visual-hierarchy/SKILL.md",
+    name: "dxe-visual-hierarchy",
+    topics: ["visual","craft"],
+    description:
+      "Decide what someone notices first: scanning order, grouping, type scale, spacing, and emphasis.",
+  },
+  {
+    slug: "next-performance",
+    user: "vercel",
+    repo: "next.js",
+    rawUrl:
+      "https://raw.githubusercontent.com/vercel/next.js/canary/skills/next-performance/SKILL.md",
+    githubUrl:
+      "https://github.com/vercel/next.js/blob/canary/skills/next-performance/SKILL.md",
+    name: "next-performance",
+    topics: ["nextjs","performance"],
+    description:
+      "Diagnose a slow Next.js app before changing it: slow routes, heavy client JavaScript, and slow startup or navigation.",
+  },
+  {
+    slug: "generating-styleguide",
+    user: "fflurpage",
+    repo: "skills",
+    rawUrl:
+      "https://raw.githubusercontent.com/fflurpage/skills/main/generating-styleguide/SKILL.md",
+    githubUrl:
+      "https://github.com/fflurpage/skills/blob/main/generating-styleguide/SKILL.md",
+    files: ["references/astro-example.md", "references/ui-and-data.md"],
+    name: "generating-styleguide",
+    topics: ["systems","visual"],
+    description:
+      "Generate a styleguide page that shows a project’s real styles and tokens, or install a starter theme when the project has none.",
+  },
 ];
 
 const buildInitialPathSlug = (entry: RegistrySourceSkill) => {
