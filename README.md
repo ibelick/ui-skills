@@ -6,6 +6,8 @@ Skills for Design Engineers.
 
 More on [ui-skills.com](https://www.ui-skills.com/)
 
+Ibelick’s skills live in [ibelick/skills](https://github.com/ibelick/skills).
+
 ## CLI
 
 Browse and fetch skills from your terminal.

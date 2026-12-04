@@ -28,10 +28,10 @@ describe("code highlighter", () => {
 
   test("highlights install commands", async () => {
     const html = await highlightShellCommand(
-      "npx skills add https://github.com/ibelick/ui-skills --skill ui-skills-root",
+      "npx skills add https://github.com/ibelick/skills --skill ui-skills-root",
     );
     assert.match(html, /npx/);
-    assert.match(html, /https:\/\/github.com\/ibelick\/ui-skills/);
+    assert.match(html, /https:\/\/github.com\/ibelick\/skills/);
     assert.match(html, /ui-skills-root/);
   });
 

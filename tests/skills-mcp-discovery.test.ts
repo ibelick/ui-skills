@@ -48,7 +48,7 @@ describe("skills and MCP discovery", () => {
       rawUrl: "https://example.com/prefetch-failure",
     };
     await prefetchPrerenderSkills([entry], async () => {
-      throw new Error("temporary failure");
+      throw new Error("third-party source unavailable");
     });
     const originalFetch = globalThis.fetch;
     globalThis.fetch = (async () => new Response("# recovered")) as typeof fetch;
@@ -57,6 +57,20 @@ describe("skills and MCP discovery", () => {
     } finally {
       globalThis.fetch = originalFetch;
     }
+  });
+
+  test("fails prerender when a first-party skill is unavailable or empty", async () => {
+    const entry = { ...registry[0]!, rawUrl: "https://example.com/first-party" };
+    await assert.rejects(
+      prefetchPrerenderSkills([entry], async () => {
+        throw new Error("first-party source unavailable");
+      }),
+      /Could not prerender .* from https:\/\/example\.com\/first-party/,
+    );
+    await assert.rejects(
+      prefetchPrerenderSkills([entry], async () => ""),
+      /Could not prerender .* from https:\/\/example\.com\/first-party/,
+    );
   });
 
   test("discovery names are unique and RFC-safe for the full registry", () => {

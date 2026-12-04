@@ -55,11 +55,11 @@ const registrySource: RegistrySourceSkill[] = [
   {
     slug: "ui-skills-root",
     user: "ibelick",
-    repo: "ui-skills",
+    repo: "skills",
     rawUrl:
-      "https://raw.githubusercontent.com/ibelick/ui-skills/main/skills/ui-skills-root/SKILL.md",
+      "https://raw.githubusercontent.com/ibelick/skills/main/skills/ui-skills-root/SKILL.md",
     githubUrl:
-      "https://github.com/ibelick/ui-skills/blob/main/skills/ui-skills-root/SKILL.md",
+      "https://github.com/ibelick/skills/blob/main/skills/ui-skills-root/SKILL.md",
     name: "ui-skills-root",
     topics: ["systems", "tooling", "architecture"],
     description:
@@ -68,11 +68,11 @@ const registrySource: RegistrySourceSkill[] = [
   {
     slug: "baseline-ui",
     user: "ibelick",
-    repo: "ui-skills",
+    repo: "skills",
     rawUrl:
-      "https://raw.githubusercontent.com/ibelick/ui-skills/main/skills/baseline-ui/SKILL.md",
+      "https://raw.githubusercontent.com/ibelick/skills/main/skills/baseline-ui/SKILL.md",
     githubUrl:
-      "https://github.com/ibelick/ui-skills/blob/main/skills/baseline-ui/SKILL.md",
+      "https://github.com/ibelick/skills/blob/main/skills/baseline-ui/SKILL.md",
     name: "baseline-ui",
     topics: ["systems", "visual", "craft"],
     description:
@@ -81,11 +81,11 @@ const registrySource: RegistrySourceSkill[] = [
   {
     slug: "create-design-md",
     user: "ibelick",
-    repo: "ui-skills",
+    repo: "skills",
     rawUrl:
-      "https://raw.githubusercontent.com/ibelick/ui-skills/main/skills/create-design-md/SKILL.md",
+      "https://raw.githubusercontent.com/ibelick/skills/main/skills/create-design-md/SKILL.md",
     githubUrl:
-      "https://github.com/ibelick/ui-skills/blob/main/skills/create-design-md/SKILL.md",
+      "https://github.com/ibelick/skills/blob/main/skills/create-design-md/SKILL.md",
     name: "create-design-md",
     topics: ["systems", "tooling", "visual"],
     description:
@@ -349,11 +349,11 @@ const registrySource: RegistrySourceSkill[] = [
   {
     slug: "fixing-accessibility",
     user: "ibelick",
-    repo: "ui-skills",
+    repo: "skills",
     rawUrl:
-      "https://raw.githubusercontent.com/ibelick/ui-skills/main/skills/fixing-accessibility/SKILL.md",
+      "https://raw.githubusercontent.com/ibelick/skills/main/skills/fixing-accessibility/SKILL.md",
     githubUrl:
-      "https://github.com/ibelick/ui-skills/blob/main/skills/fixing-accessibility/SKILL.md",
+      "https://github.com/ibelick/skills/blob/main/skills/fixing-accessibility/SKILL.md",
     name: "fixing-accessibility",
     topics: ["accessibility", "testing", "frontend"],
     description:
@@ -362,11 +362,11 @@ const registrySource: RegistrySourceSkill[] = [
   {
     slug: "fixing-metadata",
     user: "ibelick",
-    repo: "ui-skills",
+    repo: "skills",
     rawUrl:
-      "https://raw.githubusercontent.com/ibelick/ui-skills/main/skills/fixing-metadata/SKILL.md",
+      "https://raw.githubusercontent.com/ibelick/skills/main/skills/fixing-metadata/SKILL.md",
     githubUrl:
-      "https://github.com/ibelick/ui-skills/blob/main/skills/fixing-metadata/SKILL.md",
+      "https://github.com/ibelick/skills/blob/main/skills/fixing-metadata/SKILL.md",
     name: "fixing-metadata",
     topics: ["architecture", "frontend", "tooling"],
     description:
@@ -375,11 +375,11 @@ const registrySource: RegistrySourceSkill[] = [
   {
     slug: "fixing-motion-performance",
     user: "ibelick",
-    repo: "ui-skills",
+    repo: "skills",
     rawUrl:
-      "https://raw.githubusercontent.com/ibelick/ui-skills/main/skills/fixing-motion-performance/SKILL.md",
+      "https://raw.githubusercontent.com/ibelick/skills/main/skills/fixing-motion-performance/SKILL.md",
     githubUrl:
-      "https://github.com/ibelick/ui-skills/blob/main/skills/fixing-motion-performance/SKILL.md",
+      "https://github.com/ibelick/skills/blob/main/skills/fixing-motion-performance/SKILL.md",
     name: "fixing-motion-performance",
     topics: ["motion", "performance", "frontend"],
     description:
@@ -1263,11 +1263,11 @@ const registrySource: RegistrySourceSkill[] = [
   {
     slug: "improve-ui",
     user: "ibelick",
-    repo: "ui-skills",
+    repo: "skills",
     rawUrl:
-      "https://raw.githubusercontent.com/ibelick/ui-skills/main/skills/improve-ui/SKILL.md",
+      "https://raw.githubusercontent.com/ibelick/skills/main/skills/improve-ui/SKILL.md",
     githubUrl:
-      "https://github.com/ibelick/ui-skills/blob/main/skills/improve-ui/SKILL.md",
+      "https://github.com/ibelick/skills/blob/main/skills/improve-ui/SKILL.md",
     name: "improve-ui",
     topics: ["visual", "systems", "frontend"],
     description:
@@ -5380,11 +5380,11 @@ const registrySource: RegistrySourceSkill[] = [
   {
     slug: "component-canvas",
     user: "ibelick",
-    repo: "ui-skills",
+    repo: "skills",
     rawUrl:
-      "https://raw.githubusercontent.com/ibelick/ui-skills/main/skills/component-canvas/SKILL.md",
+      "https://raw.githubusercontent.com/ibelick/skills/main/skills/component-canvas/SKILL.md",
     githubUrl:
-      "https://github.com/ibelick/ui-skills/blob/main/skills/component-canvas/SKILL.md",
+      "https://github.com/ibelick/skills/blob/main/skills/component-canvas/SKILL.md",
     name: "component-canvas",
     topics: ["systems", "interaction", "frontend"],
     description:
@@ -5781,11 +5781,11 @@ const registrySource: RegistrySourceSkill[] = [
   {
     slug: "create-canvas",
     user: "ibelick",
-    repo: "ui-skills",
+    repo: "skills",
     rawUrl:
-      "https://raw.githubusercontent.com/ibelick/ui-skills/main/skills/create-canvas/SKILL.md",
+      "https://raw.githubusercontent.com/ibelick/skills/main/skills/create-canvas/SKILL.md",
     githubUrl:
-      "https://github.com/ibelick/ui-skills/blob/main/skills/create-canvas/SKILL.md",
+      "https://github.com/ibelick/skills/blob/main/skills/create-canvas/SKILL.md",
     name: "create-canvas",
     topics: ["systems", "interaction", "frontend"],
     description:
@@ -10974,11 +10974,11 @@ const registrySource: RegistrySourceSkill[] = [
   {
     slug: "device-frames",
     user: "ibelick",
-    repo: "ui-skills",
+    repo: "skills",
     rawUrl:
-      "https://raw.githubusercontent.com/ibelick/ui-skills/main/skills/device-frames/SKILL.md",
+      "https://raw.githubusercontent.com/ibelick/skills/main/skills/device-frames/SKILL.md",
     githubUrl:
-      "https://github.com/ibelick/ui-skills/blob/main/skills/device-frames/SKILL.md",
+      "https://github.com/ibelick/skills/blob/main/skills/device-frames/SKILL.md",
     name: "device-frames",
     topics: ["visual", "frontend", "video"],
     description:
@@ -11490,11 +11490,11 @@ const registrySource: RegistrySourceSkill[] = [
   {
     slug: "photographing-software",
     user: "ibelick",
-    repo: "ui-skills",
+    repo: "skills",
     rawUrl:
-      "https://raw.githubusercontent.com/ibelick/ui-skills/main/skills/photographing-software/SKILL.md",
+      "https://raw.githubusercontent.com/ibelick/skills/main/skills/photographing-software/SKILL.md",
     githubUrl:
-      "https://github.com/ibelick/ui-skills/blob/main/skills/photographing-software/SKILL.md",
+      "https://github.com/ibelick/skills/blob/main/skills/photographing-software/SKILL.md",
     name: "photographing-software",
     topics: ["visual", "frontend"],
     description:
@@ -11502,11 +11502,11 @@ const registrySource: RegistrySourceSkill[] = [
   },  {
     slug: "filming-software",
     user: "ibelick",
-    repo: "ui-skills",
+    repo: "skills",
     rawUrl:
-      "https://raw.githubusercontent.com/ibelick/ui-skills/main/skills/filming-software/SKILL.md",
+      "https://raw.githubusercontent.com/ibelick/skills/main/skills/filming-software/SKILL.md",
     githubUrl:
-      "https://github.com/ibelick/ui-skills/blob/main/skills/filming-software/SKILL.md",
+      "https://github.com/ibelick/skills/blob/main/skills/filming-software/SKILL.md",
     name: "filming-software",
     topics: ["video", "visual", "frontend"],
     description:
@@ -11799,6 +11799,308 @@ const registrySource: RegistrySourceSkill[] = [
     topics: ["remotion","video"],
     description:
       "Install reusable Remotion elements such as titles, backgrounds, charts, and caption styles.",
+  },
+  {
+    slug: "session-reels",
+    user: "ibelick",
+    repo: "skills",
+    rawUrl:
+      "https://raw.githubusercontent.com/ibelick/skills/main/skills/session-reels/SKILL.md",
+    githubUrl:
+      "https://github.com/ibelick/skills/blob/main/skills/session-reels/SKILL.md",
+    name: "session-reels",
+    topics: ["video","visual"],
+    description:
+      "Turn past coding sessions into a swipeable feed of short visual reels, one session per reel, and export any reel as MP4.",
+  },
+  {
+    slug: "oil-motion-effect",
+    user: "oil-oil",
+    repo: "oil-ui",
+    rawUrl:
+      "https://raw.githubusercontent.com/oil-oil/oil-ui/main/skills/oil-motion-effect/SKILL.md",
+    githubUrl:
+      "https://github.com/oil-oil/oil-ui/blob/main/skills/oil-motion-effect/SKILL.md",
+    files: ["references/check.md", "references/coverage.md", "references/feel.md", "references/kit.md", "references/patterns-ai.md", "references/patterns-ambient.md", "references/patterns-card.md", "references/patterns-data.md", "references/patterns-delight.md", "references/patterns-entrance.md", "references/patterns-feedback.md", "references/patterns-form.md", "references/patterns-game.md", "references/patterns-gesture.md", "references/patterns-media.md", "references/patterns-navigation.md", "references/patterns-one-take.md", "references/patterns-page.md", "references/patterns-scroll-story.md", "references/patterns-scroll.md", "references/patterns-text.md", "references/patterns-transition.md", "references/patterns.md", "references/principles.md", "references/stacks.md"],
+    name: "oil-motion-effect",
+    topics: ["motion","interaction"],
+    description:
+      "Design and tune interface motion for press, toggles, overlays, page transitions, lists, and scroll, then check the feel frame by frame.",
+  },
+  {
+    slug: "package-my-work",
+    user: "raphaelsalaja",
+    repo: "skill",
+    rawUrl:
+      "https://raw.githubusercontent.com/raphaelsalaja/skill/main/skills/package-my-work/SKILL.md",
+    githubUrl:
+      "https://github.com/raphaelsalaja/skill/blob/main/skills/package-my-work/SKILL.md",
+    name: "package-my-work",
+    topics: ["video","interaction"],
+    description:
+      "Record one interaction on a running page as a short clip, framed on the component with a real cursor and one push-in.",
+  },
+  {
+    slug: "product-shot",
+    user: "raphaelsalaja",
+    repo: "skill",
+    rawUrl:
+      "https://raw.githubusercontent.com/raphaelsalaja/skill/main/skills/product-shot/SKILL.md",
+    githubUrl:
+      "https://github.com/raphaelsalaja/skill/blob/main/skills/product-shot/SKILL.md",
+    name: "product-shot",
+    topics: ["visual","video"],
+    description:
+      "Turn product screens into launch stills and clips, laid back in 3D with a sharp band through the feature.",
+  },
+  {
+    slug: "animate-3d-construction",
+    user: "MengTo",
+    repo: "Skills",
+    rawUrl:
+      "https://raw.githubusercontent.com/MengTo/Skills/main/agent-skills/game-development/animate-3d-construction/SKILL.md",
+    githubUrl:
+      "https://github.com/MengTo/Skills/blob/main/agent-skills/game-development/animate-3d-construction/SKILL.md",
+    name: "animate-3d-construction",
+    topics: ["3d","motion"],
+    description:
+      "Animate a 3D structure assembling through scaffolding and staged reveals until it matches the playable model.",
+  },
+  {
+    slug: "animate-ink-landscapes",
+    user: "MengTo",
+    repo: "Skills",
+    rawUrl:
+      "https://raw.githubusercontent.com/MengTo/Skills/main/agent-skills/web-design/animate-ink-landscapes/SKILL.md",
+    githubUrl:
+      "https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/animate-ink-landscapes/SKILL.md",
+    name: "animate-ink-landscapes",
+    topics: ["motion","visual"],
+    description:
+      "Reveal a landscape drawing in irregular brush passes on scroll, then settle into the finished wash.",
+  },
+  {
+    slug: "design-glass-game-hud",
+    user: "MengTo",
+    repo: "Skills",
+    rawUrl:
+      "https://raw.githubusercontent.com/MengTo/Skills/main/agent-skills/game-development/design-glass-game-hud/SKILL.md",
+    githubUrl:
+      "https://github.com/MengTo/Skills/blob/main/agent-skills/game-development/design-glass-game-hud/SKILL.md",
+    name: "design-glass-game-hud",
+    topics: ["visual","interaction"],
+    description:
+      "Design glass toolbars, inspectors, and upgrade menus over moving 3D gameplay without hiding the action.",
+  },
+  {
+    slug: "design-neoclassical-pages",
+    user: "MengTo",
+    repo: "Skills",
+    rawUrl:
+      "https://raw.githubusercontent.com/MengTo/Skills/main/agent-skills/web-design/design-neoclassical-pages/SKILL.md",
+    githubUrl:
+      "https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/design-neoclassical-pages/SKILL.md",
+    name: "design-neoclassical-pages",
+    topics: ["visual","typography"],
+    description:
+      "Turn painted and engraved references into responsive pages with paper surfaces, editorial type, and working controls.",
+  },
+  {
+    slug: "reveal-ink-on-hover",
+    user: "MengTo",
+    repo: "Skills",
+    rawUrl:
+      "https://raw.githubusercontent.com/MengTo/Skills/main/agent-skills/web-design/reveal-ink-on-hover/SKILL.md",
+    githubUrl:
+      "https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/reveal-ink-on-hover/SKILL.md",
+    name: "reveal-ink-on-hover",
+    topics: ["interaction","visual"],
+    description:
+      "Reveal ink under the pointer on a painting or cutout, with a soft brush edge and a keyboard alternative.",
+  },
+  {
+    slug: "site-3d-game-structures",
+    user: "MengTo",
+    repo: "Skills",
+    rawUrl:
+      "https://raw.githubusercontent.com/MengTo/Skills/main/agent-skills/game-development/site-3d-game-structures/SKILL.md",
+    githubUrl:
+      "https://github.com/MengTo/Skills/blob/main/agent-skills/game-development/site-3d-game-structures/SKILL.md",
+    name: "site-3d-game-structures",
+    topics: ["3d","visual"],
+    description:
+      "Build placeable houses, walls, and bridges whose visual footprint matches the walkable space.",
+  },
+  {
+    slug: "texture-3d-game-landscapes",
+    user: "MengTo",
+    repo: "Skills",
+    rawUrl:
+      "https://raw.githubusercontent.com/MengTo/Skills/main/agent-skills/game-development/texture-3d-game-landscapes/SKILL.md",
+    githubUrl:
+      "https://github.com/MengTo/Skills/blob/main/agent-skills/game-development/texture-3d-game-landscapes/SKILL.md",
+    name: "texture-3d-game-landscapes",
+    topics: ["3d","visual"],
+    description:
+      "Texture navigable terrain with grounded transitions between meadow, gravel, rock, water, and snow.",
+  },
+  {
+    slug: "cool-particles",
+    user: "kelvinkn17",
+    repo: "skills",
+    rawUrl:
+      "https://raw.githubusercontent.com/kelvinkn17/skills/main/skills/cool-particles/SKILL.md",
+    githubUrl:
+      "https://github.com/kelvinkn17/skills/blob/main/skills/cool-particles/SKILL.md",
+    name: "cool-particles",
+    topics: ["3d","visual","motion"],
+    description:
+      "Draw objects, words, and small scenes as glowing 3D dot clouds in WebGL, with palettes, dot styles, and post effects.",
+  },
+  {
+    slug: "dxe-interface-copy",
+    user: "kemiljk",
+    repo: "skills",
+    rawUrl:
+      "https://raw.githubusercontent.com/kemiljk/skills/main/skills/dxe-interface-copy/SKILL.md",
+    githubUrl:
+      "https://github.com/kemiljk/skills/blob/main/skills/dxe-interface-copy/SKILL.md",
+    name: "dxe-interface-copy",
+    topics: ["craft","typography"],
+    description:
+      "Write the words inside an interface so each label, empty state, error, and confirmation says what happened and what to do.",
+  },
+  {
+    slug: "dxe-perceived-performance",
+    user: "kemiljk",
+    repo: "skills",
+    rawUrl:
+      "https://raw.githubusercontent.com/kemiljk/skills/main/skills/dxe-perceived-performance/SKILL.md",
+    githubUrl:
+      "https://github.com/kemiljk/skills/blob/main/skills/dxe-perceived-performance/SKILL.md",
+    name: "dxe-perceived-performance",
+    topics: ["performance","interaction"],
+    description:
+      "Make waits feel honest and short with immediate feedback, loading states, optimistic updates, and a clear failed path.",
+  },
+  {
+    slug: "dxe-visual-hierarchy",
+    user: "kemiljk",
+    repo: "skills",
+    rawUrl:
+      "https://raw.githubusercontent.com/kemiljk/skills/main/skills/dxe-visual-hierarchy/SKILL.md",
+    githubUrl:
+      "https://github.com/kemiljk/skills/blob/main/skills/dxe-visual-hierarchy/SKILL.md",
+    name: "dxe-visual-hierarchy",
+    topics: ["visual","craft"],
+    description:
+      "Decide what someone notices first: scanning order, grouping, type scale, spacing, and emphasis.",
+  },
+  {
+    slug: "next-performance",
+    user: "vercel",
+    repo: "next.js",
+    rawUrl:
+      "https://raw.githubusercontent.com/vercel/next.js/canary/skills/next-performance/SKILL.md",
+    githubUrl:
+      "https://github.com/vercel/next.js/blob/canary/skills/next-performance/SKILL.md",
+    name: "next-performance",
+    topics: ["nextjs","performance"],
+    description:
+      "Diagnose a slow Next.js app before changing it: slow routes, heavy client JavaScript, and slow startup or navigation.",
+  },
+  {
+    slug: "generating-styleguide",
+    user: "fflurpage",
+    repo: "skills",
+    rawUrl:
+      "https://raw.githubusercontent.com/fflurpage/skills/main/generating-styleguide/SKILL.md",
+    githubUrl:
+      "https://github.com/fflurpage/skills/blob/main/generating-styleguide/SKILL.md",
+    files: ["references/astro-example.md", "references/ui-and-data.md"],
+    name: "generating-styleguide",
+    topics: ["systems","visual"],
+    description:
+      "Generate a styleguide page that shows a project’s real styles and tokens, or install a starter theme when the project has none.",
+  },
+  {
+    slug: "generating-uikit",
+    user: "fflurpage",
+    repo: "skills",
+    rawUrl:
+      "https://raw.githubusercontent.com/fflurpage/skills/main/generating-uikit/SKILL.md",
+    githubUrl:
+      "https://github.com/fflurpage/skills/blob/main/generating-uikit/SKILL.md",
+    files: ["references/presets.md", "references/preview.md"],
+    name: "generating-uikit",
+    topics: ["systems","frontend"],
+    description:
+      "Generate a styled component kit and an isolated preview, or document a project's existing components and their real props.",
+  },
+  {
+    slug: "fix-layout-shift",
+    user: "emilkowalski",
+    repo: "skills",
+    rawUrl:
+      "https://raw.githubusercontent.com/emilkowalski/skills/main/skills/fix-layout-shift/SKILL.md",
+    githubUrl:
+      "https://github.com/emilkowalski/skills/blob/main/skills/fix-layout-shift/SKILL.md",
+    name: "fix-layout-shift",
+    topics: ["performance","visual"],
+    description:
+      "Find and fix layout shifts from fonts, images, arriving data, and updates after interaction, on mobile and desktop.",
+  },
+  {
+    slug: "dxe-interrogate-animation",
+    user: "kemiljk",
+    repo: "skills",
+    rawUrl:
+      "https://raw.githubusercontent.com/kemiljk/skills/main/skills/dxe-interrogate-animation/SKILL.md",
+    githubUrl:
+      "https://github.com/kemiljk/skills/blob/main/skills/dxe-interrogate-animation/SKILL.md",
+    name: "dxe-interrogate-animation",
+    topics: ["motion","debugging"],
+    description:
+      "Diagnose a UI animation that flashes, jumps, ghosts, clips, or stalls by inspecting a recording frame by frame.",
+  },
+  {
+    slug: "image-to-code",
+    user: "MengTo",
+    repo: "Skills",
+    rawUrl:
+      "https://raw.githubusercontent.com/MengTo/Skills/main/agent-skills/web-design/image-to-code/SKILL.md",
+    githubUrl:
+      "https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/image-to-code/SKILL.md",
+    name: "image-to-code",
+    topics: ["visual","frontend"],
+    description:
+      "Generate a design image, study it, and implement the page so the built site matches that image.",
+  },
+  {
+    slug: "rig-modular-characters",
+    user: "MengTo",
+    repo: "Skills",
+    rawUrl:
+      "https://raw.githubusercontent.com/MengTo/Skills/main/agent-skills/3d/rig-modular-characters/SKILL.md",
+    githubUrl:
+      "https://github.com/MengTo/Skills/blob/main/agent-skills/3d/rig-modular-characters/SKILL.md",
+    name: "rig-modular-characters",
+    topics: ["3d","motion"],
+    description:
+      "Turn a character design into a modular animated 3D character with a control rig, baked hair and cloth, and a Three.js viewer.",
+  },
+  {
+    slug: "extract-taste",
+    user: "ibelick",
+    repo: "skills",
+    rawUrl:
+      "https://raw.githubusercontent.com/ibelick/skills/main/skills/extract-taste/SKILL.md",
+    githubUrl:
+      "https://github.com/ibelick/skills/blob/main/skills/extract-taste/SKILL.md",
+    name: "extract-taste",
+    topics: ["taste","visual","craft"],
+    description:
+      "Turn a website, image, video, or app into a live canvas of its taste: palette, fonts, type scale, signature moment, and key elements in real code.",
   },
 ];
 

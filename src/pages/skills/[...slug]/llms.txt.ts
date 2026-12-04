@@ -4,11 +4,15 @@ import {
   getRegistryByPath,
   getSkillByPath,
 } from "../../../lib/skill-catalog";
-import { defaultSkillContentLoader } from "../../../lib/agent-skills-discovery";
+import {
+  defaultSkillContentLoader,
+  prefetchFirstPartySkills,
+} from "../../../lib/agent-skills-discovery";
 
 export const prerender = true;
 
-export function getStaticPaths() {
+export async function getStaticPaths() {
+  if (import.meta.env.PROD) await prefetchFirstPartySkills();
   return getCanonicalSkillPaths();
 }
 
