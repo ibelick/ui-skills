@@ -12001,6 +12001,85 @@ const registrySource: RegistrySourceSkill[] = [
     description:
       "Generate a styleguide page that shows a project’s real styles and tokens, or install a starter theme when the project has none.",
   },
+  {
+    slug: "generating-uikit",
+    user: "fflurpage",
+    repo: "skills",
+    rawUrl:
+      "https://raw.githubusercontent.com/fflurpage/skills/main/generating-uikit/SKILL.md",
+    githubUrl:
+      "https://github.com/fflurpage/skills/blob/main/generating-uikit/SKILL.md",
+    files: ["references/presets.md", "references/preview.md"],
+    name: "generating-uikit",
+    topics: ["systems","frontend"],
+    description:
+      "Generate a styled component kit and an isolated preview, or document a project's existing components and their real props.",
+  },
+  {
+    slug: "fix-layout-shift",
+    user: "emilkowalski",
+    repo: "skills",
+    rawUrl:
+      "https://raw.githubusercontent.com/emilkowalski/skills/main/skills/fix-layout-shift/SKILL.md",
+    githubUrl:
+      "https://github.com/emilkowalski/skills/blob/main/skills/fix-layout-shift/SKILL.md",
+    name: "fix-layout-shift",
+    topics: ["performance","visual"],
+    description:
+      "Find and fix layout shifts from fonts, images, arriving data, and updates after interaction, on mobile and desktop.",
+  },
+  {
+    slug: "dxe-interrogate-animation",
+    user: "kemiljk",
+    repo: "skills",
+    rawUrl:
+      "https://raw.githubusercontent.com/kemiljk/skills/main/skills/dxe-interrogate-animation/SKILL.md",
+    githubUrl:
+      "https://github.com/kemiljk/skills/blob/main/skills/dxe-interrogate-animation/SKILL.md",
+    name: "dxe-interrogate-animation",
+    topics: ["motion","debugging"],
+    description:
+      "Diagnose a UI animation that flashes, jumps, ghosts, clips, or stalls by inspecting a recording frame by frame.",
+  },
+  {
+    slug: "image-to-code",
+    user: "MengTo",
+    repo: "Skills",
+    rawUrl:
+      "https://raw.githubusercontent.com/MengTo/Skills/main/agent-skills/web-design/image-to-code/SKILL.md",
+    githubUrl:
+      "https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/image-to-code/SKILL.md",
+    name: "image-to-code",
+    topics: ["visual","frontend"],
+    description:
+      "Generate a design image, study it, and implement the page so the built site matches that image.",
+  },
+  {
+    slug: "rig-modular-characters",
+    user: "MengTo",
+    repo: "Skills",
+    rawUrl:
+      "https://raw.githubusercontent.com/MengTo/Skills/main/agent-skills/3d/rig-modular-characters/SKILL.md",
+    githubUrl:
+      "https://github.com/MengTo/Skills/blob/main/agent-skills/3d/rig-modular-characters/SKILL.md",
+    name: "rig-modular-characters",
+    topics: ["3d","motion"],
+    description:
+      "Turn a character design into a modular animated 3D character with a control rig, baked hair and cloth, and a Three.js viewer.",
+  },
+  {
+    slug: "extract-taste",
+    user: "ibelick",
+    repo: "skills",
+    rawUrl:
+      "https://raw.githubusercontent.com/ibelick/skills/main/skills/extract-taste/SKILL.md",
+    githubUrl:
+      "https://github.com/ibelick/skills/blob/main/skills/extract-taste/SKILL.md",
+    name: "extract-taste",
+    topics: ["taste","visual","craft"],
+    description:
+      "Turn a website, image, video, or app into a live canvas of its taste: palette, fonts, type scale, signature moment, and key elements in real code.",
+  },
 ];
 
 const buildInitialPathSlug = (entry: RegistrySourceSkill) => {
