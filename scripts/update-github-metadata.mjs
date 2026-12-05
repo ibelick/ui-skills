@@ -1,4 +1,4 @@
-import { writeFile } from "node:fs/promises";
+import { readFile, writeFile } from "node:fs/promises";
 import { githubResources } from "../src/data/github-resources.ts";
 import { registry } from "../src/data/registry.ts";
 
@@ -68,22 +68,33 @@ const readRepository = async (githubRepo) => {
   };
 };
 
+const previousMetadata = JSON.parse(await readFile(metadataFile, "utf8"));
+const previousRepositories = previousMetadata.repositories ?? {};
+
 const metadata = {};
-for (const githubRepo of requiredRepositories.values()) {
-  const repository = await readRepository(githubRepo);
-  if (!repository) {
-    throw new Error(`GitHub returned 404 for ${githubRepo}`);
+const rememberRepository = (githubRepo, repository) => {
+  const key = githubRepo.toLowerCase();
+  if (repository) {
+    metadata[key] = repository;
+    return;
   }
-  metadata[githubRepo.toLowerCase()] = repository;
+
+  const previous = previousRepositories[key];
+  if (previous) {
+    console.warn(`Keeping the previous star count for ${githubRepo}; GitHub returned 404.`);
+    metadata[key] = previous;
+    return;
+  }
+
+  console.warn(`Skipping ${githubRepo}; GitHub returned 404.`);
+};
+
+for (const githubRepo of requiredRepositories.values()) {
+  rememberRepository(githubRepo, await readRepository(githubRepo));
 }
 
 for (const githubRepo of skillRepositories.values()) {
-  const repository = await readRepository(githubRepo);
-  if (!repository) {
-    console.warn(`Skipping ${githubRepo}; GitHub returned 404.`);
-    continue;
-  }
-  metadata[githubRepo.toLowerCase()] = repository;
+  rememberRepository(githubRepo, await readRepository(githubRepo));
 }
 
 const sortedRepositories = Object.fromEntries(
