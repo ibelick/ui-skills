@@ -3,6 +3,10 @@
   "compatibility_date": "2026-01-07",
   "compatibility_flags": ["nodejs_compat"],
   "keep_vars": true,
+  // Workers Caching bills static asset requests. Leave it off so pages and /stars.json stay free.
+  "cache": {
+    "enabled": false,
+  },
   // Deployed default. Local development overrides this through ignored .dev.vars.
   "vars": {
     "BETTER_AUTH_URL": "https://www.ui-skills.com",
@@ -29,6 +33,8 @@
     "not_found_handling": "404-page",
     "html_handling": "drop-trailing-slash",
     "run_worker_first": [
+      "!/stars.json",
+      "!/_astro/*",
       "/api/auth",
       "/api/auth/*",
       "/login",

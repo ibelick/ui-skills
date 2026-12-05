@@ -6,7 +6,6 @@ import {
   formatStarCount,
 } from "../src/lib/format-stars.ts";
 import { formatLoadedStarCount } from "../src/lib/github-stars-client.ts";
-import { patchWranglerSource } from "../scripts/patch-wrangler-upload-retry.mjs";
 import { starsPayload } from "../scripts/write-stars-json.mjs";
 
 describe("star counts stay out of page HTML", () => {
@@ -64,39 +63,29 @@ describe("star counts stay out of page HTML", () => {
       { repositories: { "ibelick/ui-skills": 11707 } },
     );
   });
-});
 
-describe("wrangler asset session retry", () => {
-  test("retries a gateway timeout on the upload session and is idempotent", () => {
-    const source = `before
-      logger.info("\\u{1F300} Starting asset upload...");
-      const initializeAssetsResponse = await fetchResult(complianceConfig, url4, {
-        headers: { "Content-Type": "application/json" },
-        method: "POST",
-        body: JSON.stringify({ manifest })
-      });
-after`;
-    const updated = patchWranglerSource(source);
-    assert.equal(updated.status, "updated");
-    assert.match(updated.source, /assetUploadAttempt >= 4/);
-    assert.match(updated.source, /assetUploadStatus === 504/);
-    assert.equal(
-      updated.source.includes(
-        "const initializeAssetsResponse = await fetchResult",
-      ),
-      false,
+  test("keeps static assets off the worker and on an upgradable wrangler", async () => {
+    const config = await readFile("wrangler.jsonc", "utf8");
+    assert.match(config, /"enabled": false/);
+    assert.match(config, /"!\/stars\.json"/);
+    assert.match(config, /"!\/_astro\/\*"/);
+    const pkg = JSON.parse(await readFile("package.json", "utf8"));
+    const wrangler = JSON.parse(
+      await readFile("node_modules/wrangler/package.json", "utf8"),
     );
-    const again = patchWranglerSource(updated.source);
-    assert.equal(again.status, "patched");
-    assert.equal(again.source, updated.source);
-  });
-
-  test("matches the installed wrangler bundle", async () => {
-    const installed = await readFile(
-      "node_modules/wrangler/wrangler-dist/cli.js",
-      "utf8",
+    const [major, minor, patch] = wrangler.version.split(".").map(Number);
+    assert.equal(major, 4);
+    assert.ok(
+      minor > 156 || (minor === 156 && patch >= 1),
+      wrangler.version,
     );
-    const result = patchWranglerSource(installed);
-    assert.notEqual(result.status, "missing");
+    const declared = pkg.devDependencies.wrangler.match(/^\^4\.(\d+)\.(\d+)/);
+    assert.ok(declared);
+    const declaredMinor = Number(declared[1]);
+    const declaredPatch = Number(declared[2]);
+    assert.ok(
+      declaredMinor > 156 || (declaredMinor === 156 && declaredPatch >= 1),
+    );
+    await assert.rejects(readFile("scripts/patch-wrangler-upload-retry.mjs"));
   });
 });
