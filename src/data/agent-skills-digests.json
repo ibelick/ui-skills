@@ -1,6 +1,6 @@
 {
   "generatedAt": "2026-12-04T08:45:00.657Z",
-  "skillCount": 899,
+  "skillCount": 900,
   "digests": {
     "ibelick/ui-skills-root": "sha256:d4e1033f910467164a9cd3931277c1b309cb87c6d23cb5f184a65bfdf92b1c9c",
     "ibelick/baseline-ui": "sha256:fea3322f36d58fdafafce2aef56e4556dd2ac7b20876b7dff7d8be7f25fa597f",
@@ -900,6 +900,7 @@
     "kemiljk/dxe-interrogate-animation": "sha256:a7b7f1f30ea614ed4fcc40527aff02eddbdf7171532bf4a877bb5da3c0472218",
     "mengto/rig-modular-characters": "sha256:9320ebc830d1df44c6148053c49e08efa1287a57294111564e6654ead5440da7",
     "mengto/image-to-code": "sha256:4c060a8064a8b13380bc2ef3d6e6a1d0b1e316aa093cd9807d0ce9e4eeb037fa",
-    "ibelick/extract-taste": "sha256:dc71887f3c984484c58afb837cb88342955edf34ba50f198cb2c2a31b347c138"
+    "ibelick/extract-taste": "sha256:dc71887f3c984484c58afb837cb88342955edf34ba50f198cb2c2a31b347c138",
+    "e2e-inc/e2e": "sha256:32a02b5e8a989be2ef385079b899de49fbe0fbcf31d1bd215c5edfe3e18cb31d"
   }
 }
