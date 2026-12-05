@@ -1,21 +1,15 @@
-import githubMetadata from "../data/github-metadata.json";
 import {
   componentCollections,
   type ComponentLibrary,
 } from "../data/component-libraries";
+import DirectoryStars from "./directory-stars";
 import IconLibraryActions from "./icon-library-actions";
 import { TooltipProvider } from "./tooltip";
-
-type GithubMetadata = {
-  repositories: Record<string, { stars: number }>;
-};
 
 type Props = {
   libraries: ComponentLibrary[];
   showCollectionHeaders?: boolean;
 };
-
-const repositoryMetadata = githubMetadata as GithubMetadata;
 
 const getWebsiteHost = (websiteUrl: string) => {
   try {
@@ -23,15 +17,6 @@ const getWebsiteHost = (websiteUrl: string) => {
   } catch {
     return "component-library";
   }
-};
-
-const formatStars = (stars?: number) => {
-  if (!stars) return null;
-  if (stars < 1000) return `${Math.floor(stars / 100) * 100}+`;
-  if (stars < 10000) {
-    return `${(Math.floor(stars / 100) / 10).toFixed(1).replace(".0", "")}k+`;
-  }
-  return `${Math.floor(stars / 1000)}k+`;
 };
 
 export default function ComponentLibraryDirectory({
@@ -105,10 +90,6 @@ function LibraryRow({
   library: ComponentLibrary;
   headingLevel: "h2" | "h3";
 }) {
-  const repository = library.githubRepo
-    ? repositoryMetadata.repositories[library.githubRepo.toLowerCase()]
-    : undefined;
-  const displayStars = formatStars(repository?.stars);
   const host = getWebsiteHost(library.websiteUrl);
   const githubOwner = library.githubRepo?.split("/")[0];
   const avatarUrl = githubOwner
@@ -149,17 +130,7 @@ function LibraryRow({
               {library.name}
             </a>
           </Heading>
-          {displayStars && (
-            <span
-              className="type-body-sm text-content-muted inline-flex items-center gap-1"
-              aria-label={`${displayStars} GitHub stars`}
-            >
-              <span aria-hidden="true" className="text-[11px]">
-                ★
-              </span>
-              {displayStars}
-            </span>
-          )}
+          <DirectoryStars repository={library.githubRepo} />
         </div>
         <p className="type-body-md text-content-secondary truncate">
           {library.description}

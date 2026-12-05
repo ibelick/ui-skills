@@ -1,24 +1,10 @@
 import type { IconLibrary } from "../data/icon-libraries";
-import githubMetadata from "../data/github-metadata.json";
+import DirectoryStars from "./directory-stars";
 import IconLibraryActions from "./icon-library-actions";
 import { TooltipProvider } from "./tooltip";
 
-type GithubMetadata = {
-  repositories: Record<string, { stars: number }>;
-};
-
-const repositoryMetadata = githubMetadata as GithubMetadata;
-
 type Props = {
   libraries: IconLibrary[];
-};
-
-const formatStars = (stars?: number) => {
-  if (!stars) return null;
-  if (stars < 1000) return `${Math.floor(stars / 100) * 100}+`;
-  if (stars < 10000)
-    return `${(Math.floor(stars / 100) / 10).toFixed(1).replace(".0", "")}k+`;
-  return `${Math.floor(stars / 1000)}k+`;
 };
 
 export default function IconLibraryDirectory({ libraries }: Props) {
@@ -27,9 +13,6 @@ export default function IconLibraryDirectory({ libraries }: Props) {
       <div>
         {libraries.map((library) => {
           const githubOwner = library.githubRepo.split("/")[0] ?? "github";
-          const repository =
-            repositoryMetadata.repositories[library.githubRepo.toLowerCase()];
-          const displayStars = formatStars(repository?.stars);
 
           return (
             <article
@@ -59,17 +42,7 @@ export default function IconLibraryDirectory({ libraries }: Props) {
                       {library.name}
                     </a>
                   </h2>
-                  {displayStars && (
-                    <span
-                      className="type-body-sm text-content-muted inline-flex items-center gap-1"
-                      aria-label={`${displayStars} GitHub stars`}
-                    >
-                      <span aria-hidden="true" className="text-[11px]">
-                        ★
-                      </span>
-                      {displayStars}
-                    </span>
-                  )}
+                  <DirectoryStars repository={library.githubRepo} />
                 </div>
                 <p className="type-body-md text-content-secondary truncate">
                   {library.description}
