@@ -1,6 +1,9 @@
 # build output
 dist/
 
+# generated from github-metadata.json; a static asset, never a Worker route
+public/stars.json
+
 # generated types
 .astro/
 

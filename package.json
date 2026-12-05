@@ -10,11 +10,12 @@
     "ui-skills": "bin/ui-skills.js"
   },
   "scripts": {
+    "predev": "node ./scripts/write-stars-json.mjs",
     "dev": "astro dev",
     "auth:setup:dev": "node scripts/setup-auth-dev.mjs",
     "db:migrate:local": "wrangler d1 migrations apply AUTH_DB --local --config wrangler.jsonc",
     "db:migrate:remote": "wrangler d1 migrations apply AUTH_DB --remote --config wrangler.jsonc",
-    "prebuild": "node ./scripts/sync-stonks.mjs && node ./scripts/patch-wrangler-upload-retry.mjs",
+    "prebuild": "node ./scripts/sync-stonks.mjs && node ./scripts/patch-wrangler-upload-retry.mjs && node ./scripts/write-stars-json.mjs",
     "postinstall": "node ./scripts/patch-wrangler-upload-retry.mjs",
     "build": "astro build",
     "postbuild": "node ./scripts/write-assetsignore.mjs",

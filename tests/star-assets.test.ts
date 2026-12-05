@@ -7,6 +7,7 @@ import {
 } from "../src/lib/format-stars.ts";
 import { formatLoadedStarCount } from "../src/lib/github-stars-client.ts";
 import { patchWranglerSource } from "../scripts/patch-wrangler-upload-retry.mjs";
+import { starsPayload } from "../scripts/write-stars-json.mjs";
 
 describe("star counts stay out of page HTML", () => {
   test("formats header and skill counts the same way as before", () => {
@@ -45,6 +46,23 @@ describe("star counts stay out of page HTML", () => {
     assert.match(layout, /data-github-stars="ibelick\/ui-skills"/);
     assert.match(layout, /data-star-format="plus"/);
     assert.match(layout, /min-w-\[6ch\]/);
+  });
+
+  test("publishes counts as a static file instead of a worker route", async () => {
+    await assert.rejects(readFile("src/pages/stars.json.ts", "utf8"));
+    const pkg = JSON.parse(await readFile("package.json", "utf8"));
+    assert.match(pkg.scripts.prebuild, /write-stars-json/);
+    assert.match(pkg.scripts.predev, /write-stars-json/);
+    assert.match(await readFile(".gitignore", "utf8"), /public\/stars\.json/);
+    assert.deepEqual(
+      starsPayload({
+        repositories: {
+          "ibelick/ui-skills": { stars: 11707, forks: 4 },
+          "missing/stars": { forks: 1 },
+        },
+      }),
+      { repositories: { "ibelick/ui-skills": 11707 } },
+    );
   });
 });
 
