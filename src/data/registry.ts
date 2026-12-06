@@ -12080,6 +12080,25 @@ const registrySource: RegistrySourceSkill[] = [
     description:
       "Turn a website, image, video, or app into a live canvas of its taste: palette, fonts, type scale, signature moment, and key elements in real code.",
   },
+  {
+    slug: "goop-design",
+    user: "Goop-so",
+    repo: "skills",
+    rawUrl:
+      "https://raw.githubusercontent.com/Goop-so/skills/main/skills/goop-design/SKILL.md",
+    githubUrl:
+      "https://github.com/Goop-so/skills/blob/main/skills/goop-design/SKILL.md",
+    files: [
+      "assets/icons.md",
+      "references/polish.md",
+      "references/single-file.md",
+      "references/themes.md",
+    ],
+    name: "goop-design",
+    topics: ["systems", "visual", "frontend"],
+    description:
+      "A design skill and React + Tailwind components for AI coding agents, so every screen your agent builds matches: one finished look with exact light and dark values, screen recipes and plain CSS parts.",
+  },
 ];
 
 const buildInitialPathSlug = (entry: RegistrySourceSkill) => {
