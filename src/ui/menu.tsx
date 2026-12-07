@@ -1,6 +1,13 @@
 import { Menu as BaseMenu } from "@base-ui/react/menu";
-import type { ComponentProps, ReactNode } from "react";
+import type { ComponentProps, JSXElementConstructor, ReactNode } from "react";
 import { cn } from "../lib/cn";
+
+type WithClassName<T extends JSXElementConstructor<any>> = Omit<
+  ComponentProps<T>,
+  "className"
+> & {
+  className?: string;
+};
 
 const popupClass = "bg-surface-default shadow-border";
 
@@ -43,24 +50,21 @@ function Popup({
   );
 }
 
-function Item({
-  className,
-  ...props
-}: ComponentProps<typeof BaseMenu.Item>) {
+function Item({ className, ...props }: WithClassName<typeof BaseMenu.Item>) {
   return <BaseMenu.Item className={cn(itemClass, className)} {...props} />;
 }
 
 function LinkItem({
   className,
   ...props
-}: ComponentProps<typeof BaseMenu.LinkItem>) {
+}: WithClassName<typeof BaseMenu.LinkItem>) {
   return <BaseMenu.LinkItem className={cn(itemClass, className)} {...props} />;
 }
 
 function CheckboxItem({
   className,
   ...props
-}: ComponentProps<typeof BaseMenu.CheckboxItem>) {
+}: WithClassName<typeof BaseMenu.CheckboxItem>) {
   return (
     <BaseMenu.CheckboxItem className={cn(itemClass, className)} {...props} />
   );
@@ -69,7 +73,7 @@ function CheckboxItem({
 function Separator({
   className,
   ...props
-}: ComponentProps<typeof BaseMenu.Separator>) {
+}: WithClassName<typeof BaseMenu.Separator>) {
   return (
     <BaseMenu.Separator
       className={cn("border-line-default mx-2 my-1 border-t", className)}
