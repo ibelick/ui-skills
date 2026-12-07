@@ -540,11 +540,6 @@ export const collections: Collection[] = [
         role: "Render short motion-graphics ads for social as MP4 from GSAP timelines.",
       },
       {
-        slug: "motion-graphics",
-        pathSlug: "heygen-com/motion-graphics",
-        role: "Design kinetic type, stats, and lower-third overlays in HyperFrames.",
-      },
-      {
         slug: "remotion-to-hyperframes",
         pathSlug: "heygen-com/remotion-to-hyperframes",
         role: "Port Remotion source to HyperFrames when migrating stacks.",

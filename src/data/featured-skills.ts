@@ -10,7 +10,6 @@ export const FEATURED_PATH_SLUGS = [
   "0xdesign/design-lab",
   "nextlevelbuilder/ui-ux-pro-max",
   "dammyjay93/interface-design",
-  "raphaelsalaja/12-principles-of-animation",
   "pbakaus/impeccable",
   "bencium/bencium-innovative-ux-designer",
   "leonxlnx/gpt-tasteskill",

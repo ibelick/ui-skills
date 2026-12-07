@@ -2,36 +2,48 @@
 import Card from "./card.astro";
 import Button from "./button.astro";
 import { ArrowRightIcon } from "@heroicons/react/24/outline";
+import { StarIcon } from "@heroicons/react/24/solid";
+
+const savedSkills = [
+  { name: "extract-taste", user: "ibelick" },
+  { name: "design-lab", user: "0xdesign" },
+  { name: "improve-animations", user: "emilkowalski" },
+];
 ---
 
 <section class="grid min-w-0 gap-3 sm:grid-cols-2" aria-label="Stay connected">
   <Card
-    dataHref="/jobs"
-    ariaLabel="Browse design engineering jobs"
+    dataHref="/login"
+    ariaLabel="Create an account"
     className="group h-45 min-w-0 cursor-pointer overflow-hidden transition-colors hover:border-content-extra-muted"
   >
       <Button
-        href="/jobs"
+        href="/login"
         variant="ghost"
         size="sm"
         className="absolute top-1 right-1 z-20 size-7 p-1 focus-visible:outline-content-primary"
-        aria-label="Browse design engineering jobs"
+        aria-label="Create an account"
       >
         <ArrowRightIcon className="size-4" aria-hidden="true" />
       </Button>
       <div class="relative z-10 flex flex-col gap-0.5 pr-4">
-        <div class="type-body-md font-[450] text-content-primary">Looking for your next role?</div>
-        <div class="type-body-md text-content-secondary">Browse design + design engineering jobs</div>
+        <div class="type-body-md font-[450] text-content-primary">Create an account</div>
+        <div class="type-body-md text-content-secondary">Save your favorite skills and build your library</div>
       </div>
-      <img
-        src="https://assets.querrel.com/ui-skills/jobs.webp"
-        alt=""
-        width="640"
-        height="240"
-        loading="lazy"
-        decoding="async"
-        class="pointer-events-none absolute inset-x-0 bottom-0 z-0 w-full"
-      />
+      <div
+        aria-hidden="true"
+        class="pointer-events-none absolute inset-x-0 bottom-0 z-0 h-24 select-none overflow-hidden px-3"
+      >
+        <ul class="rounded-t-lg border border-b-0 border-line-default bg-fill-default">
+          {savedSkills.map((skill, index) => (
+            <li class:list={["type-body-sm flex h-9 items-center gap-2 px-3", index > 0 && "border-t border-line-default"]}>
+              <span class="truncate text-content-primary">{skill.name}</span>
+              <span class="truncate text-content-muted">{skill.user}</span>
+              <StarIcon className="ml-auto size-4 shrink-0 text-yellow-500" />
+            </li>
+          ))}
+        </ul>
+      </div>
   </Card>
 
   <Card className="relative h-45 min-w-0 overflow-hidden">
@@ -102,17 +114,17 @@ import { ArrowRightIcon } from "@heroicons/react/24/outline";
     });
   });
 
-  document.querySelectorAll<HTMLElement>('[data-card-href="/jobs"]').forEach((card) => {
+  document.querySelectorAll<HTMLElement>('[data-card-href="/login"]').forEach((card) => {
     if (card.dataset.ctaReady) return;
     card.dataset.ctaReady = "true";
     card.addEventListener("click", (event) => {
       if ((event.target as HTMLElement).closest("a, button")) return;
-      window.location.href = "/jobs";
+      window.location.href = "/login";
     });
     card.addEventListener("keydown", (event) => {
       if (event.key !== "Enter" && event.key !== " ") return;
       event.preventDefault();
-      window.location.href = "/jobs";
+      window.location.href = "/login";
     });
   });
 </script>
