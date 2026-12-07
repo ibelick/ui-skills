@@ -474,29 +474,19 @@ const rawPlaybook: PlaybookEntry[] = [
   },
   {
     slug: "use-ease-not-spring-for-feedback",
-    skill: "to-spring-or-not-to-spring",
+    skill: "emil-design-eng",
     title: "Use ease-out instead of springs for feedback",
     description:
       "Use `ease-out` for toggles and toasts because springs can wobble.",
-    related: [
-      "improve-ui",
-      "better-ui",
-      "emil-design-eng",
-      "improve-animations",
-    ],
+    related: ["improve-ui", "better-ui", "improve-animations"],
   },
   {
     slug: "fade-menus-out",
-    skill: "mastering-animate-presence",
+    skill: "emil-design-eng",
     title: "Fade menus out when they close",
     description:
       "Close menus with a short fade. Do not move them far off screen.",
-    related: [
-      "improve-ui",
-      "better-ui",
-      "improve-animations",
-      "emil-design-eng",
-    ],
+    related: ["improve-ui", "better-ui", "improve-animations"],
   },
   {
     slug: "reserve-brand-color-for-links",
@@ -582,7 +572,6 @@ const relatedSkillPool = [
   "fixing-accessibility",
   "fixing-motion-performance",
   "beautiful-shadows",
-  "12-principles-of-animation",
   "apple-design",
   "improve-animations",
   "review-animations",

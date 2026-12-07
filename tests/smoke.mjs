@@ -190,7 +190,7 @@ try {
   }
   const componentsBody = await components.text();
   for (const marker of [
-    "React component libraries",
+    "React components",
     "Motion Primitives",
     "prompt-kit",
     'href="/components/react"',
@@ -209,7 +209,7 @@ try {
     );
   }
   const productionComponentsBody = await productionComponents.text();
-  for (const marker of ["React component libraries", 'href="/components"']) {
+  for (const marker of ["React components", 'href="/components"']) {
     if (!productionComponentsBody.includes(marker)) {
       throw new Error(`Production components page is missing ${marker}`);
     }
