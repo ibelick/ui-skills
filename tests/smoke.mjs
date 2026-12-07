@@ -190,7 +190,7 @@ try {
   }
   const componentsBody = await components.text();
   for (const marker of [
-    "React component libraries",
+    "React components",
     "Motion Primitives",
     "prompt-kit",
     'href="/components/react"',
@@ -209,7 +209,7 @@ try {
     );
   }
   const productionComponentsBody = await productionComponents.text();
-  for (const marker of ["React component libraries", 'href="/components"']) {
+  for (const marker of ["React components", 'href="/components"']) {
     if (!productionComponentsBody.includes(marker)) {
       throw new Error(`Production components page is missing ${marker}`);
     }
@@ -392,13 +392,16 @@ try {
     throw new Error(`Missing route returned ${missing.status}`);
   }
 
-  const localSkillPage = await fetchLocal("/skills/ibelick/improve-ui");
-  if (localSkillPage.status !== 200) {
-    throw new Error(`Local skill page returned ${localSkillPage.status}`);
+  const ibelickSkillPage = await fetchLocal("/skills/ibelick/improve-ui");
+  if (ibelickSkillPage.status !== 200) {
+    throw new Error(`Ibelick skill page returned ${ibelickSkillPage.status}`);
   }
-  const localSkillBody = await localSkillPage.text();
-  if (!localSkillBody.includes("Audit one coherent product surface")) {
-    throw new Error("Local skill page is missing bundled skill content");
+  const ibelickSkillBody = await ibelickSkillPage.text();
+  if (
+    !ibelickSkillBody.includes("Audit one coherent product surface") ||
+    !ibelickSkillBody.includes("https://github.com/ibelick/skills")
+  ) {
+    throw new Error("Ibelick skill page is missing its content or source link");
   }
 
   const remoteSkillPage = await fetchLocal(

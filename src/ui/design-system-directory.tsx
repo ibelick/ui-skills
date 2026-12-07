@@ -1,21 +1,15 @@
-import githubMetadata from "../data/github-metadata.json";
 import {
   designSystemCollections,
   type DesignSystem,
 } from "../data/design-systems";
+import DirectoryStars from "./directory-stars";
 import IconLibraryActions from "./icon-library-actions";
 import { TooltipProvider } from "./tooltip";
-
-type GithubMetadata = {
-  repositories: Record<string, { stars: number }>;
-};
 
 type Props = {
   systems: DesignSystem[];
   showCollectionHeaders?: boolean;
 };
-
-const repositoryMetadata = githubMetadata as GithubMetadata;
 
 const getWebsiteHost = (websiteUrl: string) => {
   try {
@@ -23,15 +17,6 @@ const getWebsiteHost = (websiteUrl: string) => {
   } catch {
     return "design-system";
   }
-};
-
-const formatStars = (stars?: number) => {
-  if (!stars) return null;
-  if (stars < 1000) return `${Math.floor(stars / 100) * 100}+`;
-  if (stars < 10000) {
-    return `${(Math.floor(stars / 100) / 10).toFixed(1).replace(".0", "")}k+`;
-  }
-  return `${Math.floor(stars / 1000)}k+`;
 };
 
 export default function DesignSystemDirectory({
@@ -101,10 +86,6 @@ function SystemRow({
   system: DesignSystem;
   headingLevel: "h2" | "h3";
 }) {
-  const repository = system.githubRepo
-    ? repositoryMetadata.repositories[system.githubRepo.toLowerCase()]
-    : undefined;
-  const displayStars = formatStars(repository?.stars);
   const host = getWebsiteHost(system.websiteUrl);
   const githubOwner = system.githubRepo?.split("/")[0];
   const avatarUrl = githubOwner
@@ -146,17 +127,7 @@ function SystemRow({
               {system.name}
             </a>
           </Heading>
-          {displayStars && (
-            <span
-              className="type-body-sm text-content-muted inline-flex items-center gap-1"
-              aria-label={`${displayStars} GitHub stars`}
-            >
-              <span aria-hidden="true" className="text-[11px]">
-                ★
-              </span>
-              {displayStars}
-            </span>
-          )}
+          <DirectoryStars repository={system.githubRepo} />
         </div>
         <p className="type-body-md text-content-secondary truncate">
           {system.description}

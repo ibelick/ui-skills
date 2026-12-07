@@ -28,12 +28,6 @@ const readPrevious = () => {
   }
 };
 
-const readLocalSkill = (slug) => {
-  const path = join(ROOT, "skills", slug, "SKILL.md");
-  if (!existsSync(path)) return null;
-  return readFileSync(path, "utf8");
-};
-
 const fetchRemote = async (rawUrl) => {
   const controller = new AbortController();
   const timeout = setTimeout(() => controller.abort(), FETCH_TIMEOUT_MS);
@@ -49,14 +43,6 @@ const fetchRemote = async (rawUrl) => {
   } finally {
     clearTimeout(timeout);
   }
-};
-
-const loadContent = async (entry) => {
-  if (entry.user.toLowerCase() === "ibelick" && entry.repo === "ui-skills") {
-    const local = readLocalSkill(entry.slug);
-    if (local) return local;
-  }
-  return fetchRemote(entry.rawUrl);
 };
 
 async function mapPool(items, concurrency, mapper) {
@@ -82,7 +68,7 @@ let failed = 0;
 
 await mapPool(registry, CONCURRENCY, async (entry) => {
   try {
-    const content = await loadContent(entry);
+    const content = await fetchRemote(entry.rawUrl);
     digests[entry.pathSlug] = sha256Digest(content);
     refreshed += 1;
   } catch (error) {
