@@ -11741,6 +11741,35 @@ const registrySource: RegistrySourceSkill[] = [
     description:
       "Turn a website, image, video, or app into a live canvas of its taste: palette, fonts, type scale, signature moment, and key elements in real code.",
   },
+  {
+    slug: "aman-sagar-design-rules",
+    user: "AmanSagar0607",
+    repo: "NoSlopSkills",
+    rawUrl:
+      "https://raw.githubusercontent.com/AmanSagar0607/NoSlopSkills/main/skills/aman-sagar-design-rules/SKILL.md",
+    githubUrl:
+      "https://github.com/AmanSagar0607/NoSlopSkills/blob/main/skills/aman-sagar-design-rules/SKILL.md",
+    files: [
+      "LICENSE.md",
+      "evals/eval.md",
+      "evals/scenarios.md",
+      "examples/before-after.md",
+      "references/anti-ui-slop.md",
+      "references/attribution.md",
+      "references/design-principles.md",
+      "references/frontend-integrity.md",
+      "references/interaction-and-motion.md",
+      "references/layout-and-typography.md",
+      "references/modulify-inspired.md",
+      "references/norrvik-inspired.md",
+      "references/review-checklist.md",
+      "references/work-modes.md",
+    ],
+    name: "aman-sagar-design-rules",
+    topics: ["systems", "visual", "frontend", "accessibility", "testing"],
+    description:
+      "Build or audit product UI with focused changes that preserve existing behavior and identity, purposeful visual treatments, and evidence-based responsive and accessibility checks.",
+  },
 ];
 
 const buildInitialPathSlug = (entry: RegistrySourceSkill) => {
