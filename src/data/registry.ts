@@ -11741,6 +11741,305 @@ const registrySource: RegistrySourceSkill[] = [
     description:
       "Turn a website, image, video, or app into a live canvas of its taste: palette, fonts, type scale, signature moment, and key elements in real code.",
   },
+  {
+    slug: "interrupt-ui",
+    user: "emilkowalski",
+    repo: "skills",
+    rawUrl:
+      "https://raw.githubusercontent.com/emilkowalski/skills/main/skills/interrupt-ui/SKILL.md",
+    githubUrl:
+      "https://github.com/emilkowalski/skills/blob/main/skills/interrupt-ui/SKILL.md",
+    name: "interrupt-ui",
+    topics: ["motion","interaction"],
+    description:
+      "Make every animation interruptible: interrupt each one halfway, find the ones that jump, restart, ignore clicks, or block the page, and fix the cause.",
+  },
+  {
+    slug: "viewport-audit",
+    user: "jakubkrehel",
+    repo: "skills",
+    rawUrl:
+      "https://raw.githubusercontent.com/jakubkrehel/skills/main/skills/viewport-audit/SKILL.md",
+    githubUrl:
+      "https://github.com/jakubkrehel/skills/blob/main/skills/viewport-audit/SKILL.md",
+    name: "viewport-audit",
+    topics: ["visual","frontend"],
+    description:
+      "Audit an interface at every width from phone to desktop, fix what breaks or looks awkward, and keep annotated before and after screenshots.",
+  },
+  {
+    slug: "accessibility-engineering",
+    user: "addyosmani",
+    repo: "agent-skills",
+    rawUrl:
+      "https://raw.githubusercontent.com/addyosmani/agent-skills/main/skills/accessibility-engineering/SKILL.md",
+    githubUrl:
+      "https://github.com/addyosmani/agent-skills/blob/main/skills/accessibility-engineering/SKILL.md",
+    name: "accessibility-engineering",
+    topics: ["accessibility","frontend"],
+    description:
+      "Audit an existing interface for WCAG 2.2 AA and fix the violations that are found.",
+  },
+  {
+    slug: "figma-add-prototyping",
+    user: "figma",
+    repo: "mcp-server-guide",
+    rawUrl:
+      "https://raw.githubusercontent.com/figma/mcp-server-guide/main/skills/figma-add-prototyping/SKILL.md",
+    githubUrl:
+      "https://github.com/figma/mcp-server-guide/blob/main/skills/figma-add-prototyping/SKILL.md",
+    name: "figma-add-prototyping",
+    topics: ["interaction","systems"],
+    description:
+      "Create, edit, or remove native Figma prototype interactions, including click-through flows, navigation, and component states.",
+  },
+  {
+    slug: "figma-implement-design",
+    user: "openai",
+    repo: "skills",
+    rawUrl:
+      "https://raw.githubusercontent.com/openai/skills/main/skills/.curated/figma-implement-design/SKILL.md",
+    githubUrl:
+      "https://github.com/openai/skills/blob/main/skills/.curated/figma-implement-design/SKILL.md",
+    name: "figma-implement-design",
+    topics: ["frontend","visual"],
+    description:
+      "Turn a Figma design into production UI code that matches the file.",
+  },
+  {
+    slug: "deslop",
+    user: "kemiljk",
+    repo: "skills",
+    rawUrl:
+      "https://raw.githubusercontent.com/kemiljk/skills/main/routes/deslop/SKILL.md",
+    githubUrl:
+      "https://github.com/kemiljk/skills/blob/main/routes/deslop/SKILL.md",
+    name: "deslop",
+    topics: ["craft","taste"],
+    description:
+      "Remove generic design patterns from an interface.",
+  },
+  {
+    slug: "polish",
+    user: "kemiljk",
+    repo: "skills",
+    rawUrl:
+      "https://raw.githubusercontent.com/kemiljk/skills/main/routes/polish/SKILL.md",
+    githubUrl:
+      "https://github.com/kemiljk/skills/blob/main/routes/polish/SKILL.md",
+    name: "polish",
+    topics: ["motion","interaction","craft"],
+    description:
+      "Refine the layout, motion, and interaction of an existing surface.",
+  },
+  {
+    slug: "critique",
+    user: "kemiljk",
+    repo: "skills",
+    rawUrl:
+      "https://raw.githubusercontent.com/kemiljk/skills/main/routes/critique/SKILL.md",
+    githubUrl:
+      "https://github.com/kemiljk/skills/blob/main/routes/critique/SKILL.md",
+    name: "critique",
+    topics: ["visual","taste"],
+    description:
+      "Critique a design and its implementation against references, and iterate when asked.",
+  },
+  {
+    slug: "shape",
+    user: "kemiljk",
+    repo: "skills",
+    rawUrl:
+      "https://raw.githubusercontent.com/kemiljk/skills/main/routes/shape/SKILL.md",
+    githubUrl:
+      "https://github.com/kemiljk/skills/blob/main/routes/shape/SKILL.md",
+    name: "shape",
+    topics: ["visual","taste"],
+    description:
+      "Define the product direction and visual hierarchy.",
+  },
+  {
+    slug: "system",
+    user: "kemiljk",
+    repo: "skills",
+    rawUrl:
+      "https://raw.githubusercontent.com/kemiljk/skills/main/routes/system/SKILL.md",
+    githubUrl:
+      "https://github.com/kemiljk/skills/blob/main/routes/system/SKILL.md",
+    name: "system",
+    topics: ["systems","craft"],
+    description:
+      "Evolve a shared design-system contract.",
+  },
+  {
+    slug: "portfolio",
+    user: "kemiljk",
+    repo: "skills",
+    rawUrl:
+      "https://raw.githubusercontent.com/kemiljk/skills/main/routes/portfolio/SKILL.md",
+    githubUrl:
+      "https://github.com/kemiljk/skills/blob/main/routes/portfolio/SKILL.md",
+    name: "portfolio",
+    topics: ["craft","visual"],
+    description:
+      "Review a design-engineering portfolio.",
+  },
+  {
+    slug: "align-diagonal-guides",
+    user: "MengTo",
+    repo: "Skills",
+    rawUrl:
+      "https://raw.githubusercontent.com/MengTo/Skills/main/agent-skills/web-design/align-diagonal-guides/SKILL.md",
+    githubUrl:
+      "https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/align-diagonal-guides/SKILL.md",
+    name: "align-diagonal-guides",
+    topics: ["visual","craft"],
+    description:
+      "Align vertical guide lines to responsive content edges and join them with mirrored diagonals and centered outline squares.",
+  },
+  {
+    slug: "create-photo-grid-ripples",
+    user: "MengTo",
+    repo: "Skills",
+    rawUrl:
+      "https://raw.githubusercontent.com/MengTo/Skills/main/agent-skills/web-design/create-photo-grid-ripples/SKILL.md",
+    githubUrl:
+      "https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/create-photo-grid-ripples/SKILL.md",
+    name: "create-photo-grid-ripples",
+    topics: ["interaction","visual"],
+    description:
+      "Give a flat photograph depth with a warped grid, hover highlights, and a tap that scatters dots and refracts the image.",
+  },
+  {
+    slug: "fold-origami-lettering",
+    user: "MengTo",
+    repo: "Skills",
+    rawUrl:
+      "https://raw.githubusercontent.com/MengTo/Skills/main/agent-skills/web-design/fold-origami-lettering/SKILL.md",
+    githubUrl:
+      "https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/fold-origami-lettering/SKILL.md",
+    name: "fold-origami-lettering",
+    topics: ["typography","motion"],
+    description:
+      "Turn a hero title into folded-paper lettering and animate selected facets around real creases.",
+  },
+  {
+    slug: "ink-brush-heading",
+    user: "MengTo",
+    repo: "Skills",
+    rawUrl:
+      "https://raw.githubusercontent.com/MengTo/Skills/main/agent-skills/web-design/ink-brush-heading/SKILL.md",
+    githubUrl:
+      "https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/ink-brush-heading/SKILL.md",
+    name: "ink-brush-heading",
+    topics: ["typography","visual"],
+    description:
+      "Create hand-painted dry-brush ink headings for the web, with transparent brush artwork and accessible HTML text.",
+  },
+  {
+    slug: "light-threejs-backgrounds",
+    user: "MengTo",
+    repo: "Skills",
+    rawUrl:
+      "https://raw.githubusercontent.com/MengTo/Skills/main/agent-skills/web-design/light-threejs-backgrounds/SKILL.md",
+    githubUrl:
+      "https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/light-threejs-backgrounds/SKILL.md",
+    name: "light-threejs-backgrounds",
+    topics: ["threejs","visual"],
+    description:
+      "Build a Three.js background with directional light, atmospheric depth, and restrained pointer parallax while keeping foreground text and controls readable.",
+  },
+  {
+    slug: "paint-ink-on-scroll",
+    user: "MengTo",
+    repo: "Skills",
+    rawUrl:
+      "https://raw.githubusercontent.com/MengTo/Skills/main/agent-skills/web-design/paint-ink-on-scroll/SKILL.md",
+    githubUrl:
+      "https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/paint-ink-on-scroll/SKILL.md",
+    name: "paint-ink-on-scroll",
+    topics: ["motion","visual"],
+    description:
+      "Animate a transparent background drawing as it enters the viewport, with a subject-specific brush path and wet-to-dry ink.",
+  },
+  {
+    slug: "project-scan-ui",
+    user: "MengTo",
+    repo: "Skills",
+    rawUrl:
+      "https://raw.githubusercontent.com/MengTo/Skills/main/agent-skills/web-design/project-scan-ui/SKILL.md",
+    githubUrl:
+      "https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/project-scan-ui/SKILL.md",
+    name: "project-scan-ui",
+    topics: ["motion","visual"],
+    description:
+      "Animate a laser-like scan from a Three.js subject into a glass interface, with a shared reveal edge, motion blur, and a usable held state.",
+  },
+  {
+    slug: "rain-on-controls",
+    user: "MengTo",
+    repo: "Skills",
+    rawUrl:
+      "https://raw.githubusercontent.com/MengTo/Skills/main/agent-skills/web-design/rain-on-controls/SKILL.md",
+    githubUrl:
+      "https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/rain-on-controls/SKILL.md",
+    name: "rain-on-controls",
+    topics: ["interaction","visual"],
+    description:
+      "Make rain hit buttons, pills, and navigation, gather on curved edges, and release as moving drops.",
+  },
+  {
+    slug: "refract-rain-glass",
+    user: "MengTo",
+    repo: "Skills",
+    rawUrl:
+      "https://raw.githubusercontent.com/MengTo/Skills/main/agent-skills/web-design/refract-rain-glass/SKILL.md",
+    githubUrl:
+      "https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/refract-rain-glass/SKILL.md",
+    name: "refract-rain-glass",
+    topics: ["visual","craft"],
+    description:
+      "Build liquid glass buttons and panels over a moving scene, with wet edges, chromatic refraction, press response, and legible labels.",
+  },
+  {
+    slug: "black-liquid-glass",
+    user: "MengTo",
+    repo: "Skills",
+    rawUrl:
+      "https://raw.githubusercontent.com/MengTo/Skills/main/agent-skills/ui/black-liquid-glass/SKILL.md",
+    githubUrl:
+      "https://github.com/MengTo/Skills/blob/main/agent-skills/ui/black-liquid-glass/SKILL.md",
+    name: "black-liquid-glass",
+    topics: ["visual","craft"],
+    description:
+      "Build near-black, scene-refracting buttons and popovers over a live WebGL hero, with locally lit borders and viscous ink.",
+  },
+  {
+    slug: "illustration-isometric-v2",
+    user: "MengTo",
+    repo: "Skills",
+    rawUrl:
+      "https://raw.githubusercontent.com/MengTo/Skills/main/agent-skills/illustration/illustration-isometric-v2/SKILL.md",
+    githubUrl:
+      "https://github.com/MengTo/Skills/blob/main/agent-skills/illustration/illustration-isometric-v2/SKILL.md",
+    name: "illustration-isometric-v2",
+    topics: ["visual","craft"],
+    description:
+      "Draw isometric technical cutaways of real mechanisms for articles and product explainers, with fine lines and a single working color.",
+  },
+  {
+    slug: "refine-taste",
+    user: "ibelick",
+    repo: "skills",
+    rawUrl:
+      "https://raw.githubusercontent.com/ibelick/skills/main/skills/refine-taste/SKILL.md",
+    githubUrl:
+      "https://github.com/ibelick/skills/blob/main/skills/refine-taste/SKILL.md",
+    name: "refine-taste",
+    topics: ["taste","visual","craft"],
+    description:
+      "Bring a taste canvas closer to its source, one version at a time: compare each piece with the original, fix what differs most, and save it as the next version.",
+  },
 ];
 
 const buildInitialPathSlug = (entry: RegistrySourceSkill) => {
