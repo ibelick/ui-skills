@@ -1,6 +1,6 @@
 {
   "generatedAt": "2026-12-11T09:22:51.863Z",
-  "skillCount": 922,
+  "skillCount": 923,
   "digests": {
     "ibelick/ui-skills-root": "sha256:d4e1033f910467164a9cd3931277c1b309cb87c6d23cb5f184a65bfdf92b1c9c",
     "ibelick/baseline-ui": "sha256:fea3322f36d58fdafafce2aef56e4556dd2ac7b20876b7dff7d8be7f25fa597f",
@@ -923,6 +923,7 @@
     "mengto/paint-ink-on-scroll": "sha256:1a4e466735dbd427420e83550312fabb71601ba245d1ded6fd0dd7cf1fdb7ce1",
     "mengto/black-liquid-glass": "sha256:3158cb3739e62f4df47ad6837064b9da44f55972cf4f6b97723b25d71cd73641",
     "mengto/illustration-isometric-v2": "sha256:08d0b988abd86c5737dffbbdc8f5728001bee62b1d7c32bc48bc706ad0e52a17",
-    "ibelick/refine-taste": "sha256:de87769b5feaebc5ff84523c4fa55a6a16869fe96e5538b84eec2e311904308a"
+    "ibelick/refine-taste": "sha256:de87769b5feaebc5ff84523c4fa55a6a16869fe96e5538b84eec2e311904308a",
+    "ahmed-homishan/ui-ux-craft": "sha256:68abafb8a580acd133500d4054d30a34e3c3d730fb545ac5268aa229a115dfcb"
   }
 }

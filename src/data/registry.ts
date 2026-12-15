@@ -12040,6 +12040,47 @@ const registrySource: RegistrySourceSkill[] = [
     description:
       "Bring a taste canvas closer to its source, one version at a time: compare each piece with the original, fix what differs most, and save it as the next version.",
   },
+  {
+    slug: "ui-ux-craft",
+    user: "AHMED-HOMISHAN",
+    repo: "ui-ux-craft",
+    rawUrl:
+      "https://raw.githubusercontent.com/AHMED-HOMISHAN/ui-ux-craft/main/SKILL.md",
+    githubUrl:
+      "https://github.com/AHMED-HOMISHAN/ui-ux-craft/blob/main/SKILL.md",
+    files: [
+      "references/accessibility.md",
+      "references/arabic-ui.md",
+      "references/components-more.md",
+      "references/components.md",
+      "references/copy-ar.md",
+      "references/copy-en.md",
+      "references/delight.md",
+      "references/design-review.md",
+      "references/feedback.md",
+      "references/i18n.md",
+      "references/icons.md",
+      "references/identity.md",
+      "references/lottie.md",
+      "references/measure.md",
+      "references/mobile-ui.md",
+      "references/motion-flutter.md",
+      "references/motion.md",
+      "references/patterns.md",
+      "references/screen-recipes.md",
+      "references/surfaces.md",
+      "references/testing.md",
+      "references/type-scale.md",
+      "references/typography.md",
+      "references/ui-craft.md",
+      "references/validation.md",
+      "references/web-ui.md",
+    ],
+    name: "ui-ux-craft",
+    topics: ["visual", "interaction", "accessibility"],
+    description:
+      "Designs, builds, reviews and verifies interfaces for mobile apps and websites, in Arabic (RTL) and English. Use when making or improving any screen, page, form or component, when a design looks generic or AI-made, when forms need clear validation, or when asking if a screen is ready. Covers identity, layout, type, icons, motion, every state, accessibility and copy, with ready Flutter and web parts.",
+  },
 ];
 
 const buildInitialPathSlug = (entry: RegistrySourceSkill) => {
