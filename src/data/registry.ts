@@ -12040,6 +12040,224 @@ const registrySource: RegistrySourceSkill[] = [
     description:
       "Bring a taste canvas closer to its source, one version at a time: compare each piece with the original, fix what differs most, and save it as the next version.",
   },
+  {
+    slug: "render-depth-snow",
+    user: "MengTo",
+    repo: "Skills",
+    rawUrl:
+      "https://raw.githubusercontent.com/MengTo/Skills/main/agent-skills/web-design/render-depth-snow/SKILL.md",
+    githubUrl:
+      "https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/render-depth-snow/SKILL.md",
+    name: "render-depth-snow",
+    topics: ["threejs","visual"],
+    description:
+      "Build small windblown Three.js snow with optical depth, irregular ice, bokeh, and shutter trails.",
+  },
+  {
+    slug: "relight-windblown-portraits",
+    user: "MengTo",
+    repo: "Skills",
+    rawUrl:
+      "https://raw.githubusercontent.com/MengTo/Skills/main/agent-skills/web-design/relight-windblown-portraits/SKILL.md",
+    githubUrl:
+      "https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/relight-windblown-portraits/SKILL.md",
+    name: "relight-windblown-portraits",
+    topics: ["interaction","visual"],
+    description:
+      "Relight a transparent portrait on pointer movement and animate windblown strands for an interactive photo hero.",
+  },
+  {
+    slug: "scroll-3d-scene-tour",
+    user: "MengTo",
+    repo: "Skills",
+    rawUrl:
+      "https://raw.githubusercontent.com/MengTo/Skills/main/agent-skills/3d/scroll-3d-scene-tour/SKILL.md",
+    githubUrl:
+      "https://github.com/MengTo/Skills/blob/main/agent-skills/3d/scroll-3d-scene-tour/SKILL.md",
+    files: [
+      "references/camera-choreography.md",
+      "references/chapters-and-ui.md",
+      "references/mood-and-dof-transitions.md",
+    ],
+    name: "scroll-3d-scene-tour",
+    topics: ["3d","motion"],
+    description:
+      "Turn a Three.js scene into a scroll-driven tour, with the camera moving through chapters, shallow focus, and changing light.",
+  },
+  {
+    slug: "slipstream-captions",
+    user: "MengTo",
+    repo: "Skills",
+    rawUrl:
+      "https://raw.githubusercontent.com/MengTo/Skills/main/agent-skills/ui/slipstream-captions/SKILL.md",
+    githubUrl:
+      "https://github.com/MengTo/Skills/blob/main/agent-skills/ui/slipstream-captions/SKILL.md",
+    name: "slipstream-captions",
+    topics: ["typography","visual"],
+    description:
+      "Build compact caption UI with a mono label, a clipped dark plate, and a short typewriter reveal.",
+  },
+  {
+    slug: "brand-mark",
+    user: "Leonxlnx",
+    repo: "taste-skill",
+    rawUrl:
+      "https://raw.githubusercontent.com/Leonxlnx/taste-skill/main/skills/taste-skill/subskills/brand-mark/SKILL.md",
+    githubUrl:
+      "https://github.com/Leonxlnx/taste-skill/blob/main/skills/taste-skill/subskills/brand-mark/SKILL.md",
+    name: "brand-mark",
+    topics: ["visual","craft"],
+    description:
+      "Construct a one-colour logo, wordmark, lockups, and favicon when a page has no existing identity.",
+  },
+  {
+    slug: "data-picture",
+    user: "Leonxlnx",
+    repo: "taste-skill",
+    rawUrl:
+      "https://raw.githubusercontent.com/Leonxlnx/taste-skill/main/skills/taste-skill/subskills/data-picture/SKILL.md",
+    githubUrl:
+      "https://github.com/Leonxlnx/taste-skill/blob/main/skills/taste-skill/subskills/data-picture/SKILL.md",
+    name: "data-picture",
+    topics: ["visual","craft"],
+    description:
+      "Make a page claim visible as a time trace, comparison, range, schedule, or meter.",
+  },
+  {
+    slug: "image-direction",
+    user: "Leonxlnx",
+    repo: "taste-skill",
+    rawUrl:
+      "https://raw.githubusercontent.com/Leonxlnx/taste-skill/main/skills/taste-skill/subskills/image-direction/SKILL.md",
+    githubUrl:
+      "https://github.com/Leonxlnx/taste-skill/blob/main/skills/taste-skill/subskills/image-direction/SKILL.md",
+    name: "image-direction",
+    topics: ["visual","craft"],
+    description:
+      "Compose photographs into an editorial sequence when crop, scale, and the relationship between frames matter more than a uniform gallery.",
+  },
+  {
+    slug: "illustrate",
+    user: "Leonxlnx",
+    repo: "taste-skill",
+    rawUrl:
+      "https://raw.githubusercontent.com/Leonxlnx/taste-skill/main/skills/taste-skill/subskills/illustrate/SKILL.md",
+    githubUrl:
+      "https://github.com/Leonxlnx/taste-skill/blob/main/skills/taste-skill/subskills/illustrate/SKILL.md",
+    name: "illustrate",
+    topics: ["visual","craft"],
+    description:
+      "Draw a product, its output, or a game world for an illustrated page when suitable artwork is missing.",
+  },
+  {
+    slug: "mascot",
+    user: "Leonxlnx",
+    repo: "taste-skill",
+    rawUrl:
+      "https://raw.githubusercontent.com/Leonxlnx/taste-skill/main/skills/taste-skill/subskills/mascot/SKILL.md",
+    githubUrl:
+      "https://github.com/Leonxlnx/taste-skill/blob/main/skills/taste-skill/subskills/mascot/SKILL.md",
+    name: "mascot",
+    topics: ["visual","craft"],
+    description:
+      "Draw an original SVG brand character and a small family of poses for a landing page that needs a recurring guide.",
+  },
+  {
+    slug: "taste-copywriting",
+    user: "Leonxlnx",
+    repo: "taste-skill",
+    rawUrl:
+      "https://raw.githubusercontent.com/Leonxlnx/taste-skill/main/skills/taste-copywriting/SKILL.md",
+    githubUrl:
+      "https://github.com/Leonxlnx/taste-skill/blob/main/skills/taste-copywriting/SKILL.md",
+    name: "taste-copywriting",
+    topics: ["craft","taste"],
+    description:
+      "Write or edit website and interface copy in ordinary language, for landing pages, navigation, buttons, forms, errors, and dashboards.",
+  },
+  {
+    slug: "figma-create-design-system-rules",
+    user: "openai",
+    repo: "skills",
+    rawUrl:
+      "https://raw.githubusercontent.com/openai/skills/main/skills/.curated/figma-create-design-system-rules/SKILL.md",
+    githubUrl:
+      "https://github.com/openai/skills/blob/main/skills/.curated/figma-create-design-system-rules/SKILL.md",
+    files: ["references/rule-template.md"],
+    name: "figma-create-design-system-rules",
+    topics: ["systems","frontend"],
+    description:
+      "Generate design-system rules for a codebase so Figma-to-code work follows the project's own conventions.",
+  },
+  {
+    slug: "voiceover",
+    user: "AccessLint",
+    repo: "claude-marketplace",
+    rawUrl:
+      "https://raw.githubusercontent.com/AccessLint/claude-marketplace/main/plugins/screen-reader-lab/skills/voiceover/SKILL.md",
+    githubUrl:
+      "https://github.com/AccessLint/claude-marketplace/blob/main/plugins/screen-reader-lab/skills/voiceover/SKILL.md",
+    name: "voiceover",
+    topics: ["accessibility","testing"],
+    description:
+      "Run a VoiceOver pass in Safari: read the cursor, check announcements, browse the rotor, and test controls.",
+  },
+  {
+    slug: "oil-ux",
+    user: "oil-oil",
+    repo: "oil-ui",
+    rawUrl:
+      "https://raw.githubusercontent.com/oil-oil/oil-ui/main/skills/oil-ux/SKILL.md",
+    githubUrl:
+      "https://github.com/oil-oil/oil-ui/blob/main/skills/oil-ux/SKILL.md",
+    name: "oil-ux",
+    topics: ["interaction","craft"],
+    description:
+      "Settle the flow of a web, admin, or mobile app before the interface is built: the fewest decisions, and how to continue after an error or interruption.",
+  },
+  {
+    slug: "dxe-ui-research",
+    user: "kemiljk",
+    repo: "skills",
+    rawUrl:
+      "https://raw.githubusercontent.com/kemiljk/skills/main/skills/dxe-ui-research/SKILL.md",
+    githubUrl:
+      "https://github.com/kemiljk/skills/blob/main/skills/dxe-ui-research/SKILL.md",
+    name: "dxe-ui-research",
+    topics: ["interaction","craft"],
+    description:
+      "Research how other products handle a UI pattern, flow, or design decision, then recommend what fits this project.",
+  },
+  {
+    slug: "design-qe",
+    user: "bencium",
+    repo: "bencium-marketplace",
+    rawUrl:
+      "https://raw.githubusercontent.com/bencium/bencium-marketplace/main/design-qe/skills/design-qe/SKILL.md",
+    githubUrl:
+      "https://github.com/bencium/bencium-marketplace/blob/main/design-qe/skills/design-qe/SKILL.md",
+    files: [
+      "references/browser-adapters.md",
+      "references/judgement-template.md",
+    ],
+    name: "design-qe",
+    topics: ["testing","systems","visual"],
+    description:
+      "Check a rendered page against its design tokens, and find overflow, clipped text, and sideways scrolling at each screen size.",
+  },
+  {
+    slug: "ui-research",
+    user: "emilkowalski",
+    repo: "skills",
+    rawUrl:
+      "https://raw.githubusercontent.com/emilkowalski/skills/main/skills/ui-research/SKILL.md",
+    githubUrl:
+      "https://github.com/emilkowalski/skills/blob/main/skills/ui-research/SKILL.md",
+    name: "ui-research",
+    topics: ["interaction","craft"],
+    description:
+      "Research a UI question before building: open the products and components that solve it best, measure states, keyboard, motion, and copy, and turn that into one recommendation.",
+  },
 ];
 
 const buildInitialPathSlug = (entry: RegistrySourceSkill) => {
