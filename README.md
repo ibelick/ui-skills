@@ -40,11 +40,11 @@ Distilled UI lessons from the best design engineering skills.
 <table>
   <tr>
     <td align="center" width="104">
-      <a href="https://www.context.dev/?utm_source=ui-skills">
+      <a href="https://www.context.dev/taste?utm_source=ui-skills">
         <img src="public/sponsors/context-dev-logomark.svg" alt="Context.dev" width="52" height="36" />
       </a>
     </td>
-    <td><a href="https://www.context.dev/?utm_source=ui-skills"><strong>Context.dev</strong></a> · Give your coding agent taste. Get screenshots, logos, fonts, colors and component CSS from any site.</td>
+    <td><a href="https://www.context.dev/taste?utm_source=ui-skills"><strong>Context.dev</strong></a> · Give your coding agent taste. Get screenshots, logos, fonts, colors and component CSS from any site.</td>
   </tr>
 </table>
 
