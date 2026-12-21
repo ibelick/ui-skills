@@ -45,6 +45,7 @@ const topicSelectionSlugs: TopicSlug[] = [
   "performance",
   "shadcn-ui-development",
   "systems",
+  "taste",
   "testing",
   "tooling",
   "typography",
@@ -70,11 +71,15 @@ const topicSelections = topicSelectionSlugs
   })
   .filter((topic): topic is NonNullable<typeof topic> => topic !== null);
 
-topicSelections.splice(14, 0, {
-  label: "UI",
-  href: "/skills/visual",
-  count: countSkillsForTopics(["visual", "craft", "taste"]),
-});
+topicSelections.splice(
+  topicSelections.findIndex((topic) => topic.label === "Typography"),
+  0,
+  {
+    label: "UI",
+    href: "/skills/visual",
+    count: countSkillsForTopics(["visual", "craft", "taste"]),
+  },
+);
 
 const pageTitle = `Browse ${mixedSkills.length.toLocaleString()} UI skills for design engineers | UI Skills`;
 const pageDescription = `Browse ${mixedSkills.length.toLocaleString()} UI skills for design engineers, with install commands for accessibility, motion, frontend craft, and design engineering workflows.`;
