@@ -12258,6 +12258,19 @@ const registrySource: RegistrySourceSkill[] = [
     description:
       "Research a UI question before building: open the products and components that solve it best, measure states, keyboard, motion, and copy, and turn that into one recommendation.",
   },
+  {
+    slug: "context-dev-taste",
+    user: "context-dot-dev",
+    repo: "skills",
+    rawUrl:
+      "https://raw.githubusercontent.com/context-dot-dev/skills/main/skills/context-dev-taste/SKILL.md",
+    githubUrl:
+      "https://github.com/context-dot-dev/skills/blob/main/skills/context-dev-taste/SKILL.md",
+    name: "context-dev-taste",
+    topics: ["taste", "visual", "typography", "color"],
+    description:
+      "Give your coding agent taste from real websites: screenshots, logos, fonts, colors, and component CSS from any site, written into a structured DESIGN.md.",
+  },
 ];
 
 const buildInitialPathSlug = (entry: RegistrySourceSkill) => {
