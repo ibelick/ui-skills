@@ -12344,6 +12344,2353 @@ const registrySource: RegistrySourceSkill[] = [
     description:
       "Search references for an image, site, or brief and place each one, linked to its source, on a canvas.",
   },
+  {
+    slug: "threejs-audio",
+    user: "cloudai-x",
+    repo: "threejs-skills",
+    rawUrl:
+      "https://raw.githubusercontent.com/CloudAI-X/threejs-skills/main/skills/threejs-audio/SKILL.md",
+    githubUrl:
+      "https://github.com/CloudAI-X/threejs-skills/blob/main/skills/threejs-audio/SKILL.md",
+    name: "threejs-audio",
+    topics: ["threejs","frontend"],
+    description:
+      "Add sound to a Three.js scene: music, positional audio, fades, and audio-reactive visuals.",
+  },
+  {
+    slug: "threejs-exporters",
+    user: "cloudai-x",
+    repo: "threejs-skills",
+    rawUrl:
+      "https://raw.githubusercontent.com/CloudAI-X/threejs-skills/main/skills/threejs-exporters/SKILL.md",
+    githubUrl:
+      "https://github.com/CloudAI-X/threejs-skills/blob/main/skills/threejs-exporters/SKILL.md",
+    name: "threejs-exporters",
+    topics: ["threejs","frontend"],
+    description:
+      "Save Three.js content from the browser as glTF, STL, USDZ, OBJ, PLY, or a screenshot.",
+  },
+  {
+    slug: "threejs-labels",
+    user: "cloudai-x",
+    repo: "threejs-skills",
+    rawUrl:
+      "https://raw.githubusercontent.com/CloudAI-X/threejs-skills/main/skills/threejs-labels/SKILL.md",
+    githubUrl:
+      "https://github.com/CloudAI-X/threejs-skills/blob/main/skills/threejs-labels/SKILL.md",
+    name: "threejs-labels",
+    topics: ["threejs","frontend"],
+    description:
+      "Add labels, tooltips, and HTML overlays to a Three.js scene, including clicks and cleanup.",
+  },
+  {
+    slug: "threejs-physics",
+    user: "cloudai-x",
+    repo: "threejs-skills",
+    rawUrl:
+      "https://raw.githubusercontent.com/CloudAI-X/threejs-skills/main/skills/threejs-physics/SKILL.md",
+    githubUrl:
+      "https://github.com/CloudAI-X/threejs-skills/blob/main/skills/threejs-physics/SKILL.md",
+    name: "threejs-physics",
+    topics: ["threejs","interaction"],
+    description:
+      "Add Rapier physics to a Three.js scene: bodies, colliders, collisions, ray casts, and character movement.",
+  },
+  {
+    slug: "threejs-webxr",
+    user: "cloudai-x",
+    repo: "threejs-skills",
+    rawUrl:
+      "https://raw.githubusercontent.com/CloudAI-X/threejs-skills/main/skills/threejs-webxr/SKILL.md",
+    githubUrl:
+      "https://github.com/CloudAI-X/threejs-skills/blob/main/skills/threejs-webxr/SKILL.md",
+    name: "threejs-webxr",
+    topics: ["threejs","interaction"],
+    description:
+      "Build VR and AR in Three.js with WebXR: headsets, controllers, hands, teleporting, and surface placement.",
+  },
+  {
+    slug: "balise-no-slop",
+    user: "mrstev3n",
+    repo: "balise-skills",
+    rawUrl:
+      "https://raw.githubusercontent.com/mrstev3n/balise-skills/main/figma-skills/balise-no-slop/SKILL.md",
+    githubUrl:
+      "https://github.com/mrstev3n/balise-skills/blob/main/figma-skills/balise-no-slop/SKILL.md",
+    name: "balise-no-slop",
+    topics: ["visual","craft","taste"],
+    description:
+      "Prevent and correct generic choices in Figma interfaces, posters, slides, and motion while keeping the original intent and design system.",
+  },
+  {
+    slug: "architect",
+    user: "cursor",
+    repo: "plugins",
+    rawUrl:
+      "https://raw.githubusercontent.com/cursor/plugins/main/pstack/skills/architect/SKILL.md",
+    githubUrl:
+      "https://github.com/cursor/plugins/blob/main/pstack/skills/architect/SKILL.md",
+    name: "architect",
+    topics: ["architecture","code-quality"],
+    description:
+      "Sketch types, signatures, and module structure before code, then stay with the implementation as it fills in.",
+  },
+  {
+    slug: "arena",
+    user: "cursor",
+    repo: "plugins",
+    rawUrl:
+      "https://raw.githubusercontent.com/cursor/plugins/main/pstack/skills/arena/SKILL.md",
+    githubUrl:
+      "https://github.com/cursor/plugins/blob/main/pstack/skills/arena/SKILL.md",
+    name: "arena",
+    topics: ["code-quality","tooling"],
+    description:
+      "Run several parallel attempts at the same task, pick a base, and graft the strongest parts of the others into it.",
+  },
+  {
+    slug: "automate-me",
+    user: "cursor",
+    repo: "plugins",
+    rawUrl:
+      "https://raw.githubusercontent.com/cursor/plugins/main/pstack/skills/automate-me/SKILL.md",
+    githubUrl:
+      "https://github.com/cursor/plugins/blob/main/pstack/skills/automate-me/SKILL.md",
+    name: "automate-me",
+    topics: ["tooling","craft"],
+    description:
+      "Turn a person's preferences and working style into a skill that agents can follow.",
+  },
+  {
+    slug: "benchmark-checklist",
+    user: "cursor",
+    repo: "plugins",
+    rawUrl:
+      "https://raw.githubusercontent.com/cursor/plugins/main/pstack/skills/benchmark-checklist/SKILL.md",
+    githubUrl:
+      "https://github.com/cursor/plugins/blob/main/pstack/skills/benchmark-checklist/SKILL.md",
+    name: "benchmark-checklist",
+    topics: ["performance","testing"],
+    description:
+      "Check a performance measurement before reporting it: limiter, tuning, errors, repeatability, and whether the work actually happened.",
+  },
+  {
+    slug: "blast-radius",
+    user: "cursor",
+    repo: "plugins",
+    rawUrl:
+      "https://raw.githubusercontent.com/cursor/plugins/main/pstack/skills/blast-radius/SKILL.md",
+    githubUrl:
+      "https://github.com/cursor/plugins/blob/main/pstack/skills/blast-radius/SKILL.md",
+    name: "blast-radius",
+    topics: ["testing","architecture"],
+    description:
+      "Find what a change could break beyond the diff, and prove the fact that makes it safe by running real code.",
+  },
+  {
+    slug: "bro",
+    user: "cursor",
+    repo: "plugins",
+    rawUrl:
+      "https://raw.githubusercontent.com/cursor/plugins/main/pstack/skills/bro/SKILL.md",
+    githubUrl:
+      "https://github.com/cursor/plugins/blob/main/pstack/skills/bro/SKILL.md",
+    name: "bro",
+    topics: ["craft","tooling"],
+    description:
+      "Restate the last message in plain language, with no jargon.",
+  },
+  {
+    slug: "correct",
+    user: "cursor",
+    repo: "plugins",
+    rawUrl:
+      "https://raw.githubusercontent.com/cursor/plugins/main/pstack/skills/correct/SKILL.md",
+    githubUrl:
+      "https://github.com/cursor/plugins/blob/main/pstack/skills/correct/SKILL.md",
+    name: "correct",
+    topics: ["code-quality","architecture"],
+    description:
+      "Find mistakes agents keep repeating in a repo and make each one impossible, starting with architecture, then types, lints, and tests.",
+  },
+  {
+    slug: "create-formal-verification-skill",
+    user: "cursor",
+    repo: "plugins",
+    rawUrl:
+      "https://raw.githubusercontent.com/cursor/plugins/main/pstack/skills/create-formal-verification-skill/SKILL.md",
+    githubUrl:
+      "https://github.com/cursor/plugins/blob/main/pstack/skills/create-formal-verification-skill/SKILL.md",
+    name: "create-formal-verification-skill",
+    topics: ["testing","tooling"],
+    description:
+      "Generate a project skill that formally verifies the code where a bug costs the most and tests reach the least.",
+  },
+  {
+    slug: "create-verification-skill",
+    user: "cursor",
+    repo: "plugins",
+    rawUrl:
+      "https://raw.githubusercontent.com/cursor/plugins/main/pstack/skills/create-verification-skill/SKILL.md",
+    githubUrl:
+      "https://github.com/cursor/plugins/blob/main/pstack/skills/create-verification-skill/SKILL.md",
+    files: [
+      "references/feature-map-example/README.md",
+      "references/feature-map-example/create-note.md",
+      "references/feature-map-example/search.md",
+    ],
+    name: "create-verification-skill",
+    topics: ["testing","tooling"],
+    description:
+      "Generate a project skill that drives the app the way a user does, on any language, framework, or platform.",
+  },
+  {
+    slug: "figure-it-out",
+    user: "cursor",
+    repo: "plugins",
+    rawUrl:
+      "https://raw.githubusercontent.com/cursor/plugins/main/pstack/skills/figure-it-out/SKILL.md",
+    githubUrl:
+      "https://github.com/cursor/plugins/blob/main/pstack/skills/figure-it-out/SKILL.md",
+    name: "figure-it-out",
+    topics: ["architecture","tooling"],
+    description:
+      "Design an auditable playbook for a large migration or multi-part change when no narrower playbook fits.",
+  },
+  {
+    slug: "how",
+    user: "cursor",
+    repo: "plugins",
+    rawUrl:
+      "https://raw.githubusercontent.com/cursor/plugins/main/pstack/skills/how/SKILL.md",
+    githubUrl:
+      "https://github.com/cursor/plugins/blob/main/pstack/skills/how/SKILL.md",
+    name: "how",
+    topics: ["architecture","tooling"],
+    description:
+      "Explain how a piece of code works, including where it should live and which layer owns it.",
+  },
+  {
+    slug: "in-your-own-words",
+    user: "cursor",
+    repo: "plugins",
+    rawUrl:
+      "https://raw.githubusercontent.com/cursor/plugins/main/pstack/skills/in-your-own-words/SKILL.md",
+    githubUrl:
+      "https://github.com/cursor/plugins/blob/main/pstack/skills/in-your-own-words/SKILL.md",
+    name: "in-your-own-words",
+    topics: ["craft","tooling"],
+    description:
+      "Restate the user's goals and the problem they are trying to solve.",
+  },
+  {
+    slug: "interrogate",
+    user: "cursor",
+    repo: "plugins",
+    rawUrl:
+      "https://raw.githubusercontent.com/cursor/plugins/main/pstack/skills/interrogate/SKILL.md",
+    githubUrl:
+      "https://github.com/cursor/plugins/blob/main/pstack/skills/interrogate/SKILL.md",
+    name: "interrogate",
+    topics: ["code-quality","testing"],
+    description:
+      "Stress-test a change or design with adversarial review, and keep only the findings that hold up.",
+  },
+  {
+    slug: "ketchup-video",
+    user: "cursor",
+    repo: "plugins",
+    rawUrl:
+      "https://raw.githubusercontent.com/cursor/plugins/main/pstack/skills/ketchup-video/SKILL.md",
+    githubUrl:
+      "https://github.com/cursor/plugins/blob/main/pstack/skills/ketchup-video/SKILL.md",
+    name: "ketchup-video",
+    topics: ["tooling","video"],
+    description:
+      "Catch the user up with a short subtitled video of slides, plus the decisions still waiting on them.",
+  },
+  {
+    slug: "ketchup",
+    user: "cursor",
+    repo: "plugins",
+    rawUrl:
+      "https://raw.githubusercontent.com/cursor/plugins/main/pstack/skills/ketchup/SKILL.md",
+    githubUrl:
+      "https://github.com/cursor/plugins/blob/main/pstack/skills/ketchup/SKILL.md",
+    name: "ketchup",
+    topics: ["tooling","craft"],
+    description:
+      "Catch the user up on what changed in the chat, and list every item waiting on them.",
+  },
+  {
+    slug: "maintain-formal-verification-skill",
+    user: "cursor",
+    repo: "plugins",
+    rawUrl:
+      "https://raw.githubusercontent.com/cursor/plugins/main/pstack/skills/maintain-formal-verification-skill/SKILL.md",
+    githubUrl:
+      "https://github.com/cursor/plugins/blob/main/pstack/skills/maintain-formal-verification-skill/SKILL.md",
+    name: "maintain-formal-verification-skill",
+    topics: ["testing","tooling"],
+    description:
+      "Bring a project's formal verification back in line with the code after the code changes.",
+  },
+  {
+    slug: "maintain-verification-skill",
+    user: "cursor",
+    repo: "plugins",
+    rawUrl:
+      "https://raw.githubusercontent.com/cursor/plugins/main/pstack/skills/maintain-verification-skill/SKILL.md",
+    githubUrl:
+      "https://github.com/cursor/plugins/blob/main/pstack/skills/maintain-verification-skill/SKILL.md",
+    name: "maintain-verification-skill",
+    topics: ["testing","tooling"],
+    description:
+      "Keep a project's verification skill and feature map honest by driving every feature and correcting what drifted.",
+  },
+  {
+    slug: "make-bot-ui",
+    user: "cursor",
+    repo: "plugins",
+    rawUrl:
+      "https://raw.githubusercontent.com/cursor/plugins/main/pstack/skills/make-bot-ui/SKILL.md",
+    githubUrl:
+      "https://github.com/cursor/plugins/blob/main/pstack/skills/make-bot-ui/SKILL.md",
+    name: "make-bot-ui",
+    topics: ["frontend","tooling"],
+    description:
+      "Build a page, dashboard, or buttons that wake a bot over a webhook.",
+  },
+  {
+    slug: "no-comments",
+    user: "cursor",
+    repo: "plugins",
+    rawUrl:
+      "https://raw.githubusercontent.com/cursor/plugins/main/pstack/skills/no-comments/SKILL.md",
+    githubUrl:
+      "https://github.com/cursor/plugins/blob/main/pstack/skills/no-comments/SKILL.md",
+    name: "no-comments",
+    topics: ["code-quality","craft"],
+    description:
+      "Review comments, fix the accepted findings, and encode claimed constraints in the code.",
+  },
+  {
+    slug: "no-prose",
+    user: "cursor",
+    repo: "plugins",
+    rawUrl:
+      "https://raw.githubusercontent.com/cursor/plugins/main/pstack/skills/no-prose/SKILL.md",
+    githubUrl:
+      "https://github.com/cursor/plugins/blob/main/pstack/skills/no-prose/SKILL.md",
+    name: "no-prose",
+    topics: ["code-quality","craft"],
+    description:
+      "Replace enforceable rules in agent-facing prose with code, types, lints, and tests, then prune the rest.",
+  },
+  {
+    slug: "poteto-help",
+    user: "cursor",
+    repo: "plugins",
+    rawUrl:
+      "https://raw.githubusercontent.com/cursor/plugins/main/pstack/skills/poteto-help/SKILL.md",
+    githubUrl:
+      "https://github.com/cursor/plugins/blob/main/pstack/skills/poteto-help/SKILL.md",
+    files: [
+      "references/prompting.md",
+      "references/recipes.md",
+    ],
+    name: "poteto-help",
+    topics: ["tooling"],
+    description:
+      "Guide setup and help pick the pstack skill, playbook, or principle for a task.",
+  },
+  {
+    slug: "poteto-mode",
+    user: "cursor",
+    repo: "plugins",
+    rawUrl:
+      "https://raw.githubusercontent.com/cursor/plugins/main/pstack/skills/poteto-mode/SKILL.md",
+    githubUrl:
+      "https://github.com/cursor/plugins/blob/main/pstack/skills/poteto-mode/SKILL.md",
+    files: [
+      "playbooks/authoring-a-skill.md",
+      "playbooks/autonomous-run.md",
+      "playbooks/autopilot-full.md",
+      "playbooks/autopilot-stack.md",
+      "playbooks/babysit.md",
+      "playbooks/bug-fix.md",
+      "playbooks/eval.md",
+      "playbooks/feature.md",
+      "playbooks/hillclimb.md",
+      "playbooks/investigation.md",
+      "playbooks/multi-phase-plan.md",
+      "playbooks/opening-a-pr.md",
+      "playbooks/pause-safely.md",
+      "playbooks/perf-issue.md",
+      "playbooks/prototype.md",
+      "playbooks/refactoring.md",
+      "playbooks/runtime-forensics.md",
+      "playbooks/session-pickup.md",
+      "playbooks/shipping.md",
+      "playbooks/trace-forensics.md",
+      "playbooks/visual-parity.md",
+      "playbooks/worktree-cleanup.md",
+      "references/bugbot-triage.md",
+      "worker.md",
+    ],
+    name: "poteto-mode",
+    topics: ["tooling","craft"],
+    description:
+      "Work in a concise, verified style: deliberate subagents, plain prose, and simple code.",
+  },
+  {
+    slug: "principle-attack-the-premise",
+    user: "cursor",
+    repo: "plugins",
+    rawUrl:
+      "https://raw.githubusercontent.com/cursor/plugins/main/pstack/skills/principle-attack-the-premise/SKILL.md",
+    githubUrl:
+      "https://github.com/cursor/plugins/blob/main/pstack/skills/principle-attack-the-premise/SKILL.md",
+    name: "principle-attack-the-premise",
+    topics: ["architecture","debugging"],
+    description:
+      "When several fixes that share one premise fail the same check, write the premise down and test it before trying another fix.",
+  },
+  {
+    slug: "principle-boundary-discipline",
+    user: "cursor",
+    repo: "plugins",
+    rawUrl:
+      "https://raw.githubusercontent.com/cursor/plugins/main/pstack/skills/principle-boundary-discipline/SKILL.md",
+    githubUrl:
+      "https://github.com/cursor/plugins/blob/main/pstack/skills/principle-boundary-discipline/SKILL.md",
+    name: "principle-boundary-discipline",
+    topics: ["architecture","code-quality"],
+    description:
+      "Keep validation and error handling at system boundaries, and keep business logic in pure functions.",
+  },
+  {
+    slug: "principle-build-the-lever",
+    user: "cursor",
+    repo: "plugins",
+    rawUrl:
+      "https://raw.githubusercontent.com/cursor/plugins/main/pstack/skills/principle-build-the-lever/SKILL.md",
+    githubUrl:
+      "https://github.com/cursor/plugins/blob/main/pstack/skills/principle-build-the-lever/SKILL.md",
+    name: "principle-build-the-lever",
+    topics: ["tooling","architecture"],
+    description:
+      "For non-trivial work, build the tool that does it or proves it instead of working by hand.",
+  },
+  {
+    slug: "principle-encode-lessons-in-structure",
+    user: "cursor",
+    repo: "plugins",
+    rawUrl:
+      "https://raw.githubusercontent.com/cursor/plugins/main/pstack/skills/principle-encode-lessons-in-structure/SKILL.md",
+    githubUrl:
+      "https://github.com/cursor/plugins/blob/main/pstack/skills/principle-encode-lessons-in-structure/SKILL.md",
+    name: "principle-encode-lessons-in-structure",
+    topics: ["code-quality","tooling"],
+    description:
+      "When the same correction shows up twice, encode it as a lint, type, check, or script instead of more instructions.",
+  },
+  {
+    slug: "principle-exhaust-the-design-space",
+    user: "cursor",
+    repo: "plugins",
+    rawUrl:
+      "https://raw.githubusercontent.com/cursor/plugins/main/pstack/skills/principle-exhaust-the-design-space/SKILL.md",
+    githubUrl:
+      "https://github.com/cursor/plugins/blob/main/pstack/skills/principle-exhaust-the-design-space/SKILL.md",
+    name: "principle-exhaust-the-design-space",
+    topics: ["interaction","visual"],
+    description:
+      "When a UI interaction or architecture choice has no precedent, build two or three prototypes and compare them before committing.",
+  },
+  {
+    slug: "principle-experience-first",
+    user: "cursor",
+    repo: "plugins",
+    rawUrl:
+      "https://raw.githubusercontent.com/cursor/plugins/main/pstack/skills/principle-experience-first/SKILL.md",
+    githubUrl:
+      "https://github.com/cursor/plugins/blob/main/pstack/skills/principle-experience-first/SKILL.md",
+    name: "principle-experience-first",
+    topics: ["interaction","taste"],
+    description:
+      "When product or UX tradeoffs come up, choose the user's experience over implementation convenience.",
+  },
+  {
+    slug: "principle-explain-the-number",
+    user: "cursor",
+    repo: "plugins",
+    rawUrl:
+      "https://raw.githubusercontent.com/cursor/plugins/main/pstack/skills/principle-explain-the-number/SKILL.md",
+    githubUrl:
+      "https://github.com/cursor/plugins/blob/main/pstack/skills/principle-explain-the-number/SKILL.md",
+    name: "principle-explain-the-number",
+    topics: ["performance","testing"],
+    description:
+      "Before trusting a measured speedup, regression, or latency, find what limits it and rule out a misleading measurement.",
+  },
+  {
+    slug: "principle-fix-root-causes",
+    user: "cursor",
+    repo: "plugins",
+    rawUrl:
+      "https://raw.githubusercontent.com/cursor/plugins/main/pstack/skills/principle-fix-root-causes/SKILL.md",
+    githubUrl:
+      "https://github.com/cursor/plugins/blob/main/pstack/skills/principle-fix-root-causes/SKILL.md",
+    name: "principle-fix-root-causes",
+    topics: ["debugging","code-quality"],
+    description:
+      "Trace each symptom back to the first place the system went wrong and fix it there.",
+  },
+  {
+    slug: "principle-foundational-thinking",
+    user: "cursor",
+    repo: "plugins",
+    rawUrl:
+      "https://raw.githubusercontent.com/cursor/plugins/main/pstack/skills/principle-foundational-thinking/SKILL.md",
+    githubUrl:
+      "https://github.com/cursor/plugins/blob/main/pstack/skills/principle-foundational-thinking/SKILL.md",
+    name: "principle-foundational-thinking",
+    topics: ["architecture","code-quality"],
+    description:
+      "Choose core types and data structures before writing logic, so the code that follows stays obvious.",
+  },
+  {
+    slug: "principle-guard-the-context-window",
+    user: "cursor",
+    repo: "plugins",
+    rawUrl:
+      "https://raw.githubusercontent.com/cursor/plugins/main/pstack/skills/principle-guard-the-context-window/SKILL.md",
+    githubUrl:
+      "https://github.com/cursor/plugins/blob/main/pstack/skills/principle-guard-the-context-window/SKILL.md",
+    name: "principle-guard-the-context-window",
+    topics: ["tooling","architecture"],
+    description:
+      "When context is filling up, send bulk work to subagents and keep summaries in the main thread.",
+  },
+  {
+    slug: "principle-laziness-protocol",
+    user: "cursor",
+    repo: "plugins",
+    rawUrl:
+      "https://raw.githubusercontent.com/cursor/plugins/main/pstack/skills/principle-laziness-protocol/SKILL.md",
+    githubUrl:
+      "https://github.com/cursor/plugins/blob/main/pstack/skills/principle-laziness-protocol/SKILL.md",
+    name: "principle-laziness-protocol",
+    topics: ["code-quality","architecture"],
+    description:
+      "When refactoring, prefer deletion and the smallest change that solves the problem.",
+  },
+  {
+    slug: "principle-make-operations-idempotent",
+    user: "cursor",
+    repo: "plugins",
+    rawUrl:
+      "https://raw.githubusercontent.com/cursor/plugins/main/pstack/skills/principle-make-operations-idempotent/SKILL.md",
+    githubUrl:
+      "https://github.com/cursor/plugins/blob/main/pstack/skills/principle-make-operations-idempotent/SKILL.md",
+    name: "principle-make-operations-idempotent",
+    topics: ["architecture","code-quality"],
+    description:
+      "Design commands and processing loops so a retry converges to the same end state.",
+  },
+  {
+    slug: "principle-migrate-callers-then-delete-legacy-apis",
+    user: "cursor",
+    repo: "plugins",
+    rawUrl:
+      "https://raw.githubusercontent.com/cursor/plugins/main/pstack/skills/principle-migrate-callers-then-delete-legacy-apis/SKILL.md",
+    githubUrl:
+      "https://github.com/cursor/plugins/blob/main/pstack/skills/principle-migrate-callers-then-delete-legacy-apis/SKILL.md",
+    name: "principle-migrate-callers-then-delete-legacy-apis",
+    topics: ["architecture","code-quality"],
+    description:
+      "When introducing a new internal API, migrate callers and delete the old API in the same wave.",
+  },
+  {
+    slug: "principle-minimize-reader-load",
+    user: "cursor",
+    repo: "plugins",
+    rawUrl:
+      "https://raw.githubusercontent.com/cursor/plugins/main/pstack/skills/principle-minimize-reader-load/SKILL.md",
+    githubUrl:
+      "https://github.com/cursor/plugins/blob/main/pstack/skills/principle-minimize-reader-load/SKILL.md",
+    name: "principle-minimize-reader-load",
+    topics: ["code-quality","craft"],
+    description:
+      "Make code easier to trace by collapsing one-caller wrappers and shrinking hidden state.",
+  },
+  {
+    slug: "principle-model-the-domain",
+    user: "cursor",
+    repo: "plugins",
+    rawUrl:
+      "https://raw.githubusercontent.com/cursor/plugins/main/pstack/skills/principle-model-the-domain/SKILL.md",
+    githubUrl:
+      "https://github.com/cursor/plugins/blob/main/pstack/skills/principle-model-the-domain/SKILL.md",
+    name: "principle-model-the-domain",
+    topics: ["architecture","code-quality"],
+    description:
+      "Model the domain in types when stateful logic branches a lot or repeats the same shape across files.",
+  },
+  {
+    slug: "principle-never-block-on-the-human",
+    user: "cursor",
+    repo: "plugins",
+    rawUrl:
+      "https://raw.githubusercontent.com/cursor/plugins/main/pstack/skills/principle-never-block-on-the-human/SKILL.md",
+    githubUrl:
+      "https://github.com/cursor/plugins/blob/main/pstack/skills/principle-never-block-on-the-human/SKILL.md",
+    name: "principle-never-block-on-the-human",
+    topics: ["tooling"],
+    description:
+      "On reversible work, proceed instead of stopping to ask whether to continue.",
+  },
+  {
+    slug: "principle-outcome-oriented-execution",
+    user: "cursor",
+    repo: "plugins",
+    rawUrl:
+      "https://raw.githubusercontent.com/cursor/plugins/main/pstack/skills/principle-outcome-oriented-execution/SKILL.md",
+    githubUrl:
+      "https://github.com/cursor/plugins/blob/main/pstack/skills/principle-outcome-oriented-execution/SKILL.md",
+    name: "principle-outcome-oriented-execution",
+    topics: ["architecture","code-quality"],
+    description:
+      "During a rewrite or migration, converge on the target architecture instead of preserving throwaway compatibility.",
+  },
+  {
+    slug: "principle-prove-it-works",
+    user: "cursor",
+    repo: "plugins",
+    rawUrl:
+      "https://raw.githubusercontent.com/cursor/plugins/main/pstack/skills/principle-prove-it-works/SKILL.md",
+    githubUrl:
+      "https://github.com/cursor/plugins/blob/main/pstack/skills/principle-prove-it-works/SKILL.md",
+    name: "principle-prove-it-works",
+    topics: ["testing","code-quality"],
+    description:
+      "Before calling a task done, verify it against the real artifact rather than a proxy or a self-report.",
+  },
+  {
+    slug: "principle-redesign-from-first-principles",
+    user: "cursor",
+    repo: "plugins",
+    rawUrl:
+      "https://raw.githubusercontent.com/cursor/plugins/main/pstack/skills/principle-redesign-from-first-principles/SKILL.md",
+    githubUrl:
+      "https://github.com/cursor/plugins/blob/main/pstack/skills/principle-redesign-from-first-principles/SKILL.md",
+    name: "principle-redesign-from-first-principles",
+    topics: ["architecture","code-quality"],
+    description:
+      "When a new requirement lands, redesign from the underlying need instead of patching the current shape.",
+  },
+  {
+    slug: "principle-separate-before-serializing-shared-state",
+    user: "cursor",
+    repo: "plugins",
+    rawUrl:
+      "https://raw.githubusercontent.com/cursor/plugins/main/pstack/skills/principle-separate-before-serializing-shared-state/SKILL.md",
+    githubUrl:
+      "https://github.com/cursor/plugins/blob/main/pstack/skills/principle-separate-before-serializing-shared-state/SKILL.md",
+    name: "principle-separate-before-serializing-shared-state",
+    topics: ["architecture","code-quality"],
+    description:
+      "When concurrent writers might touch the same state, remove the sharing before adding serialization.",
+  },
+  {
+    slug: "principle-sequence-verifiable-units",
+    user: "cursor",
+    repo: "plugins",
+    rawUrl:
+      "https://raw.githubusercontent.com/cursor/plugins/main/pstack/skills/principle-sequence-verifiable-units/SKILL.md",
+    githubUrl:
+      "https://github.com/cursor/plugins/blob/main/pstack/skills/principle-sequence-verifiable-units/SKILL.md",
+    name: "principle-sequence-verifiable-units",
+    topics: ["architecture","testing"],
+    description:
+      "Break multi-step work into small units that each end in a state you can check.",
+  },
+  {
+    slug: "principle-subtract-before-you-add",
+    user: "cursor",
+    repo: "plugins",
+    rawUrl:
+      "https://raw.githubusercontent.com/cursor/plugins/main/pstack/skills/principle-subtract-before-you-add/SKILL.md",
+    githubUrl:
+      "https://github.com/cursor/plugins/blob/main/pstack/skills/principle-subtract-before-you-add/SKILL.md",
+    name: "principle-subtract-before-you-add",
+    topics: ["code-quality","architecture"],
+    description:
+      "Remove dead code and redundant checks before building on a simpler base.",
+  },
+  {
+    slug: "principle-test-behavior-not-implementation",
+    user: "cursor",
+    repo: "plugins",
+    rawUrl:
+      "https://raw.githubusercontent.com/cursor/plugins/main/pstack/skills/principle-test-behavior-not-implementation/SKILL.md",
+    githubUrl:
+      "https://github.com/cursor/plugins/blob/main/pstack/skills/principle-test-behavior-not-implementation/SKILL.md",
+    name: "principle-test-behavior-not-implementation",
+    topics: ["testing","code-quality"],
+    description:
+      "Write tests that assert what users can observe, so they fail when behavior breaks and pass when only internals change.",
+  },
+  {
+    slug: "principle-type-system-discipline",
+    user: "cursor",
+    repo: "plugins",
+    rawUrl:
+      "https://raw.githubusercontent.com/cursor/plugins/main/pstack/skills/principle-type-system-discipline/SKILL.md",
+    githubUrl:
+      "https://github.com/cursor/plugins/blob/main/pstack/skills/principle-type-system-discipline/SKILL.md",
+    name: "principle-type-system-discipline",
+    topics: ["code-quality","architecture"],
+    description:
+      "Make illegal states unrepresentable, parse external data at boundaries, and handle every variant.",
+  },
+  {
+    slug: "recall",
+    user: "cursor",
+    repo: "plugins",
+    rawUrl:
+      "https://raw.githubusercontent.com/cursor/plugins/main/pstack/skills/recall/SKILL.md",
+    githubUrl:
+      "https://github.com/cursor/plugins/blob/main/pstack/skills/recall/SKILL.md",
+    name: "recall",
+    topics: ["tooling"],
+    description:
+      "Reconstruct recent working context from chat history, live state, and the shared record, then return a short brief.",
+  },
+  {
+    slug: "reflect",
+    user: "cursor",
+    repo: "plugins",
+    rawUrl:
+      "https://raw.githubusercontent.com/cursor/plugins/main/pstack/skills/reflect/SKILL.md",
+    githubUrl:
+      "https://github.com/cursor/plugins/blob/main/pstack/skills/reflect/SKILL.md",
+    name: "reflect",
+    topics: ["tooling","craft"],
+    description:
+      "Mine the current transcript for durable lessons and route each one to an edit on an existing skill.",
+  },
+  {
+    slug: "reframe",
+    user: "cursor",
+    repo: "plugins",
+    rawUrl:
+      "https://raw.githubusercontent.com/cursor/plugins/main/pstack/skills/reframe/SKILL.md",
+    githubUrl:
+      "https://github.com/cursor/plugins/blob/main/pstack/skills/reframe/SKILL.md",
+    name: "reframe",
+    topics: ["craft","tooling"],
+    description:
+      "Name what is being built in expert terms, borrow words from fields that solved the same problem, and rewrite the description.",
+  },
+  {
+    slug: "setup-pstack",
+    user: "cursor",
+    repo: "plugins",
+    rawUrl:
+      "https://raw.githubusercontent.com/cursor/plugins/main/pstack/skills/setup-pstack/SKILL.md",
+    githubUrl:
+      "https://github.com/cursor/plugins/blob/main/pstack/skills/setup-pstack/SKILL.md",
+    name: "setup-pstack",
+    topics: ["tooling"],
+    description:
+      "Choose which models pstack uses for each role and write that choice into an always-applied rule.",
+  },
+  {
+    slug: "sharpen",
+    user: "cursor",
+    repo: "plugins",
+    rawUrl:
+      "https://raw.githubusercontent.com/cursor/plugins/main/pstack/skills/sharpen/SKILL.md",
+    githubUrl:
+      "https://github.com/cursor/plugins/blob/main/pstack/skills/sharpen/SKILL.md",
+    name: "sharpen",
+    topics: ["craft","tooling"],
+    description:
+      "Make a task deeper rather than bigger, then rewrite the prompt.",
+  },
+  {
+    slug: "show-me-your-work",
+    user: "cursor",
+    repo: "plugins",
+    rawUrl:
+      "https://raw.githubusercontent.com/cursor/plugins/main/pstack/skills/show-me-your-work/SKILL.md",
+    githubUrl:
+      "https://github.com/cursor/plugins/blob/main/pstack/skills/show-me-your-work/SKILL.md",
+    name: "show-me-your-work",
+    topics: ["tooling","craft"],
+    description:
+      "Keep a reviewable decision trail for long-running work, with what was decided, why, and the evidence.",
+  },
+  {
+    slug: "statechart",
+    user: "cursor",
+    repo: "plugins",
+    rawUrl:
+      "https://raw.githubusercontent.com/cursor/plugins/main/pstack/skills/statechart/SKILL.md",
+    githubUrl:
+      "https://github.com/cursor/plugins/blob/main/pstack/skills/statechart/SKILL.md",
+    files: [
+      "references/render.md",
+    ],
+    name: "statechart",
+    topics: ["testing","architecture"],
+    description:
+      "Check a TLA+ model or a Lean proof and draw it as a diagram, including bug paths and gaps.",
+  },
+  {
+    slug: "swarm",
+    user: "cursor",
+    repo: "plugins",
+    rawUrl:
+      "https://raw.githubusercontent.com/cursor/plugins/main/pstack/skills/swarm/SKILL.md",
+    githubUrl:
+      "https://github.com/cursor/plugins/blob/main/pstack/skills/swarm/SKILL.md",
+    name: "swarm",
+    topics: ["tooling","architecture"],
+    description:
+      "Fan out parallel workers, collect their results, and return one report.",
+  },
+  {
+    slug: "tdd",
+    user: "cursor",
+    repo: "plugins",
+    rawUrl:
+      "https://raw.githubusercontent.com/cursor/plugins/main/pstack/skills/tdd/SKILL.md",
+    githubUrl:
+      "https://github.com/cursor/plugins/blob/main/pstack/skills/tdd/SKILL.md",
+    name: "tdd",
+    topics: ["testing","code-quality"],
+    description:
+      "Use a failing test first when the user asks for TDD or the bug has an obvious cheap local test.",
+  },
+  {
+    slug: "teach",
+    user: "cursor",
+    repo: "plugins",
+    rawUrl:
+      "https://raw.githubusercontent.com/cursor/plugins/main/pstack/skills/teach/SKILL.md",
+    githubUrl:
+      "https://github.com/cursor/plugins/blob/main/pstack/skills/teach/SKILL.md",
+    name: "teach",
+    topics: ["craft","tooling"],
+    description:
+      "Explain a body of work plainly, using how it works and why it was built that way.",
+  },
+  {
+    slug: "technical-writing",
+    user: "cursor",
+    repo: "plugins",
+    rawUrl:
+      "https://raw.githubusercontent.com/cursor/plugins/main/pstack/skills/technical-writing/SKILL.md",
+    githubUrl:
+      "https://github.com/cursor/plugins/blob/main/pstack/skills/technical-writing/SKILL.md",
+    name: "technical-writing",
+    topics: ["craft","tooling"],
+    description:
+      "Write and review docs, RFCs, and readmes with a layered structure and plain, exact sentences.",
+  },
+  {
+    slug: "typescript-best-practices",
+    user: "cursor",
+    repo: "plugins",
+    rawUrl:
+      "https://raw.githubusercontent.com/cursor/plugins/main/pstack/skills/typescript-best-practices/SKILL.md",
+    githubUrl:
+      "https://github.com/cursor/plugins/blob/main/pstack/skills/typescript-best-practices/SKILL.md",
+    files: [
+      "references/patterns.md",
+    ],
+    name: "typescript-best-practices",
+    topics: ["code-quality","frontend"],
+    description:
+      "Apply TypeScript practices when reading or editing TypeScript and TSX.",
+  },
+  {
+    slug: "why",
+    user: "cursor",
+    repo: "plugins",
+    rawUrl:
+      "https://raw.githubusercontent.com/cursor/plugins/main/pstack/skills/why/SKILL.md",
+    githubUrl:
+      "https://github.com/cursor/plugins/blob/main/pstack/skills/why/SKILL.md",
+    name: "why",
+    topics: ["architecture","debugging"],
+    description:
+      "Explain why code works the way it does, including design rationale, regressions, and tradeoffs.",
+  },
+  {
+    slug: "component-api-design",
+    user: "segunadebayo",
+    repo: "design-eng-skills",
+    rawUrl:
+      "https://raw.githubusercontent.com/segunadebayo/design-eng-skills/main/skills/component-api-design/SKILL.md",
+    githubUrl:
+      "https://github.com/segunadebayo/design-eng-skills/blob/main/skills/component-api-design/SKILL.md",
+    files: [
+      "references/CALLBACKS.md",
+      "references/CONTROLLED-UNCONTROLLED.md",
+      "references/GLOSSARY.md",
+      "references/METHODOLOGY.md",
+      "references/SOURCES.md",
+    ],
+    name: "component-api-design",
+    topics: ["systems", "frontend", "interaction"],
+    description:
+      "Design or review a component public API, including naming, props, compound structure, CSS custom properties, and data attributes.",
+  },
+  {
+    slug: "state-machine-design",
+    user: "segunadebayo",
+    repo: "design-eng-skills",
+    rawUrl:
+      "https://raw.githubusercontent.com/segunadebayo/design-eng-skills/main/skills/state-machine-design/SKILL.md",
+    githubUrl:
+      "https://github.com/segunadebayo/design-eng-skills/blob/main/skills/state-machine-design/SKILL.md",
+    files: [
+      "references/GLOSSARY.md",
+      "references/METHODOLOGY.md",
+      "references/SOURCES.md",
+      "references/VISUALIZATION-FORMAT.md",
+    ],
+    name: "state-machine-design",
+    topics: ["interaction", "architecture", "frontend"],
+    description:
+      "Design state machines for features with multiple states and transitions, including guards, actions, hierarchy, and visualization.",
+  },
+  {
+    slug: "unslop-ui",
+    user: "felipebasurto",
+    repo: "unslop-ui",
+    rawUrl:
+      "https://raw.githubusercontent.com/felipebasurto/unslop-ui/main/skills/unslop-ui/SKILL.md",
+    githubUrl:
+      "https://github.com/felipebasurto/unslop-ui/blob/main/skills/unslop-ui/SKILL.md",
+    files: [
+      "references/details.md",
+      "references/examples.md",
+      "references/taste.md",
+    ],
+    name: "unslop-ui",
+    topics: ["visual", "craft", "taste"],
+    description:
+      "Strip the AI look from pages, apps, dashboards, and charts by removing filler copy, decoration, and visual noise.",
+  },
+  {
+    slug: "dashboard-design",
+    user: "abdiraimov-otabek",
+    repo: "dashboard-design-skill",
+    rawUrl:
+      "https://raw.githubusercontent.com/abdiraimov-otabek/dashboard-design-skill/main/skills/dashboard-design/SKILL.md",
+    githubUrl:
+      "https://github.com/abdiraimov-otabek/dashboard-design-skill/blob/main/skills/dashboard-design/SKILL.md",
+    files: [
+      "references/case-study-datafast.md",
+      "references/case-study-school-dashboard.md",
+      "references/components.md",
+      "references/inspiration.md",
+      "references/layout-ideas.md",
+      "references/layout.md",
+      "references/motion.md",
+      "references/perception.md",
+      "references/playbooks.md",
+      "references/qa.md",
+      "references/snippets.md",
+      "references/sources.md",
+      "references/swiftui.md",
+      "references/tokens.md",
+    ],
+    name: "dashboard-design",
+    topics: ["visual", "systems", "frontend"],
+    description:
+      "Design honest dashboard UI, including KPI cards, charts, filters, empty states, and layouts for wide and phone screens.",
+  },
+  {
+    slug: "icon-design",
+    user: "Jaksenc",
+    repo: "icon-design",
+    rawUrl:
+      "https://raw.githubusercontent.com/Jaksenc/icon-design/main/skills/icon-design/SKILL.md",
+    githubUrl:
+      "https://github.com/Jaksenc/icon-design/blob/main/skills/icon-design/SKILL.md",
+    files: [
+      "examples/basic/README.md",
+      "references/choose-a-symbol.md",
+      "references/delivery.md",
+      "references/design-principles.md",
+      "references/interface-design.md",
+      "references/optical-review.md",
+      "references/reference-matching.md",
+      "references/review-loop.md",
+      "references/system-decisions.md",
+      "references/tooling.md",
+      "references/vector-construction.md",
+    ],
+    name: "icon-design",
+    topics: ["visual", "systems", "craft"],
+    description:
+      "Work with an existing icon system or create a custom icon family that matches the product.",
+  },
+  {
+    slug: "generate-icons",
+    user: "sergiobanhos",
+    repo: "generate-icons",
+    rawUrl:
+      "https://raw.githubusercontent.com/sergiobanhos/generate-icons/main/SKILL.md",
+    githubUrl:
+      "https://github.com/sergiobanhos/generate-icons/blob/main/SKILL.md",
+    files: [
+      "references/accessibility.md",
+      "references/combining-styles.md",
+      "references/drawing-guide.md",
+      "references/integration.md",
+      "references/interview.md",
+      "references/licensing.md",
+      "references/source-format.md",
+      "references/style-detection.md",
+      "references/styles/app-icon-glossy.md",
+      "references/styles/duotone-filled.md",
+      "references/styles/flat-color.md",
+      "references/styles/hand-drawn.md",
+      "references/styles/outline.md",
+      "references/styles/pixel.md",
+      "references/styles/soft-3d-gradient.md",
+      "references/styles/solid.md",
+      "references/third-party-marks.md",
+    ],
+    name: "generate-icons",
+    topics: ["visual", "systems", "craft"],
+    description:
+      "Generate an original icon library that matches a project's tokens, theme, and existing icons.",
+  },
+  {
+    slug: "gridlines",
+    user: "pritamux",
+    repo: "gridlines",
+    rawUrl:
+      "https://raw.githubusercontent.com/pritamux/gridlines/main/skills/gridlines/SKILL.md",
+    githubUrl:
+      "https://github.com/pritamux/gridlines/blob/main/skills/gridlines/SKILL.md",
+    name: "gridlines",
+    topics: ["visual", "craft", "systems"],
+    description:
+      "Draw alignment guides through an interface and fix padding so panels, toolbars, and tables share a small set of edges.",
+  },
+  {
+    slug: "ui-perspective-shots",
+    user: "pritamux",
+    repo: "ui-perspective-shots",
+    rawUrl:
+      "https://raw.githubusercontent.com/pritamux/ui-perspective-shots/main/skills/ui-perspective-shots/SKILL.md",
+    githubUrl:
+      "https://github.com/pritamux/ui-perspective-shots/blob/main/skills/ui-perspective-shots/SKILL.md",
+    name: "ui-perspective-shots",
+    topics: ["visual", "video", "motion"],
+    description:
+      "Make launch stills and a short video that show a product's real UI on a tilted plane with depth and light.",
+  },
+  {
+    slug: "motion2code",
+    user: "lovisdotio",
+    repo: "motion2code",
+    rawUrl:
+      "https://raw.githubusercontent.com/lovisdotio/motion2code/main/skills/motion2code/SKILL.md",
+    githubUrl:
+      "https://github.com/lovisdotio/motion2code/blob/main/skills/motion2code/SKILL.md",
+    files: [
+      "references/animation-architecture.md",
+      "references/interfaces-and-sites.md",
+      "references/motion-vocabulary.md",
+      "references/seamless-loop.md",
+      "references/study-the-source.md",
+      "references/verification.md",
+    ],
+    name: "motion2code",
+    topics: ["motion", "visual", "frontend"],
+    description:
+      "Rebuild a flat motion-design video as editable SVG and GSAP code, checked against the source.",
+  },
+  {
+    slug: "awwwards",
+    user: "juliobsz",
+    repo: "skills",
+    rawUrl:
+      "https://raw.githubusercontent.com/juliobsz/skills/main/awwwards/SKILL.md",
+    githubUrl:
+      "https://github.com/juliobsz/skills/blob/main/awwwards/SKILL.md",
+    files: [
+      "references/anatomy.md",
+      "references/art-direction.md",
+      "references/astro.md",
+      "references/concepts.md",
+      "references/content.md",
+      "references/engine.md",
+      "references/layout.md",
+      "references/motion.md",
+      "references/nextjs.md",
+      "references/patterns.md",
+      "references/quality-bar.md",
+      "references/quality.md",
+      "references/ship.md",
+      "references/typography.md",
+      "references/webgl.md",
+    ],
+    name: "awwwards",
+    topics: ["visual", "craft", "motion"],
+    description:
+      "Build award-caliber websites with art direction, typography, motion, accessibility, and visual QA.",
+  },
+  {
+    slug: "jury",
+    user: "juliobsz",
+    repo: "skills",
+    rawUrl:
+      "https://raw.githubusercontent.com/juliobsz/skills/main/jury/SKILL.md",
+    githubUrl:
+      "https://github.com/juliobsz/skills/blob/main/jury/SKILL.md",
+    files: [
+      "references/calibration.md",
+      "references/quality-bar.md",
+    ],
+    name: "jury",
+    topics: ["visual", "craft", "accessibility"],
+    description:
+      "Score a website the way an awards jury would, using screenshots, motion, performance, and accessibility evidence.",
+  },
+  {
+    slug: "antialgorithm",
+    user: "mankidev",
+    repo: "antialgorithm",
+    rawUrl:
+      "https://raw.githubusercontent.com/mankidev/antialgorithm/main/SKILL.md",
+    githubUrl:
+      "https://github.com/mankidev/antialgorithm/blob/main/SKILL.md",
+    name: "antialgorithm",
+    topics: ["taste", "visual", "craft"],
+    description:
+      "Push past the safe, average visual choice when layout, color, type, or interface direction is still open.",
+  },
+  {
+    slug: "unslop-anything",
+    user: "erkamyaman",
+    repo: "unslop-anything",
+    rawUrl:
+      "https://raw.githubusercontent.com/erkamyaman/unslop-anything/main/skills/unslop-anything/SKILL.md",
+    githubUrl:
+      "https://github.com/erkamyaman/unslop-anything/blob/main/skills/unslop-anything/SKILL.md",
+    files: [
+      "reference/android.md",
+      "reference/chart.md",
+      "reference/ios.md",
+      "reference/performance.md",
+      "reference/profiles.md",
+      "reference/report.md",
+      "reference/rtl.md",
+      "reference/stacks.md",
+      "reference/styles.md",
+      "reference/styles/editorial.md",
+      "reference/styles/ios-native.md",
+      "reference/styles/material-you.md",
+      "reference/styles/monochrome.md",
+      "reference/tells.md",
+      "reference/treatment.md",
+      "reference/web.md",
+    ],
+    name: "unslop-anything",
+    topics: ["visual", "craft", "taste"],
+    description:
+      "Find and fix AI-generated or template-looking UI in mobile apps, web apps, and websites.",
+  },
+  {
+    slug: "flawless-ui-ux",
+    user: "smokeeaasd",
+    repo: "flawless-ui-ux",
+    rawUrl:
+      "https://raw.githubusercontent.com/smokeeaasd/flawless-ui-ux/main/skills/flawless-ui-ux/SKILL.md",
+    githubUrl:
+      "https://github.com/smokeeaasd/flawless-ui-ux/blob/main/skills/flawless-ui-ux/SKILL.md",
+    files: [
+      "assets/context/design.md",
+      "assets/context/product.md",
+      "references/android.md",
+      "references/anti-slop.md",
+      "references/calibration.md",
+      "references/charts.md",
+      "references/color.md",
+      "references/copy.md",
+      "references/craft.md",
+      "references/design-studies.md",
+      "references/desktop.md",
+      "references/direction.md",
+      "references/forms.md",
+      "references/init.md",
+      "references/inspection.md",
+      "references/interaction.md",
+      "references/ios.md",
+      "references/layout.md",
+      "references/motion.md",
+      "references/native-studies.md",
+      "references/performance.md",
+      "references/product-studies.md",
+      "references/project-context.md",
+      "references/review.md",
+      "references/service-studies.md",
+      "references/states.md",
+      "references/structure.md",
+      "references/tables.md",
+      "references/typography.md",
+    ],
+    name: "flawless-ui-ux",
+    topics: ["visual", "interaction", "craft"],
+    description:
+      "Create, redesign, or review web, mobile, and desktop interfaces with product-specific design and usable interactions.",
+  },
+  {
+    slug: "ui-design",
+    user: "uxpilot-ai",
+    repo: "frontend-design-skill",
+    rawUrl:
+      "https://raw.githubusercontent.com/uxpilot-ai/frontend-design-skill/main/skills/ui-design/SKILL.md",
+    githubUrl:
+      "https://github.com/uxpilot-ai/frontend-design-skill/blob/main/skills/ui-design/SKILL.md",
+    files: [
+      "references/implementing.md",
+    ],
+    name: "ui-design",
+    topics: ["visual", "frontend", "craft"],
+    description:
+      "Design real UI screens before building them, then build those screens in the project's code.",
+  },
+  {
+    slug: "replica",
+    user: "albertirgi",
+    repo: "replica",
+    rawUrl:
+      "https://raw.githubusercontent.com/albertirgi/replica/main/skills/replica/SKILL.md",
+    githubUrl:
+      "https://github.com/albertirgi/replica/blob/main/skills/replica/SKILL.md",
+    files: [
+      "references/blueprint.md",
+      "references/building.md",
+      "references/fixing.md",
+      "references/sources.md",
+    ],
+    name: "replica",
+    topics: ["visual", "frontend", "craft"],
+    description:
+      "Rebuild a page, section, component, or interaction from a reference and check the result against it.",
+  },
+  {
+    slug: "stop-describing-ui",
+    user: "artouc",
+    repo: "stop-describing-ui",
+    rawUrl:
+      "https://raw.githubusercontent.com/artouc/stop-describing-ui/main/skills/stop-describing-ui/SKILL.md",
+    githubUrl:
+      "https://github.com/artouc/stop-describing-ui/blob/main/skills/stop-describing-ui/SKILL.md",
+    name: "stop-describing-ui",
+    topics: ["craft", "visual", "frontend"],
+    description:
+      "Strip explanatory copy out of headings, empty states, labels, and other interface text.",
+  },
+  {
+    slug: "persian-motion-director",
+    user: "atmirrr",
+    repo: "persian-motion-director",
+    rawUrl:
+      "https://raw.githubusercontent.com/atmirrr/persian-motion-director/main/SKILL.md",
+    githubUrl:
+      "https://github.com/atmirrr/persian-motion-director/blob/main/SKILL.md",
+    files: [
+      "references/anti-slideshow.md",
+      "references/persian-copy.md",
+      "references/persian-typography.md",
+      "references/sources.md",
+      "references/techniques/01-one-camera.md",
+      "references/techniques/02-one-shape.md",
+      "references/techniques/03-real-ui.md",
+      "references/techniques/04-beat-cut.md",
+      "references/techniques/05-line-boil.md",
+      "references/techniques/06-paper-cutout.md",
+      "references/techniques/07-nuqta-dots.md",
+      "references/techniques/08-kashida.md",
+      "references/workflow.md",
+    ],
+    name: "persian-motion-director",
+    topics: ["motion", "typography", "video"],
+    description:
+      "Direct motion design with correct Persian and Farsi typography for launch films, explainers, and title sequences.",
+  },
+  {
+    slug: "unparalleled-ui",
+    user: "Phantom-Con-Artist",
+    repo: "unparalleled-skillset",
+    rawUrl:
+      "https://raw.githubusercontent.com/Phantom-Con-Artist/unparalleled-skillset/main/.agents/skills/unparalleled-ui/SKILL.md",
+    githubUrl:
+      "https://github.com/Phantom-Con-Artist/unparalleled-skillset/blob/main/.agents/skills/unparalleled-ui/SKILL.md",
+    files: [
+      "references/anti-slop-invariants.md",
+      "references/asset-direction.md",
+      "references/bespoke-icons.md",
+      "references/brief-vocabulary.md",
+      "references/craft-foundation.md",
+      "references/data-density-tables.md",
+      "references/data-visualization.md",
+      "references/design-collaboration.md",
+      "references/design-md.md",
+      "references/execution-contract.md",
+      "references/framework-selection.md",
+      "references/generic-tells.md",
+      "references/human-writing.md",
+      "references/image-generation-direction.md",
+      "references/intelligence/README.md",
+      "references/intelligence/accessibility.md",
+      "references/intelligence/brand-personality.md",
+      "references/intelligence/color.md",
+      "references/intelligence/components.md",
+      "references/intelligence/conversion.md",
+      "references/intelligence/motion.md",
+      "references/intelligence/negative-space.md",
+      "references/intelligence/responsive.md",
+      "references/intelligence/sources.md",
+      "references/intelligence/spatial-layout.md",
+      "references/intelligence/typography.md",
+      "references/intelligence/ux-information-architecture.md",
+      "references/intelligence/visual-assets.md",
+      "references/interaction-choreography.md",
+      "references/pipeline-2d.md",
+      "references/pipeline-3d.md",
+      "references/pipeline-motion-graphics.md",
+      "references/premium-workflows.md",
+      "references/product-md.md",
+      "references/prompt-intake-handoff.md",
+      "references/prompt-research-guidelines.md",
+      "references/quality-review.md",
+      "references/reference-intentions.md",
+      "references/rendered-review.md",
+      "references/source-methods.md",
+      "references/studio-requests.md",
+      "references/visual-review-loop.md",
+      "templates/client-report.template.md",
+      "templates/design.template.md",
+      "templates/execution-checkpoint.template.md",
+      "templates/product.template.md",
+      "workflows/audit-ui-accessibility.md",
+      "workflows/scaffold-app-screen.md",
+    ],
+    name: "unparalleled-ui",
+    topics: ["visual", "interaction", "systems"],
+    description:
+      "Design, build, and audit application interfaces such as dashboards, tables, forms, and settings.",
+  },
+  {
+    slug: "unparalleled-website",
+    user: "Phantom-Con-Artist",
+    repo: "unparalleled-skillset",
+    rawUrl:
+      "https://raw.githubusercontent.com/Phantom-Con-Artist/unparalleled-skillset/main/.agents/skills/unparalleled-website/SKILL.md",
+    githubUrl:
+      "https://github.com/Phantom-Con-Artist/unparalleled-skillset/blob/main/.agents/skills/unparalleled-website/SKILL.md",
+    files: [
+      "references/anti-slop-invariants.md",
+      "references/asset-direction.md",
+      "references/bespoke-icons.md",
+      "references/blending-2d-3d.md",
+      "references/brief-vocabulary.md",
+      "references/cinematic-direction.md",
+      "references/craft-foundation.md",
+      "references/design-collaboration.md",
+      "references/design-md.md",
+      "references/execution-contract.md",
+      "references/experience-engineering.md",
+      "references/experimental-direction.md",
+      "references/framework-selection.md",
+      "references/generic-tells.md",
+      "references/human-writing.md",
+      "references/image-generation-direction.md",
+      "references/intelligence/README.md",
+      "references/intelligence/accessibility.md",
+      "references/intelligence/brand-personality.md",
+      "references/intelligence/color.md",
+      "references/intelligence/components.md",
+      "references/intelligence/conversion.md",
+      "references/intelligence/motion.md",
+      "references/intelligence/negative-space.md",
+      "references/intelligence/responsive.md",
+      "references/intelligence/sources.md",
+      "references/intelligence/spatial-layout.md",
+      "references/intelligence/typography.md",
+      "references/intelligence/ux-information-architecture.md",
+      "references/intelligence/visual-assets.md",
+      "references/narrative-structure.md",
+      "references/pipeline-2d.md",
+      "references/pipeline-3d.md",
+      "references/pipeline-motion-graphics.md",
+      "references/product-md.md",
+      "references/prompt-intake-handoff.md",
+      "references/prompt-research-guidelines.md",
+      "references/reference-intentions.md",
+      "references/rendered-review.md",
+      "references/source-methods.md",
+      "references/studio-requests.md",
+      "references/subagent-review-rubric.md",
+      "references/visual-review-loop.md",
+      "references/website-3d-references.md",
+      "templates/client-report.template.md",
+      "templates/design.template.md",
+      "templates/execution-checkpoint.template.md",
+      "templates/product.template.md",
+      "workflows/art-direction-audit.md",
+      "workflows/landing-page-run.md",
+    ],
+    name: "unparalleled-website",
+    topics: ["visual", "motion", "frontend"],
+    description:
+      "Design, build, and audit public websites, landing pages, and immersive product stories.",
+  },
+  {
+    slug: "unparalleled-motion-design",
+    user: "Phantom-Con-Artist",
+    repo: "unparalleled-motion-design",
+    rawUrl:
+      "https://raw.githubusercontent.com/Phantom-Con-Artist/unparalleled-motion-design/main/SKILL.md",
+    githubUrl:
+      "https://github.com/Phantom-Con-Artist/unparalleled-motion-design/blob/main/SKILL.md",
+    files: [
+      "references/bans.md",
+      "references/beat-sync.md",
+      "references/brand-kit.md",
+      "references/cinematography.md",
+      "references/color.md",
+      "references/composition.md",
+      "references/craft-devices.md",
+      "references/direction.md",
+      "references/editing.md",
+      "references/floor.md",
+      "references/footage.md",
+      "references/grade.md",
+      "references/kinetic-type.md",
+      "references/light.md",
+      "references/lighting-setups.md",
+      "references/logo-and-pattern.md",
+      "references/look-development.md",
+      "references/motion-physics.md",
+      "references/motion-tokens.md",
+      "references/negative-space.md",
+      "references/reference-study.md",
+      "references/shots-and-time.md",
+      "references/showreel.md",
+      "references/sound.md",
+      "references/storyboard.md",
+      "references/transitions.md",
+      "references/voice.md",
+    ],
+    name: "unparalleled-motion-design",
+    topics: ["motion", "video", "visual"],
+    description:
+      "Plan, storyboard, and verify motion graphics, kinetic type, and edited video.",
+  },
+  {
+    slug: "motion-library",
+    user: "ronkenx9",
+    repo: "motion-library-skill",
+    rawUrl:
+      "https://raw.githubusercontent.com/ronkenx9/motion-library-skill/main/motion-library/SKILL.md",
+    githubUrl:
+      "https://github.com/ronkenx9/motion-library-skill/blob/main/motion-library/SKILL.md",
+    files: [
+      "brand/BRAND.md",
+      "references/breakdown-template.md",
+      "references/preflight-checklist.md",
+      "references/premium-sound.md",
+      "references/principles.md",
+      "references/reference-to-film.md",
+      "references/sound-from-references.md",
+      "references/technique-families.md",
+    ],
+    name: "motion-library",
+    topics: ["motion", "visual", "craft"],
+    description:
+      "Study motion references shot by shot and grow a library of motion-design techniques.",
+  },
+  {
+    slug: "launch-storyboard",
+    user: "ronkenx9",
+    repo: "motion-library-skill",
+    rawUrl:
+      "https://raw.githubusercontent.com/ronkenx9/motion-library-skill/main/launch-storyboard/SKILL.md",
+    githubUrl:
+      "https://github.com/ronkenx9/motion-library-skill/blob/main/launch-storyboard/SKILL.md",
+    name: "launch-storyboard",
+    topics: ["video", "motion", "visual"],
+    description:
+      "Storyboard a product launch video with a hook, structure, and shots a web designer can build.",
+  },
+  {
+    slug: "threejs-scene",
+    user: "Moh4696",
+    repo: "open-3d-skills",
+    rawUrl:
+      "https://raw.githubusercontent.com/Moh4696/open-3d-skills/main/skills/threejs-scene/SKILL.md",
+    githubUrl:
+      "https://github.com/Moh4696/open-3d-skills/blob/main/skills/threejs-scene/SKILL.md",
+    files: [
+      "references/geometry.md",
+      "references/lighting.md",
+      "references/performance.md",
+      "references/shaders.md",
+    ],
+    name: "threejs-scene",
+    topics: ["3d", "frontend", "visual"],
+    description:
+      "Build real-time 3D websites in three.js from procedural geometry, lighting, and camera work.",
+  },
+  {
+    slug: "scroll-film",
+    user: "Moh4696",
+    repo: "open-3d-skills",
+    rawUrl:
+      "https://raw.githubusercontent.com/Moh4696/open-3d-skills/main/skills/scroll-film/SKILL.md",
+    githubUrl:
+      "https://github.com/Moh4696/open-3d-skills/blob/main/skills/scroll-film/SKILL.md",
+    name: "scroll-film",
+    topics: ["3d", "motion", "visual"],
+    description:
+      "Build scroll-scrubbed film sections that play a camera move or product shot one frame at a time.",
+  },
+  {
+    slug: "site-check",
+    user: "Moh4696",
+    repo: "open-3d-skills",
+    rawUrl:
+      "https://raw.githubusercontent.com/Moh4696/open-3d-skills/main/skills/site-check/SKILL.md",
+    githubUrl:
+      "https://github.com/Moh4696/open-3d-skills/blob/main/skills/site-check/SKILL.md",
+    name: "site-check",
+    topics: ["3d", "frontend", "testing"],
+    description:
+      "Verify a 3D or animated page in a browser across views, light states, and scroll positions.",
+  },
+  {
+    slug: "exploded-view",
+    user: "Moh4696",
+    repo: "open-3d-skills",
+    rawUrl:
+      "https://raw.githubusercontent.com/Moh4696/open-3d-skills/main/skills/exploded-view/SKILL.md",
+    githubUrl:
+      "https://github.com/Moh4696/open-3d-skills/blob/main/skills/exploded-view/SKILL.md",
+    name: "exploded-view",
+    topics: ["3d", "interaction", "visual"],
+    description:
+      "Build interactive 3D explainers with an exploded view, x-ray shells, and section cuts.",
+  },
+  {
+    slug: "motion-assets",
+    user: "Moh4696",
+    repo: "open-3d-skills",
+    rawUrl:
+      "https://raw.githubusercontent.com/Moh4696/open-3d-skills/main/skills/motion-assets/SKILL.md",
+    githubUrl:
+      "https://github.com/Moh4696/open-3d-skills/blob/main/skills/motion-assets/SKILL.md",
+    name: "motion-assets",
+    topics: ["visual", "motion", "video"],
+    description:
+      "Plan the images and clips an animated website needs before generating them.",
+  },
+  {
+    slug: "render-reel",
+    user: "Moh4696",
+    repo: "open-3d-skills",
+    rawUrl:
+      "https://raw.githubusercontent.com/Moh4696/open-3d-skills/main/skills/render-reel/SKILL.md",
+    githubUrl:
+      "https://github.com/Moh4696/open-3d-skills/blob/main/skills/render-reel/SKILL.md",
+    files: [
+      "references/looks.md",
+      "references/reading-a-reference.md",
+    ],
+    name: "render-reel",
+    topics: ["3d", "video", "visual"],
+    description:
+      "Make short three.js product reels that move through render looks.",
+  },
+  {
+    slug: "frame-capture",
+    user: "Moh4696",
+    repo: "open-3d-skills",
+    rawUrl:
+      "https://raw.githubusercontent.com/Moh4696/open-3d-skills/main/skills/frame-capture/SKILL.md",
+    githubUrl:
+      "https://github.com/Moh4696/open-3d-skills/blob/main/skills/frame-capture/SKILL.md",
+    name: "frame-capture",
+    topics: ["video", "motion", "frontend"],
+    description:
+      "Record a web page animation to a smooth video by stepping it on a virtual clock.",
+  },
+  {
+    slug: "cursor-rig",
+    user: "Moh4696",
+    repo: "open-3d-skills",
+    rawUrl:
+      "https://raw.githubusercontent.com/Moh4696/open-3d-skills/main/skills/cursor-rig/SKILL.md",
+    githubUrl:
+      "https://github.com/Moh4696/open-3d-skills/blob/main/skills/cursor-rig/SKILL.md",
+    name: "cursor-rig",
+    topics: ["interaction", "visual", "motion"],
+    description:
+      "Make an illustrated character follow the cursor without a 3D model.",
+  },
+  {
+    slug: "alpha-cutout",
+    user: "Moh4696",
+    repo: "open-3d-skills",
+    rawUrl:
+      "https://raw.githubusercontent.com/Moh4696/open-3d-skills/main/skills/alpha-cutout/SKILL.md",
+    githubUrl:
+      "https://github.com/Moh4696/open-3d-skills/blob/main/skills/alpha-cutout/SKILL.md",
+    name: "alpha-cutout",
+    topics: ["video", "visual", "frontend"],
+    description:
+      "Turn a clip shot on a chroma plate into a transparent, web-ready animation.",
+  },
+  {
+    slug: "craft",
+    user: "diego3g",
+    repo: "craft",
+    rawUrl:
+      "https://raw.githubusercontent.com/diego3g/craft/main/skills/craft/SKILL.md",
+    githubUrl:
+      "https://github.com/diego3g/craft/blob/main/skills/craft/SKILL.md",
+    files: [
+      "references/adapters/figma.md",
+      "references/adapters/html.md",
+      "references/adapters/paper.md",
+      "references/adapters/pen.md",
+      "references/adapters/penpot.md",
+    ],
+    name: "craft",
+    topics: ["visual", "craft", "frontend"],
+    description:
+      "Design or redesign pages, screens, flows, and UI elements.",
+  },
+  {
+    slug: "craft-critique",
+    user: "diego3g",
+    repo: "craft",
+    rawUrl:
+      "https://raw.githubusercontent.com/diego3g/craft/main/skills/craft-critique/SKILL.md",
+    githubUrl:
+      "https://github.com/diego3g/craft/blob/main/skills/craft-critique/SKILL.md",
+    files: [
+      "references/adapters/figma.md",
+      "references/adapters/html.md",
+      "references/adapters/paper.md",
+      "references/adapters/pen.md",
+      "references/adapters/penpot.md",
+      "references/rules.md",
+    ],
+    name: "craft-critique",
+    topics: ["craft", "visual", "taste"],
+    description:
+      "Critique a screen that feels off, busy, or unfinished, then refine it.",
+  },
+  {
+    slug: "craft-explore",
+    user: "diego3g",
+    repo: "craft",
+    rawUrl:
+      "https://raw.githubusercontent.com/diego3g/craft/main/skills/craft-explore/SKILL.md",
+    githubUrl:
+      "https://github.com/diego3g/craft/blob/main/skills/craft-explore/SKILL.md",
+    files: [
+      "references/adapters/figma.md",
+      "references/adapters/html.md",
+      "references/adapters/paper.md",
+      "references/adapters/pen.md",
+      "references/adapters/penpot.md",
+      "references/comparison-board.md",
+      "references/divergence-axes.md",
+    ],
+    name: "craft-explore",
+    topics: ["visual", "craft", "taste"],
+    description:
+      "Explore distinct directions for a screen, flow, or element before committing.",
+  },
+  {
+    slug: "craft-setup",
+    user: "diego3g",
+    repo: "craft",
+    rawUrl:
+      "https://raw.githubusercontent.com/diego3g/craft/main/skills/craft-setup/SKILL.md",
+    githubUrl:
+      "https://github.com/diego3g/craft/blob/main/skills/craft-setup/SKILL.md",
+    files: [
+      "references/adapters/figma.md",
+      "references/adapters/html.md",
+      "references/adapters/paper.md",
+      "references/adapters/pen.md",
+      "references/adapters/penpot.md",
+      "references/design-md-template.md",
+      "references/interview.md",
+    ],
+    name: "craft-setup",
+    topics: ["systems", "visual", "craft"],
+    description:
+      "Set up a DESIGN.md and design direction before the first screen is designed.",
+  },
+  {
+    slug: "craft-states",
+    user: "diego3g",
+    repo: "craft",
+    rawUrl:
+      "https://raw.githubusercontent.com/diego3g/craft/main/skills/craft-states/SKILL.md",
+    githubUrl:
+      "https://github.com/diego3g/craft/blob/main/skills/craft-states/SKILL.md",
+    files: [
+      "references/adapters/figma.md",
+      "references/adapters/html.md",
+      "references/adapters/paper.md",
+      "references/adapters/pen.md",
+      "references/adapters/penpot.md",
+      "references/naming-and-sheets.md",
+      "references/state-catalog.md",
+    ],
+    name: "craft-states",
+    topics: ["interaction", "systems", "craft"],
+    description:
+      "Cover missing interface states before a screen is handed to code.",
+  },
+  {
+    slug: "craft-sync",
+    user: "diego3g",
+    repo: "craft",
+    rawUrl:
+      "https://raw.githubusercontent.com/diego3g/craft/main/skills/craft-sync/SKILL.md",
+    githubUrl:
+      "https://github.com/diego3g/craft/blob/main/skills/craft-sync/SKILL.md",
+    files: [
+      "references/adapters/figma.md",
+      "references/adapters/html.md",
+      "references/adapters/paper.md",
+      "references/adapters/pen.md",
+      "references/adapters/penpot.md",
+      "references/detect.md",
+      "references/export-diff.md",
+      "references/inventory.md",
+    ],
+    name: "craft-sync",
+    topics: ["systems", "frontend", "craft"],
+    description:
+      "Bring a design system that already lives in code into the design workflow.",
+  },
+  {
+    slug: "craft-system",
+    user: "diego3g",
+    repo: "craft",
+    rawUrl:
+      "https://raw.githubusercontent.com/diego3g/craft/main/skills/craft-system/SKILL.md",
+    githubUrl:
+      "https://github.com/diego3g/craft/blob/main/skills/craft-system/SKILL.md",
+    files: [
+      "references/adapters/figma.md",
+      "references/adapters/html.md",
+      "references/adapters/paper.md",
+      "references/adapters/pen.md",
+      "references/adapters/penpot.md",
+      "references/audit-checklist.md",
+      "references/component-anatomy.md",
+      "references/token-roles.md",
+    ],
+    name: "craft-system",
+    topics: ["systems", "visual", "craft"],
+    description:
+      "Start or audit a design system, style guide, or token set.",
+  },
+  {
+    slug: "charles-unslop",
+    user: "LemonFace0309",
+    repo: "charles-skills",
+    rawUrl:
+      "https://raw.githubusercontent.com/LemonFace0309/charles-skills/main/skills/design/charles-unslop/SKILL.md",
+    githubUrl:
+      "https://github.com/LemonFace0309/charles-skills/blob/main/skills/design/charles-unslop/SKILL.md",
+    files: [
+      "references/effects.md",
+      "references/rtl.md",
+      "references/signs.md",
+      "references/tokens.md",
+      "references/visuals.md",
+    ],
+    name: "charles-unslop",
+    topics: ["taste", "visual", "craft"],
+    description:
+      "Turn AI-looking UI into a designed interface with a point of view.",
+  },
+  {
+    slug: "charles-polish",
+    user: "LemonFace0309",
+    repo: "charles-skills",
+    rawUrl:
+      "https://raw.githubusercontent.com/LemonFace0309/charles-skills/main/skills/design/charles-polish/SKILL.md",
+    githubUrl:
+      "https://github.com/LemonFace0309/charles-skills/blob/main/skills/design/charles-polish/SKILL.md",
+    files: [
+      "references/critique.md",
+      "references/storyboard.md",
+    ],
+    name: "charles-polish",
+    topics: ["craft", "visual", "interaction"],
+    description:
+      "Take a working interface from fine to finished by fixing states, spacing, type, and contrast.",
+  },
+  {
+    slug: "charles-design-principles",
+    user: "LemonFace0309",
+    repo: "charles-skills",
+    rawUrl:
+      "https://raw.githubusercontent.com/LemonFace0309/charles-skills/main/skills/design/charles-design-principles/SKILL.md",
+    githubUrl:
+      "https://github.com/LemonFace0309/charles-skills/blob/main/skills/design/charles-design-principles/SKILL.md",
+    files: [
+      "references/color.md",
+      "references/layers.md",
+      "references/layout.md",
+      "references/motion.md",
+      "references/process.md",
+      "references/states.md",
+      "references/style.md",
+      "references/type.md",
+    ],
+    name: "charles-design-principles",
+    topics: ["visual", "craft", "systems"],
+    description:
+      "Build and critique UI with alignment, optical spacing, OKLCH color, and type roles.",
+  },
+  {
+    slug: "charles-ux-animation",
+    user: "LemonFace0309",
+    repo: "charles-skills",
+    rawUrl:
+      "https://raw.githubusercontent.com/LemonFace0309/charles-skills/main/skills/design/charles-ux-animation/SKILL.md",
+    githubUrl:
+      "https://github.com/LemonFace0309/charles-skills/blob/main/skills/design/charles-ux-animation/SKILL.md",
+    files: [
+      "references/recipes.md",
+      "references/techniques.md",
+    ],
+    name: "charles-ux-animation",
+    topics: ["motion", "interaction", "craft"],
+    description:
+      "Decide how an interface moves, including easing, timing, springs, and stagger.",
+  },
+  {
+    slug: "charles-color-analysis",
+    user: "LemonFace0309",
+    repo: "charles-skills",
+    rawUrl:
+      "https://raw.githubusercontent.com/LemonFace0309/charles-skills/main/skills/design/charles-color-analysis/SKILL.md",
+    githubUrl:
+      "https://github.com/LemonFace0309/charles-skills/blob/main/skills/design/charles-color-analysis/SKILL.md",
+    files: [
+      "references/principles.md",
+    ],
+    name: "charles-color-analysis",
+    topics: ["color", "visual", "craft"],
+    description:
+      "Critique the color of a graphic, page, app, or palette with measurements.",
+  },
+  {
+    slug: "charles-extract-aesthetic",
+    user: "LemonFace0309",
+    repo: "charles-skills",
+    rawUrl:
+      "https://raw.githubusercontent.com/LemonFace0309/charles-skills/main/skills/design/charles-extract-aesthetic/SKILL.md",
+    githubUrl:
+      "https://github.com/LemonFace0309/charles-skills/blob/main/skills/design/charles-extract-aesthetic/SKILL.md",
+    files: [
+      "kit/README.md",
+      "references/blind-rounds.md",
+      "references/effects.md",
+      "references/looking.md",
+      "references/looks.md",
+      "references/write-up.md",
+    ],
+    name: "charles-extract-aesthetic",
+    topics: ["taste", "visual", "craft"],
+    description:
+      "Extract the visual aesthetic of real examples so the look can be recreated.",
+  },
+  {
+    slug: "charles-find-references",
+    user: "LemonFace0309",
+    repo: "charles-skills",
+    rawUrl:
+      "https://raw.githubusercontent.com/LemonFace0309/charles-skills/main/skills/design/charles-find-references/SKILL.md",
+    githubUrl:
+      "https://github.com/LemonFace0309/charles-skills/blob/main/skills/design/charles-find-references/SKILL.md",
+    files: [
+      "references/sources.md",
+    ],
+    name: "charles-find-references",
+    topics: ["taste", "visual", "craft"],
+    description:
+      "Find real, human-made references for an aesthetic described in words or photos.",
+  },
+  {
+    slug: "charles-create-graphics",
+    user: "LemonFace0309",
+    repo: "charles-skills",
+    rawUrl:
+      "https://raw.githubusercontent.com/LemonFace0309/charles-skills/main/skills/design/charles-create-graphics/SKILL.md",
+    githubUrl:
+      "https://github.com/LemonFace0309/charles-skills/blob/main/skills/design/charles-create-graphics/SKILL.md",
+    files: [
+      "kit/README.md",
+      "kit/fusion/README.md",
+      "references/american-dynamism.md",
+      "references/bitmap-editorial-pictures.md",
+      "references/bitmap-editorial.md",
+      "references/botanical-pictures.md",
+      "references/botanical-poster.md",
+      "references/botanical.md",
+      "references/construction-grid-pictures.md",
+      "references/construction-grid.md",
+      "references/editorial-blocks-pictures.md",
+      "references/editorial-blocks.md",
+      "references/experimental-poster-pictures.md",
+      "references/experimental-poster.md",
+      "references/finishes.md",
+      "references/fragment-photography-pictures.md",
+      "references/fragment-photography.md",
+      "references/fusion-looks.md",
+      "references/fusion.md",
+      "references/generated-pictures.md",
+      "references/grain-gradient.md",
+      "references/halftone-poem-pictures.md",
+      "references/halftone-poem.md",
+      "references/hard-tech-pictures.md",
+      "references/hard-tech.md",
+      "references/industrial-tech-pictures.md",
+      "references/industrial-tech.md",
+      "references/japanese-swiss-pictures.md",
+      "references/japanese-swiss.md",
+      "references/line-and-spectrum.md",
+      "references/magazine-cover-pictures.md",
+      "references/magazine-cover.md",
+      "references/neo-swiss-pictures.md",
+      "references/neo-swiss.md",
+      "references/night-glow-pictures.md",
+      "references/night-glow.md",
+      "references/one-hue-anime-pictures.md",
+      "references/one-hue-anime.md",
+      "references/poster.md",
+      "references/second-world-pictures.md",
+      "references/second-world.md",
+      "references/soft-focus-bare-pictures.md",
+      "references/soft-focus-bare.md",
+      "references/soft-focus-pictures.md",
+      "references/soft-focus.md",
+      "references/space-age-pictures.md",
+      "references/space-age.md",
+      "references/spectrum-glow.md",
+      "references/sports-micrographics-pictures.md",
+      "references/sports-micrographics.md",
+      "references/stamp-steps.md",
+      "references/stamp.md",
+      "references/supergraphics.md",
+      "references/tech-spec-pictures.md",
+      "references/tech-spec.md",
+      "references/tells.md",
+      "references/torn-portrait-pictures.md",
+      "references/torn-portrait.md",
+      "references/type-collage-pictures.md",
+      "references/type-collage.md",
+      "references/words-sets-checks.md",
+    ],
+    name: "charles-create-graphics",
+    topics: ["visual", "typography", "craft"],
+    description:
+      "Make posters and stamps with live type in a chosen visual look.",
+  },
+  {
+    slug: "charles-store-screenshots",
+    user: "LemonFace0309",
+    repo: "charles-skills",
+    rawUrl:
+      "https://raw.githubusercontent.com/LemonFace0309/charles-skills/main/skills/design/charles-store-screenshots/SKILL.md",
+    githubUrl:
+      "https://github.com/LemonFace0309/charles-skills/blob/main/skills/design/charles-store-screenshots/SKILL.md",
+    files: [
+      "references/craft.md",
+      "references/swipe.md",
+    ],
+    name: "charles-store-screenshots",
+    topics: ["visual", "craft", "frontend"],
+    description:
+      "Design App Store and Google Play screenshot sets that read as one product.",
+  },
+  {
+    slug: "charles-unreasonable-craft",
+    user: "LemonFace0309",
+    repo: "charles-skills",
+    rawUrl:
+      "https://raw.githubusercontent.com/LemonFace0309/charles-skills/main/skills/design/charles-unreasonable-craft/SKILL.md",
+    githubUrl:
+      "https://github.com/LemonFace0309/charles-skills/blob/main/skills/design/charles-unreasonable-craft/SKILL.md",
+    files: [
+      "references/assets.md",
+      "references/critique.md",
+      "references/motion.md",
+      "references/verification.md",
+    ],
+    name: "charles-unreasonable-craft",
+    topics: ["taste", "visual", "craft"],
+    description:
+      "Design web and app interfaces at an award-level bar, without generic AI styling.",
+  },
+  {
+    slug: "unprompted",
+    user: "mocasus",
+    repo: "unprompted",
+    rawUrl:
+      "https://raw.githubusercontent.com/mocasus/unprompted/main/skills/unprompted/SKILL.md",
+    githubUrl:
+      "https://github.com/mocasus/unprompted/blob/main/skills/unprompted/SKILL.md",
+    files: [
+      "references/layouts-and-microinteractions.md",
+      "references/manifesto-and-banned-patterns.md",
+      "references/typography-and-color-tokens.md",
+    ],
+    name: "unprompted",
+    topics: ["craft", "visual", "accessibility"],
+    description:
+      "Apply a direction and evidence gate before shipping interface work.",
+  },
+  {
+    slug: "unprompted-ui",
+    user: "mocasus",
+    repo: "unprompted",
+    rawUrl:
+      "https://raw.githubusercontent.com/mocasus/unprompted/main/skills/unprompted-ui/SKILL.md",
+    githubUrl:
+      "https://github.com/mocasus/unprompted/blob/main/skills/unprompted-ui/SKILL.md",
+    name: "unprompted-ui",
+    topics: ["visual", "typography", "motion"],
+    description:
+      "Set visual composition, hierarchy, typography, motion, and performance rules for web interfaces.",
+  },
+  {
+    slug: "unprompted-a11y",
+    user: "mocasus",
+    repo: "unprompted",
+    rawUrl:
+      "https://raw.githubusercontent.com/mocasus/unprompted/main/skills/unprompted-a11y/SKILL.md",
+    githubUrl:
+      "https://github.com/mocasus/unprompted/blob/main/skills/unprompted-a11y/SKILL.md",
+    name: "unprompted-a11y",
+    topics: ["accessibility", "interaction", "frontend"],
+    description:
+      "Check contrast, keyboard navigation, focus, landmarks, and form labeling against WCAG 2.2.",
+  },
+  {
+    slug: "unprompted-mobile",
+    user: "mocasus",
+    repo: "unprompted",
+    rawUrl:
+      "https://raw.githubusercontent.com/mocasus/unprompted/main/skills/unprompted-mobile/SKILL.md",
+    githubUrl:
+      "https://github.com/mocasus/unprompted/blob/main/skills/unprompted-mobile/SKILL.md",
+    name: "unprompted-mobile",
+    topics: ["frontend", "interaction", "visual"],
+    description:
+      "Reflow interfaces for small screens, including breakpoints, touch targets, and overflow.",
+  },
+  {
+    slug: "unprompted-direction",
+    user: "mocasus",
+    repo: "unprompted",
+    rawUrl:
+      "https://raw.githubusercontent.com/mocasus/unprompted/main/skills/unprompted-direction/SKILL.md",
+    githubUrl:
+      "https://github.com/mocasus/unprompted/blob/main/skills/unprompted-direction/SKILL.md",
+    name: "unprompted-direction",
+    topics: ["systems", "visual", "craft"],
+    description:
+      "Create or validate a DESIGN.md and semantic tokens so UI work has a grounded direction.",
+  },
+  {
+    slug: "unprompted-copywriting",
+    user: "mocasus",
+    repo: "unprompted",
+    rawUrl:
+      "https://raw.githubusercontent.com/mocasus/unprompted/main/skills/unprompted-copywriting/SKILL.md",
+    githubUrl:
+      "https://github.com/mocasus/unprompted/blob/main/skills/unprompted-copywriting/SKILL.md",
+    name: "unprompted-copywriting",
+    topics: ["craft", "visual", "frontend"],
+    description:
+      "Write direct interface copy, headlines, and microcopy without generic AI phrasing.",
+  },
+  {
+    slug: "design-engineering",
+    user: "AgentsORG",
+    repo: "design-engineering",
+    rawUrl:
+      "https://raw.githubusercontent.com/AgentsORG/design-engineering/main/skills/design-engineering/SKILL.md",
+    githubUrl:
+      "https://github.com/AgentsORG/design-engineering/blob/main/skills/design-engineering/SKILL.md",
+    files: [
+      "references/anti-patterns/MOC-anti-patterns.md",
+      "references/anti-patterns/ai-default-tells.md",
+      "references/anti-patterns/code-tells.md",
+      "references/anti-patterns/content-authenticity.md",
+      "references/anti-patterns/copy-tells.md",
+      "references/anti-patterns/leftovers-and-leaks.md",
+      "references/anti-patterns/screenshot-critique.md",
+      "references/anti-patterns/unslop-pass.md",
+      "references/commands/MOC-commands.md",
+      "references/commands/cmd-a11y.md",
+      "references/commands/cmd-break.md",
+      "references/commands/cmd-council.md",
+      "references/commands/cmd-film.md",
+      "references/commands/cmd-grade.md",
+      "references/commands/cmd-mobile.md",
+      "references/commands/cmd-motion.md",
+      "references/commands/cmd-polish.md",
+      "references/commands/cmd-review.md",
+      "references/commands/cmd-ship.md",
+      "references/commands/cmd-small.md",
+      "references/commands/cmd-sound.md",
+      "references/commands/cmd-stage.md",
+      "references/commands/cmd-svg.md",
+      "references/commands/cmd-tells.md",
+      "references/commands/cmd-tokens.md",
+      "references/components/MOC-components.md",
+      "references/components/accessibility-baseline.md",
+      "references/components/agent-ready-interfaces.md",
+      "references/components/agent-trace-states.md",
+      "references/components/avatar-systems.md",
+      "references/components/cards-design.md",
+      "references/components/component-api-design.md",
+      "references/components/component-behavior-spec.md",
+      "references/components/component-confusables.md",
+      "references/components/copy-voice.md",
+      "references/components/dashboard-tells.md",
+      "references/components/destructive-actions.md",
+      "references/components/drawing-toolbar.md",
+      "references/components/empty-loading-states.md",
+      "references/components/forms-behavior.md",
+      "references/components/forms-validation.md",
+      "references/components/hover-states-subtle.md",
+      "references/components/icon-systems.md",
+      "references/components/interaction-personality.md",
+      "references/components/keyboard-patterns.md",
+      "references/components/measured-skeletons.md",
+      "references/components/optimistic-updates.md",
+      "references/components/presence-signals.md",
+      "references/components/press-and-pending-states.md",
+      "references/components/reorder-insertion-cue.md",
+      "references/components/screen-reader-announcements.md",
+      "references/components/sonner-api-surface.md",
+      "references/components/sonner-usage.md",
+      "references/components/streaming-chat-scroll.md",
+      "references/components/strings-and-locale.md",
+      "references/components/touch-and-focus.md",
+      "references/components/ui-polish-pass.md",
+      "references/components/wcag-thresholds.md",
+      "references/diagram/MOC-diagram.md",
+      "references/diagram/diagram-craft.md",
+      "references/diagram/diagram-decision.md",
+      "references/diagram/diagram-design-reconciliation.md",
+      "references/diagram/tldraw-canvas.md",
+      "references/faux-ui/MOC-faux-ui.md",
+      "references/faux-ui/bento-grids.md",
+      "references/faux-ui/demo-cursor-and-touch.md",
+      "references/faux-ui/demo-rehearsal.md",
+      "references/faux-ui/demo-story-and-loops.md",
+      "references/faux-ui/faux-ui-restraint.md",
+      "references/faux-ui/product-shot-framing.md",
+      "references/faux-ui/stageshow-reconciliation.md",
+      "references/launch-video/MOC-launch-video.md",
+      "references/launch-video/cinetic-reconciliation.md",
+      "references/launch-video/film-as-function-of-time.md",
+      "references/launch-video/hyperframes-reconciliation.md",
+      "references/launch-video/launch-video-cuts.md",
+      "references/launch-video/launch-video-formats.md",
+      "references/launch-video/launch-video-motion.md",
+      "references/launch-video/launch-video-registers.md",
+      "references/launch-video/launch-video-review.md",
+      "references/launch-video/launch-video-seams.md",
+      "references/launch-video/launch-video-structure.md",
+      "references/launch-video/launch-video-type.md",
+      "references/launch-video/launch-video-ui-demo.md",
+      "references/launch-video/scenario-kinetic-reconciliation.md",
+      "references/layout/MOC-layout.md",
+      "references/layout/grouping-by-space.md",
+      "references/layout/growth-and-overflow.md",
+      "references/layout/information-architecture.md",
+      "references/layout/logical-properties-rtl.md",
+      "references/layout/marketing-surface-rules.md",
+      "references/layout/mobile-platform-layer.md",
+      "references/layout/page-frame.md",
+      "references/layout/scroll-anchoring.md",
+      "references/layout/share-and-crawl-metadata.md",
+      "references/layout/sticky-and-scroll-tells.md",
+      "references/layout/url-as-state.md",
+      "references/layout/viewport-custom-design.md",
+      "references/meta/agentation-workflow.md",
+      "references/meta/astryx-reconciliation.md",
+      "references/meta/build-a-tool.md",
+      "references/meta/change-scoped-review.md",
+      "references/meta/cross-model-testing.md",
+      "references/meta/design-benchmarks.md",
+      "references/meta/design-moves.md",
+      "references/meta/design-system-docs.md",
+      "references/meta/design-vocabulary.md",
+      "references/meta/directing-agents.md",
+      "references/meta/disambiguation.md",
+      "references/meta/gotchas.md",
+      "references/meta/grading-rubric.md",
+      "references/meta/interfaces-reconciliation.md",
+      "references/meta/pov.md",
+      "references/meta/production-baseline.md",
+      "references/meta/prototype-picker.md",
+      "references/meta/reading-others-interfaces.md",
+      "references/meta/review-checklist.md",
+      "references/meta/review-format.md",
+      "references/meta/routing-table.md",
+      "references/meta/shadcn-reconciliation.md",
+      "references/meta/ship-check.md",
+      "references/meta/skill-docs-pages.md",
+      "references/meta/skill-router.md",
+      "references/meta/skill-writing-rules.md",
+      "references/meta/stacking-chains.md",
+      "references/meta/stress-scenarios.md",
+      "references/meta/taste-capture.md",
+      "references/meta/ui-sdk-reconciliation.md",
+      "references/meta/upstream-skill-lifecycle.md",
+      "references/meta/using-design-file.md",
+      "references/meta/using-design-md.md",
+      "references/meta/vibe-to-generator.md",
+      "references/meta/worst-case-values.md",
+      "references/motion/MOC-motion.md",
+      "references/motion/animated-hit-testing.md",
+      "references/motion/animation-decision-framework.md",
+      "references/motion/animation-removal-hazards.md",
+      "references/motion/animations-dev-curriculum.md",
+      "references/motion/clip-path-tricks.md",
+      "references/motion/compose-subtract-asymmetry.md",
+      "references/motion/cross-blur-transitions.md",
+      "references/motion/css-conventions.md",
+      "references/motion/debugging-animations.md",
+      "references/motion/distance-falloff-propagation.md",
+      "references/motion/duration-table.md",
+      "references/motion/easing-curves.md",
+      "references/motion/expo-navigation-motion.md",
+      "references/motion/expo-tool-ladder.md",
+      "references/motion/fly-not-teleport.md",
+      "references/motion/frame-rate-independence.md",
+      "references/motion/gesture-momentum.md",
+      "references/motion/gesture-phases.md",
+      "references/motion/hover-default-imperative.md",
+      "references/motion/hover-intent-timing.md",
+      "references/motion/lerp-breathing.md",
+      "references/motion/momentum-projection.md",
+      "references/motion/morphing-icons.md",
+      "references/motion/motion-choreography.md",
+      "references/motion/multi-segment-shake.md",
+      "references/motion/never-scale-from-zero.md",
+      "references/motion/performance-discipline.md",
+      "references/motion/prefers-reduced-motion.md",
+      "references/motion/react-native-motion.md",
+      "references/motion/reduced-motion-by-pointer.md",
+      "references/motion/responsive-feedback.md",
+      "references/motion/shared-letter-morph.md",
+      "references/motion/sonner-principles.md",
+      "references/motion/spring-animations.md",
+      "references/motion/stagger-choreography.md",
+      "references/motion/text-morph-engine.md",
+      "references/motion/transform-mastery.md",
+      "references/motion/transform-opacity-only.md",
+      "references/motion/tray-rules.md",
+      "references/philosophy/MOC-philosophy.md",
+      "references/philosophy/apple-design-principles.md",
+      "references/philosophy/articulate-precisely.md",
+      "references/philosophy/beauty-is-leverage.md",
+      "references/philosophy/data-is-content.md",
+      "references/philosophy/delight-impact-curve.md",
+      "references/philosophy/dependency-discipline.md",
+      "references/philosophy/feeling-right.md",
+      "references/philosophy/library-picks.md",
+      "references/philosophy/marketing-vs-product-ui.md",
+      "references/philosophy/pointing-beats-describing.md",
+      "references/philosophy/states-are-the-work.md",
+      "references/philosophy/taste-is-trained.md",
+      "references/philosophy/unseen-details-compound.md",
+      "references/sound/MOC-sound.md",
+      "references/sound/designed-sfx-anatomy.md",
+      "references/sound/earshot-reconciliation.md",
+      "references/sound/haptic-feedback.md",
+      "references/sound/launch-video-music.md",
+      "references/sound/launch-video-sound.md",
+      "references/sound/sound-decision-framework.md",
+      "references/sound/sound-from-motion.md",
+      "references/sound/sound-generation-elevenlabs.md",
+      "references/sound/sound-generation-open-source.md",
+      "references/sound/sound-licensing.md",
+      "references/sound/sound-motion-sync.md",
+      "references/sound/sound-palette.md",
+      "references/sound/sound-playback-web.md",
+      "references/sound/sound-spec.md",
+      "references/sound/web-haptics-reconciliation.md",
+      "references/surface/MOC-surface.md",
+      "references/surface/border-radius.md",
+      "references/surface/color-monochromatic.md",
+      "references/surface/color-scales-oklch.md",
+      "references/surface/color-token-tiers.md",
+      "references/surface/contrast-and-color-scheme.md",
+      "references/surface/dark-mode.md",
+      "references/surface/depth-and-nesting.md",
+      "references/surface/gradient-interpolation.md",
+      "references/surface/oklch-gamut-and-migration.md",
+      "references/surface/overlay-dismissal-stack.md",
+      "references/surface/palette-step-roles.md",
+      "references/surface/shadows-whisper.md",
+      "references/surface/translucent-materials.md",
+      "references/surface/visual-imperfection.md",
+      "references/surface/z-index-strategy.md",
+      "references/svg/MOC-svg.md",
+      "references/svg/fun-isometric-reconciliation.md",
+      "references/svg/isometric-stickers.md",
+      "references/svg/svg-animation.md",
+      "references/svg/svg-creation.md",
+      "references/svg/svg-path-morphing.md",
+      "references/svg/video-to-vector-pipeline.md",
+      "references/typography/MOC-typography.md",
+      "references/typography/line-behavior.md",
+      "references/typography/line-length-tracking.md",
+      "references/typography/mobile-type-pin.md",
+      "references/typography/opentype-features-and-axes.md",
+      "references/typography/type-scale-and-rhythm.md",
+      "references/typography/typography-humanity.md",
+    ],
+    name: "design-engineering",
+    topics: ["craft", "visual", "motion", "interaction"],
+    description:
+      "Review and improve interface craft across motion, typography, color, layout, accessibility, sound, and AI-default tells.",
+  },
 ];
 
 const buildInitialPathSlug = (entry: RegistrySourceSkill) => {
