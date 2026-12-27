@@ -54,6 +54,7 @@ describe("registerWebMcpTools in Chrome", () => {
     const first = new AbortController();
     registerWebMcpTools(first.signal);
     const count = modelContext.tools.size;
+    assert.ok(count > 0);
 
     first.abort();
     assert.equal(modelContext.tools.size, 0);
