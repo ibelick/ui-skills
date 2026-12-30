@@ -1369,20 +1369,6 @@ const registrySource: RegistrySourceSkill[] = [
       "Survey a codebase's animation and motion code as a senior motion advisor, then produce prioritized audit and self-contained implementation plans. Read-only on source code - it plans improvements, it does not apply them. Use when the user asks to improve animations, audit motion, make an app feel better, or wants a roadmap of animation fixes rather than a review of a single diff.",
   },
   {
-    slug: "animate",
-    user: "emilkowalski",
-    repo: "skills",
-    rawUrl:
-      "https://raw.githubusercontent.com/emilkowalski/skills/main/skills/animate/SKILL.md",
-    githubUrl:
-      "https://github.com/emilkowalski/skills/blob/main/skills/animate/SKILL.md",
-    files: ["RECIPES.md"],
-    name: "animate",
-    topics: ["motion", "interaction", "craft"],
-    description:
-      "Build an animation from scratch, making the decisions in the order that determines whether it feels right — should it animate at all, what purpose, which tool, which properties, which curve and duration, how it interrupts, how it exits. Writes the implementation. Use when asked to animate something, add motion, make a component feel alive, or build a transition. For critiquing existing motion use review-animations; for auditing a whole codebase use improve-animations.",
-  },
-  {
     slug: "animate-expo",
     user: "emilkowalski",
     repo: "skills",
@@ -1923,20 +1909,6 @@ const registrySource: RegistrySourceSkill[] = [
     topics: ["motion", "visual", "craft"],
     description:
       "Sharpen motion language so animation choices feel deliberate and consistent.",
-  },
-  {
-    slug: "review-animations",
-    user: "emilkowalski",
-    repo: "skills",
-    rawUrl:
-      "https://raw.githubusercontent.com/emilkowalski/skills/main/skills/review-animations/SKILL.md",
-    githubUrl:
-      "https://github.com/emilkowalski/skills/blob/main/skills/review-animations/SKILL.md",
-    files: ["STANDARDS.md"],
-    name: "review-animations",
-    topics: ["motion", "performance", "testing", "interaction"],
-    description:
-      "Review animation quality, timing, and motion consistency with a production-critical eye.",
   },
   {
     slug: "refine-live",
@@ -2521,19 +2493,6 @@ const registrySource: RegistrySourceSkill[] = [
     topics: ["visual", "frontend", "craft", "interaction"],
     description:
       "Build high-converting landing pages with intake questions, page structure, conversion copy, SEO, and a disciplined visual system.",
-  },
-  {
-    slug: "find-animation-opportunities",
-    user: "emilkowalski",
-    repo: "skills",
-    rawUrl:
-      "https://raw.githubusercontent.com/emilkowalski/skills/main/skills/find-animation-opportunities/SKILL.md",
-    githubUrl:
-      "https://github.com/emilkowalski/skills/blob/main/skills/find-animation-opportunities/SKILL.md",
-    name: "find-animation-opportunities",
-    topics: ["motion", "interaction", "craft"],
-    description:
-      "Find high-conviction opportunities for useful interface motion while rejecting animation that adds noise or slows users down.",
   },
   {
     slug: "pick-ui-library",
@@ -4052,19 +4011,6 @@ const registrySource: RegistrySourceSkill[] = [
       "Make a web app feel native on a phone with CSS and meta-tag fixes for touch, viewport, scroll, safe areas, inputs, and PWA polish on real hardware.",
   },
   {
-    slug: "neo-industrial-design",
-    user: "elithrar",
-    repo: "dotfiles",
-    rawUrl:
-      "https://raw.githubusercontent.com/elithrar/dotfiles/main/.agents/skills/neo-industrial-design/SKILL.md",
-    githubUrl:
-      "https://github.com/elithrar/dotfiles/blob/main/.agents/skills/neo-industrial-design/SKILL.md",
-    name: "neo-industrial-design",
-    topics: ["visual", "craft", "typography"],
-    description:
-      "Design or restyle web interfaces in a neo-industrial or editorial-brutalist style with engineered typography, grid discipline, and physically composed layouts.",
-  },
-  {
     slug: "web-perf",
     user: "elithrar",
     repo: "dotfiles",
@@ -5301,19 +5247,6 @@ const registrySource: RegistrySourceSkill[] = [
       'Make crafted, highly detailed isometric SVG assets for landing pages, product sites, launch posts, social cards and decks — a hero object, a set of spot illustrations, a feature-tile scene — drawn as real, well-made physical things with many small precise solid parts, four-tone shading, correct painter\'s order and calm CSS-only ambient motion, mostly monochrome with brand accents. Use this when someone wants a nice-looking illustration, hero image, product visual, spot illustration, icon set, isometric artwork, "Linear-style" or "premium" drawing, or a visual for a section of a site, where the goal is a striking, on-brand picture rather than a diagram that explains how something works. Ships a standalone .svg that works as <img>, inline or in design tools, plus a preview page; can add WebGL shaders or the 3D mode when asked. For interactive figures that explain a technical concept with a live readout, use the anatomy skill instead.',
   },
   {
-    slug: "animation-performance",
-    user: "emilkowalski",
-    repo: "skills",
-    rawUrl:
-      "https://raw.githubusercontent.com/emilkowalski/skills/main/skills/animation-performance/SKILL.md",
-    githubUrl:
-      "https://github.com/emilkowalski/skills/blob/main/skills/animation-performance/SKILL.md",
-    name: "animation-performance",
-    topics: ["motion", "performance", "frontend"],
-    description:
-      "Keep web animations inside the frame budget — animate composite-only properties, keep motion off the main thread when the page is busy, and find the cause when an animation drops frames. Covers the layout/paint/composite pipeline, cheaper property swaps, CSS vs WAAPI vs requestAnimationFrame, Framer Motion's hardware-accelerated path, React re-rendering per frame, inherited CSS variable recalculation, blur cost, and when `will-change` actually helps. Use when an animation is janky, choppy, stutters, or drops frames; when choosing which property to animate; when deciding between CSS and JS animation on performance grounds; or when reaching for `will-change` or GPU layers. For choosing easing, duration, or whether to animate at all use animate; for reviewing motion as a whole use review-animations.",
-  },
-  {
     slug: "quartz",
     user: "arla6ka",
     repo: "skills",
@@ -5873,19 +5806,6 @@ const registrySource: RegistrySourceSkill[] = [
     topics: ["performance", "frontend", "craft"],
     description:
       'Refactor and review SwiftUI view files with strong defaults for small dedicated subviews, MV-over-MVVM data flow, stable view trees, explicit dependency injection, and correct Observation usage. Use when cleaning up a SwiftUI view, splitting long bodies, removing inline actions or side effects, reducing computed `some View` helpers, or standardizing `@Observable` and view model initialization patterns.',
-  },
-  {
-    slug: "remove-animations",
-    user: "emilkowalski",
-    repo: "skills",
-    rawUrl:
-      "https://raw.githubusercontent.com/emilkowalski/skills/main/skills/remove-animations/SKILL.md",
-    githubUrl:
-      "https://github.com/emilkowalski/skills/blob/main/skills/remove-animations/SKILL.md",
-    name: "remove-animations",
-    topics: ["motion", "performance", "frontend"],
-    description:
-      'Find the animations an interface doesn\'t need and remove them — motion on keyboard actions, high-frequency surfaces, functional data, and decoration with no purpose — then clean up what they leave behind. Edits code, but only to subtract; it never adds or retunes motion. Use when the user says the app "feels slow", "has too much animation", "feels over-animated", wants to "tone down the motion", or asks what animations to remove. For finding places that should animate, use find-animation-opportunities; for fixing animations that should stay, use improve-animations or review-animations.',
   },
   {
     slug: "reverse-any-video",
@@ -11742,19 +11662,6 @@ const registrySource: RegistrySourceSkill[] = [
       "Turn a website, image, video, or app into a live canvas of its taste: palette, fonts, type scale, signature moment, and key elements in real code.",
   },
   {
-    slug: "interrupt-ui",
-    user: "emilkowalski",
-    repo: "skills",
-    rawUrl:
-      "https://raw.githubusercontent.com/emilkowalski/skills/main/skills/interrupt-ui/SKILL.md",
-    githubUrl:
-      "https://github.com/emilkowalski/skills/blob/main/skills/interrupt-ui/SKILL.md",
-    name: "interrupt-ui",
-    topics: ["motion","interaction"],
-    description:
-      "Make every animation interruptible: interrupt each one halfway, find the ones that jump, restart, ignore clicks, or block the page, and fix the cause.",
-  },
-  {
     slug: "viewport-audit",
     user: "jakubkrehel",
     repo: "skills",
@@ -14690,6 +14597,415 @@ const registrySource: RegistrySourceSkill[] = [
     topics: ["craft", "visual", "motion", "interaction"],
     description:
       "Review and improve interface craft across motion, typography, color, layout, accessibility, sound, and AI-default tells.",
+  },
+  {
+    slug: "review-docs",
+    user: "petergyang",
+    repo: "human-review",
+    rawUrl:
+      "https://raw.githubusercontent.com/petergyang/human-review/main/src/skills/review-docs/SKILL.md",
+    githubUrl:
+      "https://github.com/petergyang/human-review/blob/main/src/skills/review-docs/SKILL.md",
+    name: "human-review",
+    topics: ["tooling", "craft", "frontend"],
+    description:
+      "Open a doc, HTML file, or localhost page so the user can edit text and leave anchored comments.",
+  },
+  {
+    slug: "review-photo",
+    user: "petergyang",
+    repo: "human-review",
+    rawUrl:
+      "https://raw.githubusercontent.com/petergyang/human-review/main/src/skills/review-photo/SKILL.md",
+    githubUrl:
+      "https://github.com/petergyang/human-review/blob/main/src/skills/review-photo/SKILL.md",
+    name: "human-review",
+    topics: ["visual", "craft", "tooling"],
+    description:
+      "Review images and screenshots in the browser, with keep or reject picks and pinned comments.",
+  },
+  {
+    slug: "review-video",
+    user: "petergyang",
+    repo: "human-review",
+    rawUrl:
+      "https://raw.githubusercontent.com/petergyang/human-review/main/src/skills/review-video/SKILL.md",
+    githubUrl:
+      "https://github.com/petergyang/human-review/blob/main/src/skills/review-video/SKILL.md",
+    name: "human-review",
+    topics: ["video", "craft", "tooling"],
+    description:
+      "Review a local video in the browser with frame-accurate comments and timestamps.",
+  },
+  {
+    slug: "claymation",
+    user: "elithrar",
+    repo: "dotfiles",
+    rawUrl:
+      "https://raw.githubusercontent.com/elithrar/dotfiles/main/.agents/skills/claymation/SKILL.md",
+    githubUrl:
+      "https://github.com/elithrar/dotfiles/blob/main/.agents/skills/claymation/SKILL.md",
+    files: [
+      "references/motion.md",
+      "references/set-light-lens.md",
+      "references/shapes.md",
+      "references/web-and-games.md",
+    ],
+    name: "claymation",
+    topics: ["3d", "visual", "motion"],
+    description:
+      "Make claymation-style 3D scenes, loops, and web pages with three.js, including stop-motion timing and studio lighting.",
+  },
+  {
+    slug: "design-taste",
+    user: "kemiljk",
+    repo: "skills",
+    rawUrl:
+      "https://raw.githubusercontent.com/kemiljk/skills/main/skills/dxe-design-taste/SKILL.md",
+    githubUrl:
+      "https://github.com/kemiljk/skills/blob/main/skills/dxe-design-taste/SKILL.md",
+    files: [
+      "references/research.md",
+    ],
+    name: "dxe-design-taste",
+    topics: ["taste", "visual", "craft"],
+    description:
+      "Shape the look of an app or website from personal taste and visual references, and set a taste baseline.",
+  },
+  {
+    slug: "dopedesign",
+    user: "cheesesocrates",
+    repo: "dopedesign",
+    rawUrl:
+      "https://raw.githubusercontent.com/cheesesocrates/dopedesign/main/skills/dopedesign/SKILL.md",
+    githubUrl:
+      "https://github.com/cheesesocrates/dopedesign/blob/main/skills/dopedesign/SKILL.md",
+    files: [
+      "references/3d-product.md",
+      "references/anti-template.md",
+      "references/apple-style.md",
+      "references/build-checklist.md",
+      "references/expensive.md",
+      "references/final-qa.md",
+      "references/general.md",
+      "references/genres/agency-studio.md",
+      "references/genres/ai-product.md",
+      "references/genres/brand-identity.md",
+      "references/genres/ecommerce-d2c.md",
+      "references/genres/editorial.md",
+      "references/genres/education-culture.md",
+      "references/genres/event.md",
+      "references/genres/fashion-beauty.md",
+      "references/genres/fintech.md",
+      "references/genres/food-drink.md",
+      "references/genres/game-entertainment.md",
+      "references/genres/mobile-app.md",
+      "references/genres/portfolio.md",
+      "references/genres/product-launch.md",
+      "references/genres/saas.md",
+      "references/genres/web3-crypto.md",
+      "references/genres/wellness.md",
+      "references/motion-system.md",
+      "references/motion-weight.md",
+      "references/page-choices.md",
+      "references/signature-motion.md",
+      "references/transitions.md",
+    ],
+    name: "dopedesign",
+    topics: ["visual", "craft", "frontend"],
+    description:
+      "Design and build a website that looks art-directed, tuned to the kind of site it is.",
+  },
+  {
+    slug: "d2c",
+    user: "wizstar-ai",
+    repo: "d2c",
+    rawUrl:
+      "https://raw.githubusercontent.com/wizstar-ai/d2c/main/SKILL.md",
+    githubUrl:
+      "https://github.com/wizstar-ai/d2c/blob/main/SKILL.md",
+    files: [
+      "references/component-selection.md",
+      "references/css-mapping.md",
+      "references/design-fidelity.md",
+      "references/icon-and-assets.md",
+      "references/interaction-and-state.md",
+      "references/layout-rules.md",
+      "references/reading-figma.md",
+      "references/repair-round.md",
+      "references/requirement-mapping.md",
+    ],
+    name: "d2c",
+    topics: ["frontend", "systems", "visual"],
+    description:
+      "Implement a Figma design in an existing React or Vue project, then verify it in a real browser.",
+  },
+  {
+    slug: "ethilume",
+    user: "mzsan",
+    repo: "ethilume",
+    rawUrl:
+      "https://raw.githubusercontent.com/mzsan/ethilume/main/skills/ethilume/SKILL.md",
+    githubUrl:
+      "https://github.com/mzsan/ethilume/blob/main/skills/ethilume/SKILL.md",
+    files: [
+      "references/accessibility.md",
+      "references/ai-products.md",
+      "references/any-market.md",
+      "references/behaviour.md",
+      "references/builder-rules.md",
+      "references/cognitive-load.md",
+      "references/colour-and-choice.md",
+      "references/dark-patterns.md",
+      "references/ethics.md",
+      "references/evidence.md",
+      "references/lead-critique.md",
+      "references/method.md",
+      "references/money-patterns.md",
+      "references/output-formats.md",
+      "references/pattern-finder.md",
+      "references/patterns.md",
+      "references/playbooks.md",
+      "references/principles.md",
+      "references/regulation.md",
+      "references/worked-example.md",
+    ],
+    name: "ethilume",
+    topics: ["interaction", "craft", "accessibility"],
+    description:
+      "Review product flows, separate fair persuasion from dark patterns, and recommend a clear next step.",
+  },
+  {
+    slug: "design-principles",
+    user: "frankchu91",
+    repo: "elemental-agent-skills",
+    rawUrl:
+      "https://raw.githubusercontent.com/frankchu91/elemental-agent-skills/main/skills/design-principles/SKILL.md",
+    githubUrl:
+      "https://github.com/frankchu91/elemental-agent-skills/blob/main/skills/design-principles/SKILL.md",
+    files: [
+      "templates/PRINCIPLES.md",
+    ],
+    name: "design-principles",
+    topics: ["systems", "craft", "taste"],
+    description:
+      "Establish and apply a small set of design principles an agent can use to resolve recurring tradeoffs.",
+  },
+  {
+    slug: "lettering-logo",
+    user: "Vieeeeeee",
+    repo: "design-skills",
+    rawUrl:
+      "https://raw.githubusercontent.com/Vieeeeeee/design-skills/main/skills/lettering-logo/SKILL.md",
+    githubUrl:
+      "https://github.com/Vieeeeeee/design-skills/blob/main/skills/lettering-logo/SKILL.md",
+    files: [
+      "references/任务书模板.md",
+      "references/动画任务书模板.md",
+      "references/找图工具.md",
+    ],
+    name: "lettering-logo",
+    topics: ["typography", "visual", "craft"],
+    description:
+      "Design lettering, wordmarks, and type animation from references and a written brief.",
+  },
+  {
+    slug: "poster-design",
+    user: "Vieeeeeee",
+    repo: "design-skills",
+    rawUrl:
+      "https://raw.githubusercontent.com/Vieeeeeee/design-skills/main/skills/poster-design/SKILL.md",
+    githubUrl:
+      "https://github.com/Vieeeeeee/design-skills/blob/main/skills/poster-design/SKILL.md",
+    files: [
+      "references/任务书模板.md",
+      "references/找图工具.md",
+    ],
+    name: "poster-design",
+    topics: ["visual", "typography", "craft"],
+    description:
+      "Design a poster with one clear idea, a main title, and references that set the visual direction.",
+  },
+  {
+    slug: "zuotiqu",
+    user: "AsperforMias",
+    repo: "zuotiqu",
+    rawUrl:
+      "https://raw.githubusercontent.com/AsperforMias/zuotiqu/main/SKILL.md",
+    githubUrl:
+      "https://github.com/AsperforMias/zuotiqu/blob/main/SKILL.md",
+    files: [
+      "references/brief-template.md",
+      "references/directions.md",
+      "references/drafts.md",
+      "references/iterate.md",
+      "references/judge.md",
+      "references/picker-spec.md",
+      "references/plan-template.md",
+      "references/research.md",
+      "references/sessions.md",
+      "references/walkthrough.md",
+    ],
+    name: "zuotiqu",
+    topics: ["taste", "visual", "interaction"],
+    description:
+      "Turn a vague design request into choices the user can compare in the browser until a direction is settled.",
+  },
+  {
+    slug: "optical-geometry",
+    user: "MatoMusha",
+    repo: "unwonky",
+    rawUrl:
+      "https://raw.githubusercontent.com/MatoMusha/unwonky/main/skills/optical-geometry/SKILL.md",
+    githubUrl:
+      "https://github.com/MatoMusha/unwonky/blob/main/skills/optical-geometry/SKILL.md",
+    files: [
+      "arrangement.md",
+    ],
+    name: "optical-geometry",
+    topics: ["visual", "craft", "systems"],
+    description:
+      "Measure a visual component and correct curves, insets, gaps, alignment, and contrast.",
+  },
+  {
+    slug: "spacing",
+    user: "MatoMusha",
+    repo: "unwonky",
+    rawUrl:
+      "https://raw.githubusercontent.com/MatoMusha/unwonky/main/skills/spacing/SKILL.md",
+    githubUrl:
+      "https://github.com/MatoMusha/unwonky/blob/main/skills/spacing/SKILL.md",
+    files: [
+      "references.md",
+    ],
+    name: "spacing",
+    topics: ["visual", "craft", "systems"],
+    description:
+      "Fix spacing so an interface uses a small set of gaps and aligned edges.",
+  },
+  {
+    slug: "ui-motion",
+    user: "norwelltw",
+    repo: "ui-motion",
+    rawUrl:
+      "https://raw.githubusercontent.com/norwelltw/ui-motion/main/skills/ui-motion/SKILL.md",
+    githubUrl:
+      "https://github.com/norwelltw/ui-motion/blob/main/skills/ui-motion/SKILL.md",
+    files: [
+      "examples/editorial/SHOTS.md",
+      "examples/expense-post/SHOTS.md",
+      "examples/glass/SHOTS.md",
+      "examples/heat-pump/SHOTS.md",
+      "examples/heat-pump/facts.md",
+      "examples/invoice-card/SHOTS.md",
+      "examples/launch-film/SHOTS.md",
+      "examples/logo-sting/SHOTS.md",
+      "examples/night-train/SHOTS.md",
+      "examples/night-train/facts.md",
+      "examples/night/SHOTS.md",
+      "examples/phone/SHOTS.md",
+      "examples/pop/SHOTS.md",
+      "examples/results/SHOTS.md",
+      "examples/results/facts.md",
+      "examples/spare-change/SHOTS.md",
+      "examples/swiss/SHOTS.md",
+      "examples/turns/SHOTS.md",
+      "kit/SHOTS.md",
+      "references/ambient.md",
+      "references/art-direction.md",
+      "references/brand.md",
+      "references/copying.md",
+      "references/corpus.md",
+      "references/data.md",
+      "references/directing.md",
+      "references/drawn.md",
+      "references/elements.md",
+      "references/explainer.md",
+      "references/footage.md",
+      "references/hyperframes.md",
+      "references/interface.md",
+      "references/jury.md",
+      "references/logo.md",
+      "references/look.md",
+      "references/matter.md",
+      "references/measured.md",
+      "references/paper.md",
+      "references/pattern.md",
+      "references/phone.md",
+      "references/real-interfaces.md",
+      "references/recreate.md",
+      "references/scenes.md",
+      "references/sound.md",
+      "references/stage.md",
+      "references/text.md",
+      "references/transitions.md",
+      "references/turns.md",
+      "references/type.md",
+      "references/voice.md",
+    ],
+    name: "ui-motion",
+    topics: ["motion", "video", "visual"],
+    description:
+      "Make a motion-design film or animated visual from code for launches, demos, and explainers.",
+  },
+  {
+    slug: "handpicked-ui-design",
+    user: "behkha",
+    repo: "handpicked-ui-design",
+    rawUrl:
+      "https://raw.githubusercontent.com/behkha/handpicked-ui-design/main/skills/handpicked-ui-design/SKILL.md",
+    githubUrl:
+      "https://github.com/behkha/handpicked-ui-design/blob/main/skills/handpicked-ui-design/SKILL.md",
+    files: [
+      "directions/kind/admin_panel.md",
+      "directions/kind/ai_assistant.md",
+      "directions/kind/booking_service.md",
+      "directions/kind/brand.md",
+      "directions/kind/content_editorial.md",
+      "directions/kind/dashboard.md",
+      "directions/kind/data_app.md",
+      "directions/kind/device_utility.md",
+      "directions/kind/ecommerce.md",
+      "directions/kind/finance.md",
+      "directions/kind/landing_page.md",
+      "directions/kind/productivity.md",
+      "directions/kind/social_community.md",
+      "directions/kind/tracker.md",
+      "directions/kind/web_app.md",
+      "directions/platform/android.md",
+      "directions/platform/desktop_web.md",
+      "directions/platform/ios.md",
+      "directions/platform/macos.md",
+      "directions/platform/mobile_web.md",
+      "directions/platform/watchos.md",
+      "directions/platform/windows.md",
+      "directions/style/bold_graphic.md",
+      "directions/style/brutalist.md",
+      "directions/style/cinematic.md",
+      "directions/style/corporate.md",
+      "directions/style/editorial.md",
+      "directions/style/experimental.md",
+      "directions/style/futuristic.md",
+      "directions/style/glassmorphism.md",
+      "directions/style/luxury.md",
+      "directions/style/material.md",
+      "directions/style/minimal.md",
+      "directions/style/natural.md",
+      "directions/style/playful.md",
+      "directions/style/soft.md",
+      "directions/style/technical.md",
+      "references/anti-patterns.md",
+      "references/components.md",
+      "references/design-philosophy.md",
+      "references/design-tokens.md",
+      "references/evidence.md",
+      "references/layouts.md",
+      "references/typography.md",
+    ],
+    name: "handpicked-ui-design",
+    topics: ["visual", "taste", "craft"],
+    description:
+      "Decide how a page, dashboard, or component should look before the first line of interface code.",
   },
 ];
 
