@@ -574,7 +574,6 @@ const relatedSkillPool = [
   "beautiful-shadows",
   "apple-design",
   "improve-animations",
-  "review-animations",
   "accessible-animation",
   "better-ui",
 ];
