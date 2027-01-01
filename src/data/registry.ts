@@ -15007,6 +15007,370 @@ const registrySource: RegistrySourceSkill[] = [
     description:
       "Decide how a page, dashboard, or component should look before the first line of interface code.",
   },
+  {
+    slug: "find-me-a-prompt",
+    user: "emilkowalski",
+    repo: "skills",
+    rawUrl:
+      "https://raw.githubusercontent.com/emilkowalski/skills/main/skills/find-me-a-prompt/SKILL.md",
+    githubUrl:
+      "https://github.com/emilkowalski/skills/blob/main/skills/find-me-a-prompt/SKILL.md",
+    files: [
+      "PROMPTS.md",
+    ],
+    name: "find-me-a-prompt",
+    topics: ["craft", "frontend", "tooling"],
+    description:
+      "Look at a project and pick the interface prompts that fit it, then run the one you choose.",
+  },
+  {
+    slug: "ui-closeups",
+    user: "smmd999",
+    repo: "ui-closeups",
+    rawUrl:
+      "https://raw.githubusercontent.com/smmd999/ui-closeups/main/SKILL.md",
+    githubUrl:
+      "https://github.com/smmd999/ui-closeups/blob/main/SKILL.md",
+    files: [
+      "RULES.md",
+    ],
+    name: "ui-closeups",
+    topics: ["visual", "craft", "frontend"],
+    description:
+      "Make close-up images of an existing product UI, or design new component shots from scratch.",
+  },
+  {
+    slug: "ui-motion",
+    user: "smmd999",
+    repo: "ui-motion",
+    rawUrl:
+      "https://raw.githubusercontent.com/smmd999/ui-motion/main/SKILL.md",
+    githubUrl:
+      "https://github.com/smmd999/ui-motion/blob/main/SKILL.md",
+    files: [
+      "RULES.md",
+    ],
+    name: "ui-motion",
+    topics: ["motion", "visual", "video"],
+    description:
+      "Design an original UI microinteraction and deliver it as a short motion video.",
+  },
+  {
+    slug: "design-principles",
+    user: "YukiagoTpf",
+    repo: "design-principles",
+    rawUrl:
+      "https://raw.githubusercontent.com/YukiagoTpf/design-principles/main/skills/design-principles/SKILL.md",
+    githubUrl:
+      "https://github.com/YukiagoTpf/design-principles/blob/main/skills/design-principles/SKILL.md",
+    files: [
+      "SOURCES.md",
+      "references/color/by-audience.md",
+      "references/color/direction.md",
+      "references/color/food-and-brand.md",
+      "references/color/harmony.md",
+      "references/color/legibility.md",
+      "references/color/perception.md",
+      "references/color/tones.md",
+      "references/data/charts.md",
+      "references/data/diagrams.md",
+      "references/data/engineering-charts.md",
+      "references/data/maps.md",
+      "references/data/tables.md",
+      "references/data/wide-tables.md",
+      "references/emphasis/expressive-techniques.md",
+      "references/emphasis/focal-point.md",
+      "references/emphasis/scale-contrast.md",
+      "references/emphasis/visual-idea.md",
+      "references/fix/color.md",
+      "references/fix/image-and-data.md",
+      "references/fix/layout.md",
+      "references/fix/mood.md",
+      "references/fix/type.md",
+      "references/image/cropping.md",
+      "references/image/text-on-image.md",
+      "references/image/without-photos.md",
+      "references/layout/alignment-and-grid.md",
+      "references/layout/balance-and-proportion.md",
+      "references/layout/grouping-and-spacing.md",
+      "references/layout/information-priority.md",
+      "references/layout/margins-and-density.md",
+      "references/layout/reading-flow.md",
+      "references/medium/catalog.md",
+      "references/medium/logo.md",
+      "references/medium/long-form.md",
+      "references/medium/poster.md",
+      "references/medium/slides-and-briefs.md",
+      "references/medium/web-page.md",
+      "references/styles/energetic.md",
+      "references/styles/gentle.md",
+      "references/styles/premium.md",
+      "references/styles/retro-and-regional.md",
+      "references/styles/season-and-age.md",
+      "references/styles/trustworthy.md",
+      "references/styles/typographic.md",
+      "references/type/body-text.md",
+      "references/type/choosing-fonts.md",
+      "references/type/code.md",
+      "references/type/display-titles.md",
+      "references/type/mixed-scripts.md",
+    ],
+    name: "design-principles",
+    topics: ["visual", "typography", "color"],
+    description:
+      "Apply visual design principles for layout, type, color, tables, and charts when a page looks cramped or hard to read.",
+  },
+  {
+    slug: "premium-site-audit",
+    user: "ashukumar-tech",
+    repo: "premium-site-audit-skill",
+    rawUrl:
+      "https://raw.githubusercontent.com/ashukumar-tech/premium-site-audit-skill/main/skills/premium-site-audit/SKILL.md",
+    githubUrl:
+      "https://github.com/ashukumar-tech/premium-site-audit-skill/blob/main/skills/premium-site-audit/SKILL.md",
+    files: [
+      "references/patterns.md",
+    ],
+    name: "premium-site-audit",
+    topics: ["visual", "craft", "interaction"],
+    description:
+      "Audit why a site feels cheap or generic, then fix it with small interactions and polish.",
+  },
+  {
+    slug: "ui-skill",
+    user: "sagara-ds",
+    repo: "ui-skill",
+    rawUrl:
+      "https://raw.githubusercontent.com/sagara-ds/ui-skill/main/SKILL.md",
+    githubUrl:
+      "https://github.com/sagara-ds/ui-skill/blob/main/SKILL.md",
+    name: "ui-skill",
+    topics: ["visual", "systems", "interaction"],
+    description:
+      "Replace generic AI interface styling with hierarchy, spacing, type, color, and touch-target rules.",
+  },
+  {
+    slug: "design-studio",
+    user: "pducharme",
+    repo: "design-studio",
+    rawUrl:
+      "https://raw.githubusercontent.com/pducharme/design-studio/main/skills/design-studio/SKILL.md",
+    githubUrl:
+      "https://github.com/pducharme/design-studio/blob/main/skills/design-studio/SKILL.md",
+    files: [
+      "references/apple-native.md",
+      "references/patterns.md",
+      "references/selection-and-score.md",
+      "references/theme-language.md",
+    ],
+    name: "design-studio",
+    topics: ["visual", "craft", "frontend"],
+    description:
+      "Design, redesign, or audit websites, native apps, dashboards, and design systems.",
+  },
+  {
+    slug: "rondo-frontend",
+    user: "baogutang",
+    repo: "rondo-frontend",
+    rawUrl:
+      "https://raw.githubusercontent.com/baogutang/rondo-frontend/main/skills/rondo-frontend/SKILL.md",
+    githubUrl:
+      "https://github.com/baogutang/rondo-frontend/blob/main/skills/rondo-frontend/SKILL.md",
+    files: [
+      "references/evolve.md",
+      "references/floor.md",
+      "references/hours.md",
+      "references/look.md",
+      "references/motion.md",
+      "references/parts.md",
+      "references/say.md",
+      "start/done.md",
+      "start/lessons.md",
+      "start/taste.md",
+    ],
+    name: "rondo-frontend",
+    topics: ["visual", "taste", "frontend"],
+    description:
+      "Set the visual standard for a page, dashboard, or component before other interface work.",
+  },
+  {
+    slug: "ios-visual-taste",
+    user: "zhast",
+    repo: "ios-skills",
+    rawUrl:
+      "https://raw.githubusercontent.com/zhast/ios-skills/main/skills/ios-visual-taste/SKILL.md",
+    githubUrl:
+      "https://github.com/zhast/ios-skills/blob/main/skills/ios-visual-taste/SKILL.md",
+    files: [
+      "references/review-examples.md",
+    ],
+    name: "ios-visual-taste",
+    topics: ["visual", "taste", "typography"],
+    description:
+      "Refine native iOS interfaces with a coherent type system, hierarchy, and composition.",
+  },
+  {
+    slug: "ios-minimal-ui",
+    user: "zhast",
+    repo: "ios-skills",
+    rawUrl:
+      "https://raw.githubusercontent.com/zhast/ios-skills/main/skills/ios-minimal-ui/SKILL.md",
+    githubUrl:
+      "https://github.com/zhast/ios-skills/blob/main/skills/ios-minimal-ui/SKILL.md",
+    files: [
+      "references/state-and-copy-examples.md",
+    ],
+    name: "ios-minimal-ui",
+    topics: ["visual", "craft", "accessibility"],
+    description:
+      "Simplify copy and hierarchy in native iOS flows without hiding important information.",
+  },
+  {
+    slug: "ios-adaptive-layout",
+    user: "zhast",
+    repo: "ios-skills",
+    rawUrl:
+      "https://raw.githubusercontent.com/zhast/ios-skills/main/skills/ios-adaptive-layout/SKILL.md",
+    githubUrl:
+      "https://github.com/zhast/ios-skills/blob/main/skills/ios-adaptive-layout/SKILL.md",
+    name: "ios-adaptive-layout",
+    topics: ["frontend", "visual", "systems"],
+    description:
+      "Fix cramped or misplaced iOS controls across orientations, window sizes, and displays.",
+  },
+  {
+    slug: "ios-app-icon-design",
+    user: "zhast",
+    repo: "ios-skills",
+    rawUrl:
+      "https://raw.githubusercontent.com/zhast/ios-skills/main/skills/ios-app-icon-design/SKILL.md",
+    githubUrl:
+      "https://github.com/zhast/ios-skills/blob/main/skills/ios-app-icon-design/SKILL.md",
+    files: [
+      "references/icon-composer.md",
+      "references/research.md",
+    ],
+    name: "ios-app-icon-design",
+    topics: ["visual", "craft"],
+    description:
+      "Design an original iOS app icon and check how it reads at small sizes.",
+  },
+  {
+    slug: "ios-app-store-screenshots",
+    user: "zhast",
+    repo: "ios-skills",
+    rawUrl:
+      "https://raw.githubusercontent.com/zhast/ios-skills/main/skills/ios-app-store-screenshots/SKILL.md",
+    githubUrl:
+      "https://github.com/zhast/ios-skills/blob/main/skills/ios-app-store-screenshots/SKILL.md",
+    name: "ios-app-store-screenshots",
+    topics: ["visual", "craft", "frontend"],
+    description:
+      "Compose an App Store screenshot gallery from the real app build.",
+  },
+  {
+    slug: "ios-character-motion",
+    user: "zhast",
+    repo: "ios-skills",
+    rawUrl:
+      "https://raw.githubusercontent.com/zhast/ios-skills/main/skills/ios-character-motion/SKILL.md",
+    githubUrl:
+      "https://github.com/zhast/ios-skills/blob/main/skills/ios-character-motion/SKILL.md",
+    files: [
+      "references/mascot-design.md",
+      "references/native-rendering.md",
+      "references/research.md",
+    ],
+    name: "ios-character-motion",
+    topics: ["motion", "visual", "interaction"],
+    description:
+      "Design native iOS character motion and restrained state transitions.",
+  },
+  {
+    slug: "ios-animation-performance",
+    user: "zhast",
+    repo: "ios-skills",
+    rawUrl:
+      "https://raw.githubusercontent.com/zhast/ios-skills/main/skills/ios-animation-performance/SKILL.md",
+    githubUrl:
+      "https://github.com/zhast/ios-skills/blob/main/skills/ios-animation-performance/SKILL.md",
+    files: [
+      "references/metrics.md",
+    ],
+    name: "ios-animation-performance",
+    topics: ["motion", "performance", "frontend"],
+    description:
+      "Find repeatable iOS animation and scroll stutters and check them with frame evidence.",
+  },
+  {
+    slug: "ios-ui-verification",
+    user: "zhast",
+    repo: "ios-skills",
+    rawUrl:
+      "https://raw.githubusercontent.com/zhast/ios-skills/main/skills/ios-ui-verification/SKILL.md",
+    githubUrl:
+      "https://github.com/zhast/ios-skills/blob/main/skills/ios-ui-verification/SKILL.md",
+    files: [
+      "references/accessibility.md",
+    ],
+    name: "ios-ui-verification",
+    topics: ["testing", "visual", "accessibility"],
+    description:
+      "Check gestures, type, accessibility, and empty or error states after iOS interface edits.",
+  },
+  {
+    slug: "premium-interface-engineering",
+    user: "borhanibarbod",
+    repo: "premium-interface-engineering",
+    rawUrl:
+      "https://raw.githubusercontent.com/borhanibarbod/premium-interface-engineering/main/SKILL.md",
+    githubUrl:
+      "https://github.com/borhanibarbod/premium-interface-engineering/blob/main/SKILL.md",
+    files: [
+      "references/advanced-design-sources.md",
+      "references/decision-engine.md",
+      "references/interaction-recipes.md",
+      "references/library-catalog.md",
+      "references/motion-system.md",
+      "references/platform-adapters.md",
+      "references/sources.md",
+      "references/verification.md",
+      "references/visual-system.md",
+    ],
+    name: "premium-interface-engineering",
+    topics: ["visual", "motion", "craft"],
+    description:
+      "Design, refine, and audit a distinctive interface, then check the result against the original screen.",
+  },
+  {
+    slug: "rtl-design",
+    user: "FatemehKhosravi002",
+    repo: "rtl-design-skill",
+    rawUrl:
+      "https://raw.githubusercontent.com/FatemehKhosravi002/rtl-design-skill/main/SKILL.md",
+    githubUrl:
+      "https://github.com/FatemehKhosravi002/rtl-design-skill/blob/main/SKILL.md",
+    files: [
+      "examples/README.md",
+    ],
+    name: "rtl-design",
+    topics: ["typography", "accessibility", "frontend"],
+    description:
+      "Design Persian, Arabic, Urdu, and Hebrew interfaces with correct direction, type, and layout.",
+  },
+  {
+    slug: "spec-out-of-the-ui",
+    user: "YeudaBy",
+    repo: "spec-out-of-the-ui",
+    rawUrl:
+      "https://raw.githubusercontent.com/YeudaBy/spec-out-of-the-ui/main/SKILL.md",
+    githubUrl:
+      "https://github.com/YeudaBy/spec-out-of-the-ui/blob/main/SKILL.md",
+    name: "spec-out-of-the-ui",
+    topics: ["craft", "visual", "frontend"],
+    description:
+      "Find interface copy that explains the spec instead of helping the user, then remove or rewrite it.",
+  },
 ];
 
 const buildInitialPathSlug = (entry: RegistrySourceSkill) => {
