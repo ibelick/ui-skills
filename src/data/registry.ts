@@ -15371,6 +15371,19 @@ const registrySource: RegistrySourceSkill[] = [
     description:
       "Find interface copy that explains the spec instead of helping the user, then remove or rewrite it.",
   },
+  {
+    slug: "deckle-ui",
+    user: "deckle-ui",
+    repo: "deckle-ui",
+    rawUrl:
+      "https://raw.githubusercontent.com/deckle-ui/deckle-ui/main/skills/deckle-ui/SKILL.md",
+    githubUrl:
+      "https://github.com/deckle-ui/deckle-ui/blob/main/skills/deckle-ui/SKILL.md",
+    name: "deckle-ui",
+    topics: ["accessibility", "design-system", "tailwind"],
+    description:
+      "Accessible React 19, Tailwind CSS v4, and Base UI Swiss-paper light-mode tokens, 7-state status marks, and automated WCAG 2.1 lint guardrails.",
+  },
 ];
 
 const buildInitialPathSlug = (entry: RegistrySourceSkill) => {

@@ -1,6 +1,6 @@
 {
   "generatedAt": "2027-01-01T14:44:57.066Z",
-  "skillCount": 1055,
+  "skillCount": 1056,
   "digests": {
     "ibelick/ui-skills-root": "sha256:d4e1033f910467164a9cd3931277c1b309cb87c6d23cb5f184a65bfdf92b1c9c",
     "ibelick/baseline-ui": "sha256:fea3322f36d58fdafafce2aef56e4556dd2ac7b20876b7dff7d8be7f25fa597f",
@@ -1056,6 +1056,7 @@
     "pducharme/design-studio": "sha256:a8c20909be015983cd458eb2203595efa85510f55702028f2a88ae751f517eb1",
     "fatemehkhosravi002/rtl-design": "sha256:fae9940f1dae2be184bcafff0a32fe47b2e0f6db46736eeca4c320550ec80189",
     "yeudaby/spec-out-of-the-ui": "sha256:4a9434d4a790f190bd73557152206cd1505a67862d0ade68bb4c7336696d17bc",
-    "borhanibarbod/premium-interface-engineering": "sha256:fd138dbcacbcc1f3728a3cec0a5c7d1137622b6a40dcc86fe1b2a2fd0779b7ea"
+    "borhanibarbod/premium-interface-engineering": "sha256:fd138dbcacbcc1f3728a3cec0a5c7d1137622b6a40dcc86fe1b2a2fd0779b7ea",
+    "deckle-ui/deckle-ui": "sha256:a0e163c5f844ef55372e09e8c90aed4a8b7306af2ce631d01da1b79a1bd990a8"
   }
 }
