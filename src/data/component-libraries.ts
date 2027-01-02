@@ -680,6 +680,18 @@ export const componentLibraries: ComponentLibrary[] = [
     ownership: "Installed package and source",
   },
   {
+    name: "Kokonut UI",
+    description:
+      "React components for AI chat, tool calls, and agent steps, plus the inputs, cards, and buttons around them.",
+    websiteUrl: "https://kokonutui.com/",
+    githubRepo: "kokonut-labs/kokonutui",
+    collection: "generative-ui",
+    bestFor: "AI chat and product interfaces",
+    framework: "React",
+    styling: "Tailwind CSS",
+    ownership: "Copy source into project",
+  },
+  {
     name: "CopilotKit",
     description:
       "A frontend stack for agent-native applications with chat, shared state, human-in-the-loop workflows, and generative UI.",
