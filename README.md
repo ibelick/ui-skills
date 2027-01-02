@@ -50,6 +50,10 @@ Distilled UI lessons from the best design engineering skills.
 
 <p><sub>Want to sponsor UI Skills? See <a href="https://www.ui-skills.com/sponsor">ui-skills.com/sponsor</a>.</sub></p>
 
+## Star History
+
+[![Star History Chart](https://api.star-history.com/svg?repos=ibelick/ui-skills&type=Date)](https://www.star-history.com/#ibelick/ui-skills&Date)
+
 ## License
 
 Licensed under the [MIT license](https://github.com/ibelick/ui-skills/blob/main/LICENSE).
