@@ -7,11 +7,14 @@ type WebMcpTool = {
 };
 
 type ModelContext = {
-  registerTool: (tool: WebMcpTool) => void;
+  registerTool: (tool: WebMcpTool, options?: { signal?: AbortSignal }) => Promise<void> | void;
   unregisterTool?: (name: string) => void;
 };
 
 declare global {
+  interface Document {
+    modelContext?: ModelContext;
+  }
   interface Navigator {
     modelContext?: ModelContext;
   }
@@ -24,10 +27,11 @@ type SkillSummary = {
   description?: string;
 };
 
+// Chrome exposes WebMCP on document.modelContext; earlier builds and polyfills use navigator.
 function getModelContext(): ModelContext | null {
-  if (typeof navigator === "undefined") return null;
-  if (!("modelContext" in navigator) || !navigator.modelContext) return null;
-  return navigator.modelContext;
+  if (typeof document !== "undefined" && document.modelContext) return document.modelContext;
+  if (typeof navigator !== "undefined" && navigator.modelContext) return navigator.modelContext;
+  return null;
 }
 
 async function fetchRegistry(): Promise<{
@@ -163,13 +167,23 @@ export function registerWebMcpTools(signal?: AbortSignal): void {
     },
   ];
 
+  // Chrome removes a tool by aborting its signal; it has no unregisterTool.
+  // registerTool returns a promise. It rejects when the signal aborts first, as on a quick
+  // unmount and remount, which is expected; report any other failure.
   for (const tool of tools) {
-    modelContext.registerTool(tool);
+    new Promise<unknown>((resolve) => resolve(modelContext.registerTool(tool, { signal }))).catch((error) => {
+      if (!signal?.aborted) console.warn(`WebMCP: could not register ${tool.name}`, error);
+    });
   }
 
+  // For polyfills that ignore the signal.
   const cleanup = () => {
     for (const tool of tools) {
-      modelContext.unregisterTool?.(tool.name);
+      try {
+        modelContext.unregisterTool?.(tool.name);
+      } catch {
+        // Already removed by the abort.
+      }
     }
   };
 
