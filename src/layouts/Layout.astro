@@ -1,8 +1,6 @@
 ---
 import "../styles/global.css";
 import CtaSection from "../ui/cta-section.astro";
-import { skills } from "../data/skills";
-import { playbook } from "../data/playbook";
 import Footer from "../ui/footer.astro";
 import { AccountMenu } from "../ui/account-menu";
 import { CommandDialog } from "../ui/command-dialog";
@@ -62,26 +60,6 @@ const twitterImageAltText = twitterImageAlt ?? "UI Skills social preview image";
 const ogTypeValue = ogType ?? "website";
 const siteNameValue = siteName ?? "UI Skills";
 const twitterSiteHandle = twitterSite ?? "@ibelick";
-const commandItems = [
-  ...skills.map((skill) => ({
-    kind: "skill" as const,
-    slug: skill.slug,
-    pathSlug: skill.pathSlug,
-    href: `/skills/${skill.pathSlug}`,
-    label: skill.label,
-    sourceLabel: skill.sourceLabel,
-    description: skill.description,
-  })),
-  ...playbook.map((entry) => ({
-    kind: "playbook" as const,
-    slug: entry.slug,
-    pathSlug: entry.slug,
-    href: `/playbook/${entry.slug}`,
-    label: entry.title,
-    sourceLabel: "Playbook",
-    description: entry.description,
-  })),
-];
 ---
 
 <!doctype html>
@@ -229,7 +207,7 @@ const commandItems = [
                   </span>
                 </a>
                 <div class="contents">
-                  <CommandDialog items={commandItems} client:load hideTrigger />
+                  <CommandDialog client:load hideTrigger />
                 </div>
               </div>
             </nav>

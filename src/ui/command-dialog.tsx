@@ -3,26 +3,19 @@ import { MagnifyingGlassIcon } from "@heroicons/react/24/outline";
 import {
   useEffect,
   useMemo,
+  useRef,
   useState,
   type ChangeEvent,
   type KeyboardEvent as ReactKeyboardEvent,
   type ReactNode,
 } from "react";
+import type { SearchIndexItem } from "../lib/search-index";
 import { CommandKShortcut } from "./keyboard-shortcut";
 import { Tooltip, TooltipProvider } from "./tooltip";
 
-type CommandItem = {
-  kind: "skill" | "playbook";
-  slug: string;
-  pathSlug: string;
-  href: string;
-  label: string;
-  sourceLabel?: string;
-  description?: string;
-};
+type CommandItem = SearchIndexItem;
 
 type CommandDialogProps = {
-  items: CommandItem[];
   hideTrigger?: boolean;
 };
 
@@ -61,6 +54,7 @@ const toSearchResult = (
   snippet,
 });
 
+const SEARCH_INDEX_URL = "/search-index.json";
 const MAX_DEFAULT_ITEMS = 8;
 const MAX_DEFAULT_ITEMS_PER_KIND = MAX_DEFAULT_ITEMS / 2;
 const MAX_FILTERED_ITEMS = 24;
@@ -126,10 +120,42 @@ const highlightText = (value: string, query: string): ReactNode => {
   );
 };
 
-export function CommandDialog({ items, hideTrigger = false }: CommandDialogProps) {
+export function CommandDialog({ hideTrigger = false }: CommandDialogProps) {
   const [open, setOpen] = useState(false);
   const [query, setQuery] = useState("");
   const [activeIndex, setActiveIndex] = useState(0);
+  const [items, setItems] = useState<CommandItem[]>([]);
+  const [status, setStatus] = useState<"loading" | "ready" | "error">(
+    "loading",
+  );
+  const indexRequested = useRef(false);
+
+  // Load the index on first open. A failed load is retried on the next open.
+  useEffect(() => {
+    if (!open || indexRequested.current) {
+      return;
+    }
+
+    indexRequested.current = true;
+    setStatus("loading");
+
+    fetch(SEARCH_INDEX_URL)
+      .then((response) => {
+        if (!response.ok) {
+          throw new Error(`Search index returned ${response.status}`);
+        }
+
+        return response.json() as Promise<CommandItem[]>;
+      })
+      .then((nextItems) => {
+        setItems(nextItems);
+        setStatus("ready");
+      })
+      .catch(() => {
+        indexRequested.current = false;
+        setStatus("error");
+      });
+  }, [open]);
 
   const indexedItems = useMemo<IndexedCommandItem[]>(
     () =>
@@ -376,8 +402,15 @@ export function CommandDialog({ items, hideTrigger = false }: CommandDialogProps
               id="command-search-results"
             >
               {filteredItems.length === 0 ? (
-                <div className="text-content-secondary px-2 py-8 text-center text-sm">
-                  No skills or playbook entries found.
+                <div
+                  role="status"
+                  className="text-content-secondary px-2 py-8 text-center text-sm"
+                >
+                  {status === "loading"
+                    ? "Loading search..."
+                    : status === "error"
+                      ? "Search could not load. Close this dialog and try again."
+                      : "No skills or playbook entries found."}
                 </div>
               ) : (
                 (["skill", "playbook"] as const).map((kind) => {
@@ -441,7 +474,9 @@ export function CommandDialog({ items, hideTrigger = false }: CommandDialogProps
             </div>
 
             <div className="text-content-secondary border-line-default flex items-center justify-between border-t px-4 py-2 text-[11px]">
-              <span>{filteredItems.length} results</span>
+              <span>
+                {status === "ready" ? `${filteredItems.length} results` : ""}
+              </span>
               <div className="flex items-center gap-3">
                 <span className="flex items-center gap-1.5">
                   <span className="flex items-center gap-1">

@@ -184,6 +184,25 @@ try {
     );
   }
 
+  const searchIndex = await fetchLocal("/search-index.json");
+  if (searchIndex.status !== 200) {
+    throw new Error(`Search index returned ${searchIndex.status}`);
+  }
+  const searchItems = await searchIndex.json();
+  for (const kind of ["skill", "playbook"]) {
+    if (!searchItems.some((item) => item.kind === kind && item.href)) {
+      throw new Error(`Search index is missing ${kind} entries`);
+    }
+  }
+
+  const lesson = await fetchLocal("/playbook/cap-line-length");
+  const lessonBytes = (await lesson.arrayBuffer()).byteLength;
+  if (lesson.status !== 200 || lessonBytes > 150_000) {
+    throw new Error(
+      `Playbook lesson returned ${lesson.status} with ${lessonBytes} bytes; the search index must not be embedded in pages`,
+    );
+  }
+
   const components = await fetchLocal("/components");
   if (components.status !== 200) {
     throw new Error(`Components directory returned ${components.status}`);
